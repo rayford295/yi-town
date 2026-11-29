@@ -2,12 +2,13 @@
 
 One folder per version of *MERIDIAN*, each holding the PDF and the source archive that was, or is
 to be, uploaded to arXiv. The working copy is `../meridian.tex`; nothing in this folder is edited
-after its version is fixed. Each version also has a git tag.
+after its version is fixed. Each version also has a git tag. A draft that is not yet fixed has a row and no folder.
 
 | Version | Date | Software inspected | Tag | arXiv | Pages |
 |---|---|---|---|---|---|
 | [v1](v1-2026-10-30/) | 30 October 2026 | 1.17.0, commit `55440ae` | `paper-v1` | [2610.41776v1](https://arxiv.org/abs/2610.41776v1), announced | 13 |
 | [v2](v2-2026-11-24/) | 24 November 2026 | 1.24.0, commit `fc11108`; MotionMirror 0.2.0 | `paper-v2` | not yet submitted | 27 |
+| v3, draft: [`../meridian.pdf`](../meridian.pdf) | 29 November 2026 | design record as v2; experiments on 1.25.0, commit `9193c20` | none yet | not submitted; awaiting both authors | 40 |
 
 ## Files
 

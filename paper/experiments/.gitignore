@@ -1,0 +1,4 @@
+vendor/
+results/coverage/
+results/*.log
+__pycache__/

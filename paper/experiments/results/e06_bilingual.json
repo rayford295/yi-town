@@ -1,0 +1,266 @@
+{
+ "structure": {
+  "keys": 522,
+  "placeholder_mismatch": [],
+  "identical": 4,
+  "zh_chars": 7625,
+  "en_chars": 19813,
+  "en_words": 3921
+ },
+ "models": [
+  "qwen3:14b",
+  "mistral-small3.2:24b"
+ ],
+ "judged": 518,
+ "by_model": {
+  "qwen3:14b": {
+   "same": 428,
+   "different": 25,
+   "shifted": 65
+  },
+  "mistral-small3.2:24b": {
+   "same": 328,
+   "shifted": 175,
+   "different": 15
+  }
+ },
+ "kappa": {
+  "qwen3:14b | mistral-small3.2:24b": 0.287
+ },
+ "all_same": 305,
+ "majority_not_same": [
+  "ask.sent",
+  "clinic.chart.title",
+  "clinic.door",
+  "clinic.hurt.hurt",
+  "clinic.rx.better",
+  "clinic.rx.empty",
+  "clinic.rx.tell.msg",
+  "clinic.subtitle",
+  "cs.stop.grocery",
+  "cs.story.home",
+  "cs.subtitle",
+  "dash.ask.title",
+  "dash.mm.blurb",
+  "dash.town.title",
+  "dash.trip.after",
+  "guide.ask.levels",
+  "guide.back",
+  "guide.me.yifan",
+  "guide.portal",
+  "guide.wed",
+  "home.countdown.title",
+  "home.counter.prefix",
+  "home.counter.suffix",
+  "home.vow.listening",
+  "home.vow.unlocked",
+  "letter.locked.one",
+  "map.quiz.right",
+  "moments.count",
+  "photos.err.full",
+  "photos.pair.body",
+  "photos.trip.show",
+  "photos.up.done",
+  "photos.upload",
+  "photos.who.mine",
+  "poems.title",
+  "poems.wrong",
+  "quest.cleared.next",
+  "quest.level.map",
+  "quest.level.met",
+  "quest.level.poems",
+  "quest.story.songs",
+  "quest.task.map",
+  "ring.together.note",
+  "ring.together.text",
+  "ring.together.title",
+  "ring.tryon.denied",
+  "ring.v2.name",
+  "site.title",
+  "stars.title",
+  "start.eyebrow",
+  "start.subtitle",
+  "sync.bad",
+  "sync.theirs.hint",
+  "sz.me",
+  "sz.stop.tesla",
+  "sz.story.bay",
+  "tattoo.canvas",
+  "tattoo.done",
+  "trip.back",
+  "trip.leg.back",
+  "world.hint.touch",
+  "world.intro.touch",
+  "world.mailbox.empty",
+  "world.portal.line",
+  "world.portal.name",
+  "world.sync",
+  "world.town"
+ ],
+ "any_different": [
+  "ask.sent",
+  "cs.stop.grocery",
+  "cs.stop.pool",
+  "dash.ask.title",
+  "dash.mm.blurb",
+  "dash.town.title",
+  "gomoku.title",
+  "guide.hint.stars",
+  "guide.wed",
+  "guide.wed.yifan",
+  "home.countdown.days",
+  "home.counter.prefix",
+  "home.counter.suffix",
+  "home.vow.title",
+  "lang.toggle",
+  "map.title",
+  "photos.close",
+  "photos.count",
+  "photos.who.mine",
+  "poems.title",
+  "quest.level.map",
+  "quest.level.met",
+  "quest.level.stars",
+  "ring.together.title",
+  "ring.v2.name",
+  "site.title",
+  "stars.title",
+  "sync.bad",
+  "sync.eyebrow",
+  "sync.merge",
+  "sz.stop.tesla",
+  "trip.leg.back",
+  "world.intro.go",
+  "world.sync"
+ ],
+ "all_different": [
+  "ask.sent",
+  "dash.ask.title",
+  "quest.level.map",
+  "quest.level.met",
+  "stars.title",
+  "world.sync"
+ ],
+ "by_namespace": {
+  "ask": {
+   "n": 18,
+   "flagged": 1
+  },
+  "clinic": {
+   "n": 42,
+   "flagged": 7
+  },
+  "cs": {
+   "n": 19,
+   "flagged": 3
+  },
+  "dash": {
+   "n": 25,
+   "flagged": 4
+  },
+  "gate": {
+   "n": 6,
+   "flagged": 0
+  },
+  "gomoku": {
+   "n": 8,
+   "flagged": 0
+  },
+  "guide": {
+   "n": 31,
+   "flagged": 5
+  },
+  "home": {
+   "n": 31,
+   "flagged": 5
+  },
+  "journey": {
+   "n": 8,
+   "flagged": 0
+  },
+  "lang": {
+   "n": 1,
+   "flagged": 0
+  },
+  "letter": {
+   "n": 6,
+   "flagged": 1
+  },
+  "map": {
+   "n": 16,
+   "flagged": 1
+  },
+  "moments": {
+   "n": 5,
+   "flagged": 1
+  },
+  "music": {
+   "n": 3,
+   "flagged": 0
+  },
+  "nav": {
+   "n": 1,
+   "flagged": 0
+  },
+  "photos": {
+   "n": 50,
+   "flagged": 6
+  },
+  "poems": {
+   "n": 10,
+   "flagged": 2
+  },
+  "puzzle": {
+   "n": 3,
+   "flagged": 0
+  },
+  "quest": {
+   "n": 42,
+   "flagged": 6
+  },
+  "ring": {
+   "n": 43,
+   "flagged": 5
+  },
+  "site": {
+   "n": 1,
+   "flagged": 1
+  },
+  "songs": {
+   "n": 19,
+   "flagged": 0
+  },
+  "stars": {
+   "n": 8,
+   "flagged": 1
+  },
+  "start": {
+   "n": 5,
+   "flagged": 2
+  },
+  "sync": {
+   "n": 17,
+   "flagged": 2
+  },
+  "sz": {
+   "n": 17,
+   "flagged": 3
+  },
+  "tattoo": {
+   "n": 16,
+   "flagged": 2
+  },
+  "trip": {
+   "n": 20,
+   "flagged": 2
+  },
+  "update": {
+   "n": 2,
+   "flagged": 0
+  },
+  "world": {
+   "n": 45,
+   "flagged": 7
+  }
+ }
+}

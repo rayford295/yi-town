@@ -1,0 +1,296 @@
+{
+ "/": {
+  "open": {
+   "rendered": true,
+   "ready": 49.5,
+   "load_fired": 3,
+   "fonts": 0
+  },
+  "stalled": {
+   "rendered": true,
+   "ready": 49.10000014305115,
+   "load_fired": 0,
+   "fonts": 0
+  }
+ },
+ "/town": {
+  "open": {
+   "rendered": true,
+   "ready": 46.700000047683716,
+   "load_fired": 3,
+   "fonts": 0
+  },
+  "stalled": {
+   "rendered": true,
+   "ready": 47.5,
+   "load_fired": 0,
+   "fonts": 0
+  }
+ },
+ "/journey": {
+  "open": {
+   "rendered": true,
+   "ready": 43.5,
+   "load_fired": 3,
+   "fonts": 0
+  },
+  "stalled": {
+   "rendered": true,
+   "ready": 44.90000009536743,
+   "load_fired": 0,
+   "fonts": 0
+  }
+ },
+ "/met": {
+  "open": {
+   "rendered": true,
+   "ready": 46,
+   "load_fired": 3,
+   "fonts": 0
+  },
+  "stalled": {
+   "rendered": true,
+   "ready": 54.799999952316284,
+   "load_fired": 0,
+   "fonts": 0
+  }
+ },
+ "/map": {
+  "open": {
+   "rendered": true,
+   "ready": 76,
+   "load_fired": 3,
+   "fonts": 17
+  },
+  "stalled": {
+   "rendered": true,
+   "ready": 79.70000004768372,
+   "load_fired": 0,
+   "fonts": 0
+  }
+ },
+ "/tattoo": {
+  "open": {
+   "rendered": true,
+   "ready": 39.09999990463257,
+   "load_fired": 3,
+   "fonts": 0
+  },
+  "stalled": {
+   "rendered": true,
+   "ready": 41,
+   "load_fired": 0,
+   "fonts": 0
+  }
+ },
+ "/moments": {
+  "open": {
+   "rendered": true,
+   "ready": 52,
+   "load_fired": 3,
+   "fonts": 0
+  },
+  "stalled": {
+   "rendered": true,
+   "ready": 55.09999990463257,
+   "load_fired": 0,
+   "fonts": 0
+  }
+ },
+ "/gomoku": {
+  "open": {
+   "rendered": true,
+   "ready": 44.89999985694885,
+   "load_fired": 3,
+   "fonts": 0
+  },
+  "stalled": {
+   "rendered": true,
+   "ready": 43.299999952316284,
+   "load_fired": 0,
+   "fonts": 0
+  }
+ },
+ "/songs": {
+  "open": {
+   "rendered": true,
+   "ready": 42.89999985694885,
+   "load_fired": 3,
+   "fonts": 19
+  },
+  "stalled": {
+   "rendered": true,
+   "ready": 40.59999990463257,
+   "load_fired": 0,
+   "fonts": 0
+  }
+ },
+ "/stars": {
+  "open": {
+   "rendered": true,
+   "ready": 43.5,
+   "load_fired": 3,
+   "fonts": 0
+  },
+  "stalled": {
+   "rendered": true,
+   "ready": 41.700000047683716,
+   "load_fired": 0,
+   "fonts": 0
+  }
+ },
+ "/poems": {
+  "open": {
+   "rendered": true,
+   "ready": 40.40000009536743,
+   "load_fired": 3,
+   "fonts": 0
+  },
+  "stalled": {
+   "rendered": true,
+   "ready": 49,
+   "load_fired": 0,
+   "fonts": 0
+  }
+ },
+ "/ring": {
+  "open": {
+   "rendered": true,
+   "ready": 1097.0999999046326,
+   "load_fired": 3,
+   "fonts": 44
+  },
+  "stalled": {
+   "rendered": true,
+   "ready": 1598.3999998569489,
+   "load_fired": 0,
+   "fonts": 0
+  }
+ },
+ "/letter": {
+  "open": {
+   "rendered": true,
+   "ready": 47.40000009536743,
+   "load_fired": 3,
+   "fonts": 23
+  },
+  "stalled": {
+   "rendered": true,
+   "ready": 46.60000014305115,
+   "load_fired": 0,
+   "fonts": 0
+  }
+ },
+ "/birthday": {
+  "open": {
+   "rendered": true,
+   "ready": 41.39999985694885,
+   "load_fired": 3,
+   "fonts": 0
+  },
+  "stalled": {
+   "rendered": true,
+   "ready": 54,
+   "load_fired": 0,
+   "fonts": 0
+  }
+ },
+ "/wedding": {
+  "open": {
+   "rendered": true,
+   "ready": 62.40000009536743,
+   "load_fired": 3,
+   "fonts": 0
+  },
+  "stalled": {
+   "rendered": true,
+   "ready": 42.19999980926514,
+   "load_fired": 0,
+   "fonts": 0
+  }
+ },
+ "/sync": {
+  "open": {
+   "rendered": true,
+   "ready": 40.09999990463257,
+   "load_fired": 3,
+   "fonts": 0
+  },
+  "stalled": {
+   "rendered": true,
+   "ready": 42,
+   "load_fired": 0,
+   "fonts": 0
+  }
+ },
+ "/cs": {
+  "open": {
+   "rendered": true,
+   "ready": 72.79999995231628,
+   "load_fired": 3,
+   "fonts": 43
+  },
+  "stalled": {
+   "rendered": true,
+   "ready": 52.5,
+   "load_fired": 0,
+   "fonts": 0
+  }
+ },
+ "/sz": {
+  "open": {
+   "rendered": true,
+   "ready": 53.59999990463257,
+   "load_fired": 3,
+   "fonts": 0
+  },
+  "stalled": {
+   "rendered": true,
+   "ready": 50.299999952316284,
+   "load_fired": 0,
+   "fonts": 0
+  }
+ },
+ "/clinic": {
+  "open": {
+   "rendered": true,
+   "ready": 41.5,
+   "load_fired": 3,
+   "fonts": 0
+  },
+  "stalled": {
+   "rendered": true,
+   "ready": 42.799999952316284,
+   "load_fired": 0,
+   "fonts": 0
+  }
+ },
+ "/trip": {
+  "open": {
+   "rendered": true,
+   "ready": 52.200000047683716,
+   "load_fired": 3,
+   "fonts": 0
+  },
+  "stalled": {
+   "rendered": true,
+   "ready": 54.299999952316284,
+   "load_fired": 0,
+   "fonts": 0
+  }
+ },
+ "/ask": {
+  "open": {
+   "rendered": true,
+   "ready": 38.5,
+   "load_fired": 3,
+   "fonts": 0
+  },
+  "stalled": {
+   "rendered": true,
+   "ready": 37.700000047683716,
+   "load_fired": 0,
+   "fonts": 0
+  }
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "n": 4000,
+ "sent": 1629,
+ "refusedOrigin": 1075,
+ "refusedRoute": 523,
+ "refusedEmpty": 87,
+ "refusedTooMany": 195,
+ "refusedTooBig": 163,
+ "preflight": 259,
+ "sendFailed": 69,
+ "status": {
+  "200": 1629,
+  "204": 259,
+  "400": 87,
+  "403": 1075,
+  "404": 523,
+  "413": 358,
+  "502": 69
+ },
+ "violations": 147,
+ "byProperty": {
+  "P1": 0,
+  "P2": 0,
+  "P3": 0,
+  "P4": 147,
+  "P5": 0,
+  "threw": 0
+ },
+ "longSubjects": 32,
+ "subjectNewline": 0,
+ "subjectControl": 147,
+ "examples": [
+  "P4 \"[仪见小镇] 静仪：\\u0000\\u0001\"",
+  "P4 \"[仪见小镇] 一帆：\\u0000\\u0001\""
+ ]
+}

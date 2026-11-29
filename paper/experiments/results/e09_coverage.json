@@ -1,0 +1,555 @@
+{
+ "areas": {
+  "core": {
+   "files": 19,
+   "untouched_files": 3,
+   "lines": 398,
+   "line_pct": 55.8,
+   "branch_pct": 40.7
+  },
+  "all": {
+   "files": 100,
+   "untouched_files": 41,
+   "lines": 4647,
+   "line_pct": 20.3,
+   "branch_pct": 23.9
+  },
+  "dictionary": {
+   "files": 1,
+   "untouched_files": 0,
+   "lines": 17,
+   "line_pct": 100.0,
+   "branch_pct": 60.0
+  },
+  "later products": {
+   "files": 21,
+   "untouched_files": 10,
+   "lines": 987,
+   "line_pct": 40.4,
+   "branch_pct": 45.1
+  },
+  "ceremonies": {
+   "files": 11,
+   "untouched_files": 11,
+   "lines": 938,
+   "line_pct": 0.0,
+   "branch_pct": 0.0
+  },
+  "levels": {
+   "files": 30,
+   "untouched_files": 8,
+   "lines": 1340,
+   "line_pct": 13.2,
+   "branch_pct": 16.4
+  },
+  "town": {
+   "files": 18,
+   "untouched_files": 9,
+   "lines": 967,
+   "line_pct": 13.4,
+   "branch_pct": 11.1
+  }
+ },
+ "files": {
+  "src/main.ts": {
+   "lines": 77,
+   "pct": 0,
+   "feature": null
+  },
+  "src/core/celebrate.ts": {
+   "lines": 36,
+   "pct": 5.55,
+   "feature": null
+  },
+  "src/core/config.ts": {
+   "lines": 2,
+   "pct": 100,
+   "feature": null
+  },
+  "src/core/dates.ts": {
+   "lines": 27,
+   "pct": 85.18,
+   "feature": null
+  },
+  "src/core/door.ts": {
+   "lines": 5,
+   "pct": 100,
+   "feature": null
+  },
+  "src/core/gate.ts": {
+   "lines": 18,
+   "pct": 94.44,
+   "feature": null
+  },
+  "src/core/geo.ts": {
+   "lines": 26,
+   "pct": 100,
+   "feature": null
+  },
+  "src/core/html.ts": {
+   "lines": 1,
+   "pct": 100,
+   "feature": null
+  },
+  "src/core/i18n.ts": {
+   "lines": 17,
+   "pct": 100,
+   "feature": null
+  },
+  "src/core/motion.ts": {
+   "lines": 2,
+   "pct": 50,
+   "feature": null
+  },
+  "src/core/players.ts": {
+   "lines": 1,
+   "pct": 100,
+   "feature": null
+  },
+  "src/core/quest-ui.ts": {
+   "lines": 33,
+   "pct": 9.09,
+   "feature": null
+  },
+  "src/core/quest.ts": {
+   "lines": 50,
+   "pct": 94,
+   "feature": null
+  },
+  "src/core/quiz.ts": {
+   "lines": 1,
+   "pct": 0,
+   "feature": null
+  },
+  "src/core/random.ts": {
+   "lines": 5,
+   "pct": 100,
+   "feature": null
+  },
+  "src/core/router.ts": {
+   "lines": 20,
+   "pct": 40,
+   "feature": null
+  },
+  "src/core/sha256.ts": {
+   "lines": 27,
+   "pct": 100,
+   "feature": null
+  },
+  "src/core/storage.ts": {
+   "lines": 31,
+   "pct": 100,
+   "feature": null
+  },
+  "src/core/sync.ts": {
+   "lines": 23,
+   "pct": 100,
+   "feature": null
+  },
+  "src/core/update.ts": {
+   "lines": 13,
+   "pct": 0,
+   "feature": null
+  },
+  "src/features/ask/ask.ts": {
+   "lines": 119,
+   "pct": 0,
+   "feature": "ask"
+  },
+  "src/features/ask/core.ts": {
+   "lines": 43,
+   "pct": 100,
+   "feature": "ask"
+  },
+  "src/features/ask/session.ts": {
+   "lines": 72,
+   "pct": 100,
+   "feature": "ask"
+  },
+  "src/features/ask/shrink.ts": {
+   "lines": 18,
+   "pct": 33.33,
+   "feature": "ask"
+  },
+  "src/features/birthday/birthday.ts": {
+   "lines": 304,
+   "pct": 0,
+   "feature": "birthday"
+  },
+  "src/features/birthday/kitchen.ts": {
+   "lines": 108,
+   "pct": 0,
+   "feature": "birthday"
+  },
+  "src/features/birthday/seen.ts": {
+   "lines": 4,
+   "pct": 0,
+   "feature": "birthday"
+  },
+  "src/features/birthday-map/letter.ts": {
+   "lines": 2,
+   "pct": 100,
+   "feature": "birthday-map"
+  },
+  "src/features/birthday-map/map.ts": {
+   "lines": 133,
+   "pct": 0,
+   "feature": "birthday-map"
+  },
+  "src/features/birthday-map/media.ts": {
+   "lines": 6,
+   "pct": 100,
+   "feature": "birthday-map"
+  },
+  "src/features/birthday-map/places.ts": {
+   "lines": 4,
+   "pct": 100,
+   "feature": "birthday-map"
+  },
+  "src/features/clinic/clinic.ts": {
+   "lines": 81,
+   "pct": 0,
+   "feature": "clinic"
+  },
+  "src/features/clinic/now.ts": {
+   "lines": 2,
+   "pct": 100,
+   "feature": "clinic"
+  },
+  "src/features/clinic/prescriptions.ts": {
+   "lines": 13,
+   "pct": 100,
+   "feature": "clinic"
+  },
+  "src/features/clinic/visits.ts": {
+   "lines": 23,
+   "pct": 100,
+   "feature": "clinic"
+  },
+  "src/features/dashboard/dashboard.ts": {
+   "lines": 5,
+   "pct": 0,
+   "feature": "dashboard"
+  },
+  "src/features/dashboard/products.ts": {
+   "lines": 10,
+   "pct": 0,
+   "feature": "dashboard"
+  },
+  "src/features/days/cs.ts": {
+   "lines": 3,
+   "pct": 100,
+   "feature": "days"
+  },
+  "src/features/days/day.ts": {
+   "lines": 2,
+   "pct": 100,
+   "feature": "days"
+  },
+  "src/features/days/render.ts": {
+   "lines": 80,
+   "pct": 0,
+   "feature": "days"
+  },
+  "src/features/days/sz.ts": {
+   "lines": 3,
+   "pct": 100,
+   "feature": "days"
+  },
+  "src/features/gate/gate.ts": {
+   "lines": 12,
+   "pct": 0,
+   "feature": "gate"
+  },
+  "src/features/gomoku/core.ts": {
+   "lines": 23,
+   "pct": 100,
+   "feature": "gomoku"
+  },
+  "src/features/gomoku/gomoku.ts": {
+   "lines": 74,
+   "pct": 5.4,
+   "feature": "gomoku"
+  },
+  "src/features/gomoku/puzzles.ts": {
+   "lines": 25,
+   "pct": 100,
+   "feature": "gomoku"
+  },
+  "src/features/guide/rayford.ts": {
+   "lines": 19,
+   "pct": 100,
+   "feature": "guide"
+  },
+  "src/features/home/home.ts": {
+   "lines": 65,
+   "pct": 0,
+   "feature": "home"
+  },
+  "src/features/home/speech.ts": {
+   "lines": 18,
+   "pct": 0,
+   "feature": "home"
+  },
+  "src/features/home/vow.ts": {
+   "lines": 6,
+   "pct": 100,
+   "feature": "home"
+  },
+  "src/features/journey/journey.ts": {
+   "lines": 25,
+   "pct": 0,
+   "feature": "journey"
+  },
+  "src/features/letter/letter.ts": {
+   "lines": 6,
+   "pct": 0,
+   "feature": "letter"
+  },
+  "src/features/letter/text.ts": {
+   "lines": 2,
+   "pct": 0,
+   "feature": "letter"
+  },
+  "src/features/moments/memories.ts": {
+   "lines": 3,
+   "pct": 100,
+   "feature": "moments"
+  },
+  "src/features/moments/moments.ts": {
+   "lines": 50,
+   "pct": 10,
+   "feature": "moments"
+  },
+  "src/features/music/jukebox.ts": {
+   "lines": 61,
+   "pct": 8.19,
+   "feature": "music"
+  },
+  "src/features/music/tracks.ts": {
+   "lines": 2,
+   "pct": 100,
+   "feature": "music"
+  },
+  "src/features/photos/api.ts": {
+   "lines": 51,
+   "pct": 0,
+   "feature": "photos"
+  },
+  "src/features/photos/core.ts": {
+   "lines": 66,
+   "pct": 100,
+   "feature": "photos"
+  },
+  "src/features/photos/photos.ts": {
+   "lines": 224,
+   "pct": 0,
+   "feature": "photos"
+  },
+  "src/features/photos/prepare.ts": {
+   "lines": 28,
+   "pct": 0,
+   "feature": "photos"
+  },
+  "src/features/poems/lines.ts": {
+   "lines": 15,
+   "pct": 93.33,
+   "feature": "poems"
+  },
+  "src/features/poems/poems.ts": {
+   "lines": 77,
+   "pct": 7.79,
+   "feature": "poems"
+  },
+  "src/features/puzzle/portraits.ts": {
+   "lines": 5,
+   "pct": 100,
+   "feature": "puzzle"
+  },
+  "src/features/puzzle/puzzle.ts": {
+   "lines": 48,
+   "pct": 12.5,
+   "feature": "puzzle"
+  },
+  "src/features/ring/intro.ts": {
+   "lines": 48,
+   "pct": 0,
+   "feature": "ring"
+  },
+  "src/features/ring/photo.ts": {
+   "lines": 69,
+   "pct": 0,
+   "feature": "ring"
+  },
+  "src/features/ring/ring.ts": {
+   "lines": 224,
+   "pct": 0,
+   "feature": "ring"
+  },
+  "src/features/ring/tryon.ts": {
+   "lines": 88,
+   "pct": 0,
+   "feature": "ring"
+  },
+  "src/features/songs/list.ts": {
+   "lines": 7,
+   "pct": 100,
+   "feature": "songs"
+  },
+  "src/features/songs/songs.ts": {
+   "lines": 87,
+   "pct": 14.94,
+   "feature": "songs"
+  },
+  "src/features/stars/constellations.ts": {
+   "lines": 11,
+   "pct": 100,
+   "feature": "stars"
+  },
+  "src/features/stars/stars.ts": {
+   "lines": 62,
+   "pct": 12.9,
+   "feature": "stars"
+  },
+  "src/features/start/start.ts": {
+   "lines": 6,
+   "pct": 0,
+   "feature": "start"
+  },
+  "src/features/sync/sync.ts": {
+   "lines": 28,
+   "pct": 0,
+   "feature": "sync"
+  },
+  "src/features/tattoo/store.ts": {
+   "lines": 17,
+   "pct": 94.11,
+   "feature": "tattoo"
+  },
+  "src/features/tattoo/strokes.ts": {
+   "lines": 22,
+   "pct": 13.63,
+   "feature": "tattoo"
+  },
+  "src/features/tattoo/tattoo.ts": {
+   "lines": 85,
+   "pct": 0,
+   "feature": "tattoo"
+  },
+  "src/features/theatre/blow.ts": {
+   "lines": 19,
+   "pct": 0,
+   "feature": "theatre"
+  },
+  "src/features/theatre/music.ts": {
+   "lines": 51,
+   "pct": 0,
+   "feature": "theatre"
+  },
+  "src/features/theatre/stage.ts": {
+   "lines": 167,
+   "pct": 0,
+   "feature": "theatre"
+  },
+  "src/features/trip/itinerary.ts": {
+   "lines": 2,
+   "pct": 100,
+   "feature": "trip"
+  },
+  "src/features/trip/plan.ts": {
+   "lines": 21,
+   "pct": 90.47,
+   "feature": "trip"
+  },
+  "src/features/trip/trip.ts": {
+   "lines": 32,
+   "pct": 0,
+   "feature": "trip"
+  },
+  "src/features/voice/notes.ts": {
+   "lines": 3,
+   "pct": 100,
+   "feature": "voice"
+  },
+  "src/features/wedding/garden.ts": {
+   "lines": 56,
+   "pct": 0,
+   "feature": "wedding"
+  },
+  "src/features/wedding/seen.ts": {
+   "lines": 5,
+   "pct": 0,
+   "feature": "wedding"
+  },
+  "src/features/wedding/wedding.ts": {
+   "lines": 216,
+   "pct": 0,
+   "feature": "wedding"
+  },
+  "src/features/world/controls.ts": {
+   "lines": 38,
+   "pct": 0,
+   "feature": "world"
+  },
+  "src/features/world/daylight.ts": {
+   "lines": 9,
+   "pct": 100,
+   "feature": "world"
+  },
+  "src/features/world/engine.ts": {
+   "lines": 227,
+   "pct": 11.01,
+   "feature": "world"
+  },
+  "src/features/world/meadow.ts": {
+   "lines": 13,
+   "pct": 0,
+   "feature": "world"
+  },
+  "src/features/world/sound.ts": {
+   "lines": 32,
+   "pct": 0,
+   "feature": "world"
+  },
+  "src/features/world/sprites.ts": {
+   "lines": 67,
+   "pct": 35.82,
+   "feature": "world"
+  },
+  "src/features/world/tiles.ts": {
+   "lines": 171,
+   "pct": 5.84,
+   "feature": "world"
+  },
+  "src/features/world/town.ts": {
+   "lines": 35,
+   "pct": 100,
+   "feature": "world"
+  },
+  "src/features/world/world.ts": {
+   "lines": 197,
+   "pct": 0,
+   "feature": "world"
+  },
+  "worker/src/handle.ts": {
+   "lines": 34,
+   "pct": 100,
+   "feature": null
+  },
+  "worker/src/index.ts": {
+   "lines": 1,
+   "pct": 0,
+   "feature": null
+  },
+  "worker/src/photos/handle.ts": {
+   "lines": 141,
+   "pct": 84.39,
+   "feature": null
+  },
+  "worker/src/photos/index.ts": {
+   "lines": 1,
+   "pct": 0,
+   "feature": null
+  }
+ }
+}

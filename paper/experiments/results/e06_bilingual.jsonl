@@ -1,0 +1,1036 @@
+{"model": "qwen3:14b", "key": "dash.title", "verdict": "same", "note": "Names are transliterated; no difference in meaning."}
+{"model": "qwen3:14b", "key": "dash.subtitle", "verdict": "same", "note": "Both convey the idea of storing shared creations in a place."}
+{"model": "qwen3:14b", "key": "dash.enter", "verdict": "same", "note": "Direct translation of the verb 'enter' in both languages."}
+{"model": "qwen3:14b", "key": "dash.town.title", "verdict": "different", "note": "Chinese name implies a romantic town, while English is a literal translation."}
+{"model": "qwen3:14b", "key": "dash.town.blurb", "verdict": "same", "note": "Both convey the same message about doors and levels in a story."}
+{"model": "qwen3:14b", "key": "dash.soon.title", "verdict": "same", "note": "Direct translation of 'next' in both languages."}
+{"model": "qwen3:14b", "key": "dash.soon.blurb", "verdict": "same", "note": "Both indicate ongoing growth or development."}
+{"model": "qwen3:14b", "key": "site.title", "verdict": "different", "note": "Chinese implies a romantic phrase, while English is a direct translation."}
+{"model": "qwen3:14b", "key": "nav.journey", "verdict": "same", "note": "Direct translation of '旅程' as 'Journey' with no added or omitted details."}
+{"model": "qwen3:14b", "key": "start.eyebrow", "verdict": "shifted", "note": "English adds 'a game of levels' while Chinese says '一场闯关', which is 'a level challenge'."}
+{"model": "qwen3:14b", "key": "start.title", "verdict": "same", "note": "Direct translation of '你是谁？' as 'Who are you?' with no added or omitted details."}
+{"model": "qwen3:14b", "key": "start.subtitle", "verdict": "shifted", "note": "English adds 'the day we met' while Chinese says '从相遇那天出发', which is 'start from the day of meeting'."}
+{"model": "qwen3:14b", "key": "start.as.jingyi", "verdict": "same", "note": "Direct translation of '以静仪的身份出发' as 'Play as Jingyi' with no added or omitted details."}
+{"model": "qwen3:14b", "key": "start.as.yifan", "verdict": "same", "note": "Direct translation of '以一帆的身份出发' as 'Play as Yifan' with no added or omitted details."}
+{"model": "qwen3:14b", "key": "journey.eyebrow", "verdict": "same", "note": "Direct translation of '{name} 的旅程' as '{name}’s journey' with no added or omitted details."}
+{"model": "qwen3:14b", "key": "journey.title", "verdict": "same", "note": "Direct translation of '我们的旅程' as 'Our Journey' with no added or omitted details."}
+{"model": "qwen3:14b", "key": "journey.progress", "verdict": "same", "note": "Both convey the same message with different wording."}
+{"model": "qwen3:14b", "key": "journey.complete", "verdict": "same", "note": "Both indicate all levels have been completed."}
+{"model": "qwen3:14b", "key": "journey.switch", "verdict": "same", "note": "Both mean to switch to a different player."}
+{"model": "qwen3:14b", "key": "journey.reset", "verdict": "same", "note": "Both mean to restart from the beginning."}
+{"model": "qwen3:14b", "key": "journey.reset.confirm", "verdict": "same", "note": "Both ask if the player wants to reset progress."}
+{"model": "qwen3:14b", "key": "quest.locked", "verdict": "same", "note": "Both indicate a level is locked and requires prior completion."}
+{"model": "qwen3:14b", "key": "quest.level.met", "verdict": "different", "note": "Chinese is a general term, English is a specific title."}
+{"model": "qwen3:14b", "key": "quest.level.map", "verdict": "different", "note": "Chinese is a single term, English is a bilingual title."}
+{"model": "qwen3:14b", "key": "quest.level.tattoo", "verdict": "same", "note": "Direct translation of '纹身' to 'Tattoo' is accurate."}
+{"model": "qwen3:14b", "key": "quest.level.moments", "verdict": "same", "note": "'时刻' translates directly to 'Moments' in English."}
+{"model": "qwen3:14b", "key": "quest.level.gomoku", "verdict": "same", "note": "'五子棋' is accurately translated as 'Gomoku' in English."}
+{"model": "qwen3:14b", "key": "quest.level.songs", "verdict": "same", "note": "'我们的歌' translates directly to 'Our Songs' in English."}
+{"model": "qwen3:14b", "key": "quest.level.poems", "verdict": "shifted", "note": "English adds 'in Old Verse' which is not explicitly in the Chinese."}
+{"model": "qwen3:14b", "key": "quest.level.ring", "verdict": "same", "note": "'子午线' is accurately translated as 'Meridian' in English."}
+{"model": "qwen3:14b", "key": "quest.story.met", "verdict": "same", "note": "Both versions convey the same date and message accurately."}
+{"model": "qwen3:14b", "key": "quest.story.map", "verdict": "same", "note": "Both versions list the same three places and their meanings."}
+{"model": "qwen3:14b", "key": "quest.story.tattoo", "verdict": "same", "note": "Both convey the action of writing and inking something on someone."}
+{"model": "qwen3:14b", "key": "quest.story.moments", "verdict": "same", "note": "Both express remembering days and reconstructing faces."}
+{"model": "qwen3:14b", "key": "quest.story.gomoku", "verdict": "same", "note": "Both refer to a game on Zoom and placing the last piece."}
+{"model": "qwen3:14b", "key": "quest.story.songs", "verdict": "shifted", "note": "English adds 'two bars in' which is not in the Chinese."}
+{"model": "qwen3:14b", "key": "quest.story.poems", "verdict": "same", "note": "Both refer to old sayings with missing words."}
+{"model": "qwen3:14b", "key": "quest.story.ring", "verdict": "same", "note": "Both state the last level is not the end."}
+{"model": "qwen3:14b", "key": "quest.cleared.eyebrow", "verdict": "same", "note": "Both indicate a level has been cleared."}
+{"model": "qwen3:14b", "key": "quest.cleared.next", "verdict": "shifted", "note": "English adds 'Step out and walk to' which is not in the Chinese."}
+{"model": "qwen3:14b", "key": "quest.cleared.done", "verdict": "same", "note": "Both convey the same action of returning to the town."}
+{"model": "qwen3:14b", "key": "quest.walk", "verdict": "same", "note": "Both indicate walking to the house's door in the town."}
+{"model": "qwen3:14b", "key": "quest.back.town", "verdict": "same", "note": "Both describe exiting and returning to the town."}
+{"model": "qwen3:14b", "key": "quest.cleared.stay", "verdict": "same", "note": "Both indicate waiting for a short time."}
+{"model": "qwen3:14b", "key": "quest.task.met", "verdict": "same", "note": "Both describe answering a question and repeating a line."}
+{"model": "qwen3:14b", "key": "home.vow.unlocked", "verdict": "shifted", "note": "Chinese specifies 'a passage,' English says 'something.'"}
+{"model": "qwen3:14b", "key": "home.vow.eyebrow", "verdict": "same", "note": "Both refer to a vow or oath."}
+{"model": "qwen3:14b", "key": "home.vow.title", "verdict": "different", "note": "Chinese is a command, English is a statement or title."}
+{"model": "qwen3:14b", "key": "home.vow.ask", "verdict": "same", "note": "Both instruct to say a line after reading, with slight wording differences."}
+{"model": "qwen3:14b", "key": "home.vow.said", "verdict": "same", "note": "Both indicate that the user has already said something."}
+{"model": "qwen3:14b", "key": "home.vow.mic", "verdict": "same", "note": "Both instruct to tap and say something."}
+{"model": "qwen3:14b", "key": "home.vow.listening", "verdict": "shifted", "note": "Chinese implies waiting, English is more direct."}
+{"model": "qwen3:14b", "key": "home.vow.type", "verdict": "same", "note": "Both instruct to type something."}
+{"model": "qwen3:14b", "key": "home.vow.ortype", "verdict": "same", "note": "Both offer typing as an alternative to speaking."}
+{"model": "qwen3:14b", "key": "home.vow.send", "verdict": "same", "note": "Both refer to a specific line being identified."}
+{"model": "qwen3:14b", "key": "home.vow.yes", "verdict": "same", "note": "Both indicate something has been heard, with formatting differences."}
+{"model": "qwen3:14b", "key": "home.vow.notyet", "verdict": "same", "note": "Both convey the idea that something is missing and to repeat."}
+{"model": "qwen3:14b", "key": "home.vow.silence", "verdict": "same", "note": "Both ask to repeat after not understanding, using different phrasing."}
+{"model": "qwen3:14b", "key": "home.vow.denied", "verdict": "same", "note": "Both explain lack of microphone permission and suggest solutions."}
+{"model": "qwen3:14b", "key": "quest.task.met.wrong", "verdict": "same", "note": "Both indicate an incorrect answer and ask to think again."}
+{"model": "qwen3:14b", "key": "quest.task.map", "verdict": "shifted", "note": "English adds 'name the street view' which is not explicitly in Chinese."}
+{"model": "qwen3:14b", "key": "map.quiz.count", "verdict": "same", "note": "Both indicate the current place out of total places."}
+{"model": "qwen3:14b", "key": "map.quiz.ask", "verdict": "same", "note": "Both ask for the location of the place."}
+{"model": "qwen3:14b", "key": "map.quiz.right", "verdict": "shifted", "note": "English adds 'its heart is beating on the map' not present in Chinese."}
+{"model": "qwen3:14b", "key": "map.quiz.go", "verdict": "same", "note": "Both convey the same instruction, though phrased differently."}
+{"model": "qwen3:14b", "key": "map.quiz.wrong", "verdict": "same", "note": "Both indicate the need to look again, phrased differently."}
+{"model": "qwen3:14b", "key": "map.quiz.photo", "verdict": "same", "note": "Both label the section as 'Photo', with no difference in meaning."}
+{"model": "qwen3:14b", "key": "quest.task.map.found", "verdict": "same", "note": "Both indicate the number of items found out of the total."}
+{"model": "qwen3:14b", "key": "quest.task.moments", "verdict": "same", "note": "Both describe the level's task, though phrased differently."}
+{"model": "qwen3:14b", "key": "quest.task.moments.ordered", "verdict": "same", "note": "Both indicate that the order is correct, though phrased differently."}
+{"model": "qwen3:14b", "key": "quest.task.moments.check", "verdict": "same", "note": "Both indicate completion, though phrased differently."}
+{"model": "qwen3:14b", "key": "quest.task.moments.wrong", "verdict": "same", "note": "Both indicate the order is incorrect and to try again."}
+{"model": "qwen3:14b", "key": "quest.task.gomoku", "verdict": "same", "note": "Both convey the same message about the level and the game mechanics."}
+{"model": "qwen3:14b", "key": "quest.task.songs", "verdict": "same", "note": "Both describe the task of listening and selecting the song title."}
+{"model": "qwen3:14b", "key": "songs.title", "verdict": "same", "note": "Both refer to a collection of songs, with slight wording differences."}
+{"model": "qwen3:14b", "key": "songs.subtitle", "verdict": "same", "note": "Both describe the task of listening to song passages and selecting titles."}
+{"model": "qwen3:14b", "key": "songs.count", "verdict": "same", "note": "Both indicate the current song number out of a total."}
+{"model": "qwen3:14b", "key": "songs.play", "verdict": "same", "note": "Both refer to the action of starting playback."}
+{"model": "qwen3:14b", "key": "songs.pause", "verdict": "same", "note": "Both refer to the action of stopping playback."}
+{"model": "qwen3:14b", "key": "songs.tap", "verdict": "same", "note": "Both instruct the user to tap the record to listen to a passage."}
+{"model": "qwen3:14b", "key": "songs.tap.embed", "verdict": "same", "note": "Both indicate the action of tapping a record to play a song."}
+{"model": "qwen3:14b", "key": "songs.embed.qq", "verdict": "same", "note": "Both indicate that the title is hidden for now on QQ Music."}
+{"model": "qwen3:14b", "key": "songs.embed.yt", "verdict": "same", "note": "Both indicate that the title is hidden for now on YouTube."}
+{"model": "qwen3:14b", "key": "songs.source.yt", "verdict": "same", "note": "Both suggest trying YouTube if there is no sound."}
+{"model": "qwen3:14b", "key": "songs.source.qq", "verdict": "same", "note": "Both suggest trying QQ Music if there is no sound."}
+{"model": "qwen3:14b", "key": "songs.listening", "verdict": "same", "note": "Both ask which song is playing."}
+{"model": "qwen3:14b", "key": "songs.missing", "verdict": "same", "note": "Both state the song file is not available and suggest choosing based on feeling."}
+{"model": "qwen3:14b", "key": "songs.which", "verdict": "same", "note": "Both refer to the song title."}
+{"model": "qwen3:14b", "key": "songs.next", "verdict": "same", "note": "Both indicate moving to the next song."}
+{"model": "qwen3:14b", "key": "songs.prev", "verdict": "same", "note": "Both indicate moving to the previous song."}
+{"model": "qwen3:14b", "key": "songs.right", "verdict": "same", "note": "Both confirm that the correct song has been selected."}
+{"model": "qwen3:14b", "key": "songs.wrong", "verdict": "same", "note": "Both reject the current song and suggest listening again."}
+{"model": "qwen3:14b", "key": "songs.listen.first", "verdict": "same", "note": "Both suggest listening before making a choice."}
+{"model": "qwen3:14b", "key": "ring.v1.name", "verdict": "same", "note": "Both describe a product version and name."}
+{"model": "qwen3:14b", "key": "ring.v1.date", "verdict": "same", "note": "Both represent the same date in different formats."}
+{"model": "qwen3:14b", "key": "ring.v1.note", "verdict": "same", "note": "Both describe the same jewelry design and its drawbacks."}
+{"model": "qwen3:14b", "key": "ring.v2.name", "verdict": "shifted", "note": "English adds 'flush set' instead of '嵌入式', which implies a different style."}
+{"model": "qwen3:14b", "key": "ring.v2.date", "verdict": "same", "note": "Date format differs but represents the same date."}
+{"model": "qwen3:14b", "key": "ring.v2.note", "verdict": "same", "note": "Both describe the same design details, though phrased differently."}
+{"model": "qwen3:14b", "key": "ring.eyebrow", "verdict": "shifted", "note": "English softens the idea from '未说出口' to 'not yet asked'."}
+{"model": "qwen3:14b", "key": "ring.title", "verdict": "same", "note": "Direct translation of '子午线' as 'meridian'."}
+{"model": "qwen3:14b", "key": "ring.subtitle", "verdict": "shifted", "note": "English omits the detail about the sapphire hiding the meeting coordinates."}
+{"model": "qwen3:14b", "key": "ring.history.title", "verdict": "same", "note": "Direct translation of '设计历程' as 'Design history'."}
+{"model": "qwen3:14b", "key": "ring.history.text", "verdict": "same", "note": "Both describe the same modification and viewing options."}
+{"model": "qwen3:14b", "key": "ring.history.view", "verdict": "same", "note": "Both convey the action of viewing in 3D, with different wording."}
+{"model": "qwen3:14b", "key": "ring.hint", "verdict": "same", "note": "Both describe drag and scroll actions for rotation and zoom."}
+{"model": "qwen3:14b", "key": "ring.tryon.first", "verdict": "shifted", "note": "Chinese includes 'put it on your hand', English omits this detail."}
+{"model": "qwen3:14b", "key": "ring.shot", "verdict": "same", "note": "Both mean to take a photo, with identical wording."}
+{"model": "qwen3:14b", "key": "ring.shot.save", "verdict": "same", "note": "Both mean to save a photo, with identical wording."}
+{"model": "qwen3:14b", "key": "ring.shot.close", "verdict": "same", "note": "Both mean to take another photo, with identical wording."}
+{"model": "qwen3:14b", "key": "ring.together.title", "verdict": "different", "note": "Chinese means 'take a photo from afar', English means 'together, apart'."}
+{"model": "qwen3:14b", "key": "ring.together.text", "verdict": "shifted", "note": "English adds details about processing and not uploading photos."}
+{"model": "qwen3:14b", "key": "ring.together.hers", "verdict": "same", "note": "Direct translation of name and action."}
+{"model": "qwen3:14b", "key": "ring.together.his", "verdict": "same", "note": "Direct translation of name and action."}
+{"model": "qwen3:14b", "key": "ring.together.save", "verdict": "same", "note": "Equivalent action described in both languages."}
+{"model": "qwen3:14b", "key": "ring.together.note", "verdict": "shifted", "note": "Chinese specifies 'two photos,' English says 'both photos.'"}
+{"model": "qwen3:14b", "key": "ring.tryon", "verdict": "same", "note": "Direct translation of action."}
+{"model": "qwen3:14b", "key": "ring.tryon.exit", "verdict": "same", "note": "Direct translation of action."}
+{"model": "qwen3:14b", "key": "ring.tryon.flip", "verdict": "same", "note": "Direct translation of action."}
+{"model": "qwen3:14b", "key": "ring.tryon.starting", "verdict": "same", "note": "Equivalent description of ongoing action."}
+{"model": "qwen3:14b", "key": "ring.tryon.hint", "verdict": "same", "note": "Both instruct to hold hand up with back to camera."}
+{"model": "qwen3:14b", "key": "ring.tryon.privacy", "verdict": "same", "note": "Both state video remains on device and is not uploaded."}
+{"model": "qwen3:14b", "key": "ring.tryon.denied", "verdict": "shifted", "note": "English adds 'try-on photo' instead of '试戴拍照'."}
+{"model": "qwen3:14b", "key": "ring.hers", "verdict": "same", "note": "Both refer to possession belonging to 'she'."}
+{"model": "qwen3:14b", "key": "ring.his", "verdict": "same", "note": "Both refer to possession belonging to 'he'."}
+{"model": "qwen3:14b", "key": "ring.fact.names", "verdict": "same", "note": "Both describe inscriptions on items for 'her' and 'him'."}
+{"model": "qwen3:14b", "key": "ring.loading", "verdict": "same", "note": "Both indicate a process of polishing."}
+{"model": "qwen3:14b", "key": "ring.view.outside", "verdict": "same", "note": "Both direct attention to the front."}
+{"model": "qwen3:14b", "key": "ring.view.inside", "verdict": "same", "note": "Both mean to look inside, using different wording."}
+{"model": "qwen3:14b", "key": "ring.fact.met", "verdict": "same", "note": "Both refer to the day they met, with different phrasing."}
+{"model": "qwen3:14b", "key": "ring.fact.coords", "verdict": "same", "note": "Both indicate a location where they meet, with different wording."}
+{"model": "qwen3:14b", "key": "ring.fact.compass", "verdict": "same", "note": "Both describe the ring's design, using different expressions."}
+{"model": "qwen3:14b", "key": "ring.fact.sapphire", "verdict": "same", "note": "Both mention a hidden sapphire visible only to one person."}
+{"model": "qwen3:14b", "key": "lang.toggle", "verdict": "same", "note": "Both indicate language options, using different labels."}
+{"model": "qwen3:14b", "key": "home.eyebrow", "verdict": "same", "note": "Both state the date and person's birthday, with different phrasing."}
+{"model": "qwen3:14b", "key": "home.greeting", "verdict": "same", "note": "Both express birthday wishes, with different formatting."}
+{"model": "qwen3:14b", "key": "home.greeting.yifan", "verdict": "same", "note": "Both state the same information about Jingyi's birthday."}
+{"model": "qwen3:14b", "key": "home.subline", "verdict": "same", "note": "Both convey the same message about the website and the beginning of their story."}
+{"model": "qwen3:14b", "key": "home.counter.prefix", "verdict": "different", "note": "Chinese is incomplete, English says 'Day' which is unrelated."}
+{"model": "qwen3:14b", "key": "home.counter.suffix", "verdict": "different", "note": "Chinese says '天' (day), English says 'since we met' — different meanings."}
+{"model": "qwen3:14b", "key": "home.clock.her", "verdict": "same", "note": "Both list location and name in the same order."}
+{"model": "qwen3:14b", "key": "home.clock.him", "verdict": "same", "note": "Both list location and name in the same order."}
+{"model": "qwen3:14b", "key": "home.clock.day", "verdict": "same", "note": "Both refer to the time of day as 'daytime'."}
+{"model": "qwen3:14b", "key": "home.clock.night", "verdict": "shifted", "note": "Chinese says '夜晚' (night), English says 'Night' — same meaning but different wording."}
+{"model": "qwen3:14b", "key": "home.diff", "verdict": "same", "note": "Both convey the same message about time difference and shared moon."}
+{"model": "qwen3:14b", "key": "home.countdown.title", "verdict": "shifted", "note": "English adds 'board' and drops 'fly' from Chinese."}
+{"model": "qwen3:14b", "key": "home.countdown.together", "verdict": "same", "note": "Both express joy at finally meeting."}
+{"model": "qwen3:14b", "key": "home.countdown.days", "verdict": "different", "note": "Chinese says '天' (days), English says 'days' but in different context."}
+{"model": "qwen3:14b", "key": "home.countdown.hours", "verdict": "same", "note": "Both say 'hours' in their respective languages."}
+{"model": "qwen3:14b", "key": "home.countdown.minutes", "verdict": "same", "note": "Both say 'minutes' in their respective languages."}
+{"model": "qwen3:14b", "key": "home.letter.title", "verdict": "same", "note": "Both refer to a birthday letter addressed to the recipient."}
+{"model": "qwen3:14b", "key": "map.title", "verdict": "same", "note": "Both refer to a map representing love."}
+{"model": "qwen3:14b", "key": "map.story", "verdict": "same", "note": "Both convey the same action of playing a story."}
+{"model": "qwen3:14b", "key": "map.next", "verdict": "same", "note": "Both indicate the next destination in a journey."}
+{"model": "qwen3:14b", "key": "map.finale", "verdict": "same", "note": "Both indicate the final destination in a journey."}
+{"model": "qwen3:14b", "key": "map.close", "verdict": "same", "note": "Both indicate the action of closing something."}
+{"model": "qwen3:14b", "key": "map.meeting", "verdict": "same", "note": "Both indicate the location of the next meeting."}
+{"model": "qwen3:14b", "key": "map.media.missing", "verdict": "same", "note": "Both indicate the photo is still being sent."}
+{"model": "qwen3:14b", "key": "map.flight", "verdict": "same", "note": "Both provide identical flight information."}
+{"model": "qwen3:14b", "key": "map.zoom.in", "verdict": "same", "note": "Both indicate the action of zooming in."}
+{"model": "qwen3:14b", "key": "map.zoom.out", "verdict": "same", "note": "Both indicate reducing the view, though using different terms."}
+{"model": "qwen3:14b", "key": "quest.task.tattoo", "verdict": "same", "note": "Both describe the level task, with minor wording differences."}
+{"model": "qwen3:14b", "key": "tattoo.title", "verdict": "same", "note": "Direct translation of '纹身' as 'tattoo' is accurate."}
+{"model": "qwen3:14b", "key": "tattoo.subtitle", "verdict": "same", "note": "Both describe creating a tattoo by hand for a person."}
+{"model": "qwen3:14b", "key": "tattoo.spot", "verdict": "same", "note": "Both refer to the location or position."}
+{"model": "qwen3:14b", "key": "tattoo.arm", "verdict": "same", "note": "Both refer to the arm."}
+{"model": "qwen3:14b", "key": "tattoo.shoulder", "verdict": "same", "note": "Both refer to the shoulder."}
+{"model": "qwen3:14b", "key": "tattoo.canvas", "verdict": "shifted", "note": "English adds 'to write' which is not explicitly in Chinese."}
+{"model": "qwen3:14b", "key": "tattoo.undo", "verdict": "same", "note": "Both mean to undo a single action, though 'stroke' is more general than '一笔'."}
+{"model": "qwen3:14b", "key": "tattoo.clear", "verdict": "same", "note": "Both mean to erase and restart, with similar wording and intent."}
+{"model": "qwen3:14b", "key": "tattoo.ink", "verdict": "same", "note": "Both mean to apply ink permanently, though '纹上去' is more literal."}
+{"model": "qwen3:14b", "key": "tattoo.more", "verdict": "same", "note": "Both encourage more writing to complete a tattoo, with similar phrasing."}
+{"model": "qwen3:14b", "key": "tattoo.hint", "verdict": "same", "note": "Both list examples of what can be written, with similar content and intent."}
+{"model": "qwen3:14b", "key": "tattoo.done", "verdict": "shifted", "note": "Chinese specifies 'for {name}', while English says 'yours, for {name}'."}
+{"model": "qwen3:14b", "key": "tattoo.again", "verdict": "same", "note": "Both mean to redo a tattoo, with similar wording and intent."}
+{"model": "qwen3:14b", "key": "tattoo.save", "verdict": "same", "note": "Both mean to save and send as a picture, with similar wording."}
+{"model": "qwen3:14b", "key": "tattoo.save.failed", "verdict": "same", "note": "Both convey the same message about saving a picture via screenshot."}
+{"model": "qwen3:14b", "key": "tattoo.for", "verdict": "same", "note": "Both refer to a tattoo for a person named {name}."}
+{"model": "qwen3:14b", "key": "moments.title", "verdict": "same", "note": "Both refer to a collection of moments, though phrased differently."}
+{"model": "qwen3:14b", "key": "moments.subtitle", "verdict": "same", "note": "Both express the idea of counting days from a specific date."}
+{"model": "qwen3:14b", "key": "moments.day", "verdict": "same", "note": "Both refer to a specific day numbered {n}."}
+{"model": "qwen3:14b", "key": "moments.count", "verdict": "shifted", "note": "Chinese says 'already recorded {n} moments'; English adds 'and counting' for emphasis."}
+{"model": "qwen3:14b", "key": "moments.more", "verdict": "same", "note": "Both express the idea of many more things to come."}
+{"model": "qwen3:14b", "key": "gomoku.title", "verdict": "different", "note": "Chinese refers to a game, English provides its name in English."}
+{"model": "qwen3:14b", "key": "gomoku.subtitle", "verdict": "same", "note": "Both describe the first game on Zoom, with colors and rules."}
+{"model": "qwen3:14b", "key": "gomoku.puzzle", "verdict": "same", "note": "Both indicate the current position and the winning condition."}
+{"model": "qwen3:14b", "key": "gomoku.solved", "verdict": "same", "note": "Both refer to the position and the goal of five in a row."}
+{"model": "qwen3:14b", "key": "gomoku.heart", "verdict": "same", "note": "Both use metaphor to express unity among ten stones."}
+{"model": "qwen3:14b", "key": "gomoku.right", "verdict": "same", "note": "Both emphasize the key point or idea being made."}
+{"model": "qwen3:14b", "key": "gomoku.wrong", "verdict": "same", "note": "Both state that the move does not yet win and suggest reconsideration."}
+{"model": "qwen3:14b", "key": "gomoku.cell", "verdict": "same", "note": "Both specify a position using row and column numbers."}
+{"model": "qwen3:14b", "key": "quest.level.stars", "verdict": "different", "note": "Chinese refers to zodiac signs, English lists constellations."}
+{"model": "qwen3:14b", "key": "quest.story.stars", "verdict": "same", "note": "Both describe Libra and Scorpio being close in the sky."}
+{"model": "qwen3:14b", "key": "quest.task.puzzle", "verdict": "same", "note": "Both instruct to swap two tiles to reassemble the photo."}
+{"model": "qwen3:14b", "key": "quest.task.puzzle.done", "verdict": "same", "note": "Both indicate the photo is complete again."}
+{"model": "qwen3:14b", "key": "quest.task.puzzle.shuffle", "verdict": "same", "note": "Both refer to selecting another photo."}
+{"model": "qwen3:14b", "key": "quest.task.stars", "verdict": "same", "note": "Both describe the level task and progress."}
+{"model": "qwen3:14b", "key": "stars.hint", "verdict": "same", "note": "Both refer to displaying constellation figures."}
+{"model": "qwen3:14b", "key": "stars.unhint", "verdict": "same", "note": "Both refer to hiding constellation figures."}
+{"model": "qwen3:14b", "key": "stars.miss", "verdict": "same", "note": "Both advise trying a different star due to no connection."}
+{"model": "qwen3:14b", "key": "stars.again", "verdict": "same", "note": "Both indicate the line is already connected/drawn."}
+{"model": "qwen3:14b", "key": "stars.done.one", "verdict": "same", "note": "Both indicate completion of {name}, though phrased differently."}
+{"model": "qwen3:14b", "key": "stars.claws", "verdict": "same", "note": "Both explain the origin of the names of Libra's stars."}
+{"model": "qwen3:14b", "key": "quest.task.poems", "verdict": "same", "note": "Both describe the task of restoring missing characters in love poems."}
+{"model": "qwen3:14b", "key": "ring.task", "verdict": "same", "note": "Both describe the task of trying on a ring and taking a photo."}
+{"model": "qwen3:14b", "key": "poems.title", "verdict": "different", "note": "Chinese refers to 'us in poetry,' English refers to 'old verse.'"}
+{"model": "qwen3:14b", "key": "poems.subtitle", "verdict": "same", "note": "Both describe the task of restoring missing parts of love poems."}
+{"model": "qwen3:14b", "key": "poems.count", "verdict": "same", "note": "Both indicate the current line number out of total lines."}
+{"model": "qwen3:14b", "key": "poems.bank", "verdict": "same", "note": "Both indicate selectable characters, though phrased differently."}
+{"model": "qwen3:14b", "key": "poems.box", "verdict": "same", "note": "Both refer to a specific character by number."}
+{"model": "qwen3:14b", "key": "poems.hint", "verdict": "same", "note": "Both indicate showing one character."}
+{"model": "qwen3:14b", "key": "poems.next", "verdict": "same", "note": "Both refer to the next line of text."}
+{"model": "qwen3:14b", "key": "poems.prev", "verdict": "same", "note": "Both refer to the previous line of text."}
+{"model": "qwen3:14b", "key": "poems.right", "verdict": "same", "note": "Both indicate correctness or confirmation."}
+{"model": "qwen3:14b", "key": "poems.wrong", "verdict": "shifted", "note": "English adds 'how it goes' which is not in Chinese."}
+{"model": "qwen3:14b", "key": "stars.title", "verdict": "different", "note": "Chinese refers to zodiac signs, English to constellations."}
+{"model": "qwen3:14b", "key": "stars.subtitle", "verdict": "same", "note": "Both convey the same message about dates, constellations, and drawing stars."}
+{"model": "qwen3:14b", "key": "puzzle.title", "verdict": "same", "note": "Both refer to the same concept, '拼图' and 'Puzzle'."}
+{"model": "qwen3:14b", "key": "puzzle.subtitle.him", "verdict": "same", "note": "Both describe a photo of Yifan in nine pieces to be reassembled."}
+{"model": "qwen3:14b", "key": "puzzle.subtitle.her", "verdict": "same", "note": "Both describe a photo of Jingyi in nine pieces to be reassembled."}
+{"model": "qwen3:14b", "key": "quest.celebrate.listen", "verdict": "same", "note": "Both refer to the action of listening."}
+{"model": "qwen3:14b", "key": "letter.title", "verdict": "same", "note": "Both refer to the same concept, '最后一封信' and 'The Last Letter'."}
+{"model": "qwen3:14b", "key": "letter.eyebrow", "verdict": "same", "note": "Both refer to the same concept, '尾声' and 'Epilogue'."}
+{"model": "qwen3:14b", "key": "letter.locked", "verdict": "same", "note": "Both convey the same condition for the letter to open."}
+{"model": "qwen3:14b", "key": "letter.locked.one", "verdict": "shifted", "note": "Chinese mentions 'one person missing'; English says 'one of you is still on the way.'"}
+{"model": "qwen3:14b", "key": "letter.back", "verdict": "same", "note": "Both convey returning to the journey, with minor wording differences."}
+{"model": "qwen3:14b", "key": "journey.epilogue", "verdict": "same", "note": "Both refer to an epilogue and the last letter, with minor wording differences."}
+{"model": "qwen3:14b", "key": "gate.eyebrow", "verdict": "same", "note": "Both indicate the site is for two people, with minor wording differences."}
+{"model": "qwen3:14b", "key": "gate.title", "verdict": "same", "note": "Both instruct the user to enter a password."}
+{"model": "qwen3:14b", "key": "gate.question", "verdict": "same", "note": "Both refer to 'password,' with minor wording differences."}
+{"model": "qwen3:14b", "key": "gate.placeholder", "verdict": "same", "note": "Both specify the password should be eight digits."}
+{"model": "qwen3:14b", "key": "gate.enter", "verdict": "same", "note": "Both indicate the action of entering, with minor wording differences."}
+{"model": "qwen3:14b", "key": "gate.wrong", "verdict": "same", "note": "Both convey the same message about incorrect password and trying again."}
+{"model": "qwen3:14b", "key": "ring.intro.skip", "verdict": "same", "note": "Both indicate the action of skipping."}
+{"model": "qwen3:14b", "key": "ring.intro.replay", "verdict": "same", "note": "Both refer to watching the opening again."}
+{"model": "qwen3:14b", "key": "world.title", "verdict": "same", "note": "Both refer to the same location, Yi Town."}
+{"model": "qwen3:14b", "key": "world.subtitle", "verdict": "same", "note": "Both describe entering a level by approaching a door."}
+{"model": "qwen3:14b", "key": "world.intro.keys", "verdict": "same", "note": "Both provide the same welcome message and instructions."}
+{"model": "qwen3:14b", "key": "world.intro.touch", "verdict": "shifted", "note": "English specifies pressing 'A' while Chinese says '按 A' (press A)."}
+{"model": "qwen3:14b", "key": "world.intro.go", "verdict": "different", "note": "Chinese says '出发' (let's go), English says 'Let’s go' but with a slash."}
+{"model": "qwen3:14b", "key": "world.hint.keys", "verdict": "same", "note": "Both describe movement and interaction methods with slight wording differences."}
+{"model": "qwen3:14b", "key": "world.hint.touch", "verdict": "shifted", "note": "English omits 'Esc to close' and replaces 'Enter / Space' with 'A'."}
+{"model": "qwen3:14b", "key": "world.enter", "verdict": "same", "note": "Both mean 'Go in' with direct translation."}
+{"model": "qwen3:14b", "key": "world.again", "verdict": "shifted", "note": "English adds 'again' for emphasis, slightly different phrasing."}
+{"model": "qwen3:14b", "key": "world.later", "verdict": "same", "note": "Both mean 'Not now' with direct translation."}
+{"model": "qwen3:14b", "key": "world.close", "verdict": "same", "note": "Both mean 'Close' with direct translation."}
+{"model": "qwen3:14b", "key": "world.list", "verdict": "same", "note": "Both mean 'List view' with direct translation."}
+{"model": "qwen3:14b", "key": "world.town", "verdict": "shifted", "note": "English adds 'the' and 'Back to' for clarity."}
+{"model": "qwen3:14b", "key": "world.cleared.tag", "verdict": "same", "note": "Both indicate completion of a level or task."}
+{"model": "qwen3:14b", "key": "cs.eyebrow", "verdict": "same", "note": "Both refer to the same location with city and state."}
+{"model": "qwen3:14b", "key": "cs.title", "verdict": "same", "note": "Both refer to a day in Yifan's life, with different phrasing."}
+{"model": "qwen3:14b", "key": "cs.subtitle", "verdict": "shifted", "note": "English adds 'on this side of the ocean' and uses 'the' before locations."}
+{"model": "qwen3:14b", "key": "cs.now", "verdict": "same", "note": "Both state the time in College Station and Yifan's location."}
+{"model": "qwen3:14b", "key": "cs.me", "verdict": "shifted", "note": "English uses 'here' instead of specifying 'College Station'."}
+{"model": "qwen3:14b", "key": "cs.stop.home", "verdict": "same", "note": "Both refer to the same location with different phrasing."}
+{"model": "qwen3:14b", "key": "cs.stop.southside", "verdict": "same", "note": "Both refer to the same location with different phrasing."}
+{"model": "qwen3:14b", "key": "cs.stop.office", "verdict": "same", "note": "Both refer to the same location with different wording."}
+{"model": "qwen3:14b", "key": "cs.stop.golf", "verdict": "same", "note": "Both refer to the same location with different wording."}
+{"model": "qwen3:14b", "key": "cs.stop.rec", "verdict": "same", "note": "Both refer to the same location with different wording."}
+{"model": "qwen3:14b", "key": "cs.stop.pool", "verdict": "different", "note": "Chinese refers to a building, English refers to a specific area."}
+{"model": "qwen3:14b", "key": "cs.stop.grocery", "verdict": "different", "note": "Chinese refers to a general store, English refers to a grocery store."}
+{"model": "qwen3:14b", "key": "cs.story.home", "verdict": "shifted", "note": "English adds details about unit number and calling instead of video."}
+{"model": "qwen3:14b", "key": "cs.story.southside", "verdict": "shifted", "note": "English reorders and softens the sequence of actions."}
+{"model": "qwen3:14b", "key": "cs.story.office", "verdict": "same", "note": "Both describe the same location and activities with different wording."}
+{"model": "qwen3:14b", "key": "cs.story.golf", "verdict": "same", "note": "Both convey the same message about playing golf in the afternoon."}
+{"model": "qwen3:14b", "key": "cs.story.rec", "verdict": "same", "note": "Both describe going to the gym and sending a message."}
+{"model": "qwen3:14b", "key": "cs.story.pool", "verdict": "same", "note": "Both mention swimming after training to relieve stress."}
+{"model": "qwen3:14b", "key": "cs.story.grocery", "verdict": "same", "note": "Both mention buying groceries and cooking for the other person."}
+{"model": "qwen3:14b", "key": "world.sign.name", "verdict": "same", "note": "Both refer to a signpost."}
+{"model": "qwen3:14b", "key": "world.sign.cs", "verdict": "same", "note": "Both mention College Station and suggest seeing Yifan’s day."}
+{"model": "qwen3:14b", "key": "world.sign.sz", "verdict": "same", "note": "Both mention Shenzhen and suggest seeing Jingyi’s day."}
+{"model": "qwen3:14b", "key": "world.back.town", "verdict": "shifted", "note": "Chinese is more concise; English adds 'the' and offers two translations."}
+{"model": "qwen3:14b", "key": "world.sign.go", "verdict": "same", "note": "Both mean 'go and see'; wording differs but message is the same."}
+{"model": "qwen3:14b", "key": "world.cs", "verdict": "same", "note": "Both refer to 'a day of Yifan'; wording differs but message is the same."}
+{"model": "qwen3:14b", "key": "world.mailbox.name", "verdict": "same", "note": "Both refer to 'mailbox'; wording is identical."}
+{"model": "qwen3:14b", "key": "world.mailbox.empty", "verdict": "shifted", "note": "Chinese says 'wait for their voice notes'; English adds 'for now' and 'go here'."}
+{"model": "qwen3:14b", "key": "world.mailbox.line", "verdict": "same", "note": "Both indicate {name} left {n} voice notes and invite to listen."}
+{"model": "qwen3:14b", "key": "music.on", "verdict": "same", "note": "Both mean 'play music'; wording is identical."}
+{"model": "qwen3:14b", "key": "music.off", "verdict": "same", "note": "Both mean 'pause'; wording is identical."}
+{"model": "qwen3:14b", "key": "music.next", "verdict": "same", "note": "Both mean 'next song'; wording is identical."}
+{"model": "qwen3:14b", "key": "world.sz", "verdict": "same", "note": "Both express the same title, with slight wording differences."}
+{"model": "qwen3:14b", "key": "sz.eyebrow", "verdict": "same", "note": "Both list the location in the same format."}
+{"model": "qwen3:14b", "key": "sz.title", "verdict": "same", "note": "Duplicate of pair 1, same title with wording differences."}
+{"model": "qwen3:14b", "key": "sz.subtitle", "verdict": "same", "note": "Both describe the same sequence of locations."}
+{"model": "qwen3:14b", "key": "sz.now", "verdict": "same", "note": "Both state the time and location of Jingyi."}
+{"model": "qwen3:14b", "key": "sz.me", "verdict": "shifted", "note": "English uses 'here' instead of specifying Shenzhen."}
+{"model": "qwen3:14b", "key": "sz.stop.home", "verdict": "same", "note": "Both refer to the same location."}
+{"model": "qwen3:14b", "key": "sz.stop.tesla", "verdict": "different", "note": "Chinese refers to the company, English refers to the car."}
+{"model": "qwen3:14b", "key": "sz.stop.office", "verdict": "same", "note": "Direct translation of company name."}
+{"model": "qwen3:14b", "key": "sz.stop.lunch", "verdict": "same", "note": "Direct translation of meal time."}
+{"model": "qwen3:14b", "key": "sz.stop.bay", "verdict": "same", "note": "Direct translation of geographical location."}
+{"model": "qwen3:14b", "key": "sz.story.home", "verdict": "same", "note": "Both describe cats waking and interacting with Yifan."}
+{"model": "qwen3:14b", "key": "sz.story.tesla", "verdict": "same", "note": "Both describe driving to Tencent and replying to Yifan."}
+{"model": "qwen3:14b", "key": "sz.story.office", "verdict": "same", "note": "Both describe a product manager's daily routine."}
+{"model": "qwen3:14b", "key": "sz.story.lunch", "verdict": "same", "note": "Both describe going to the canteen and leaving a message for Yifan."}
+{"model": "qwen3:14b", "key": "sz.story.bay", "verdict": "shifted", "note": "English adds emotional tone and slight rephrasing of the marriage condition."}
+{"model": "qwen3:14b", "key": "sz.cat.coffee", "verdict": "same", "note": "Both convey that coffee waits for Jingyi by the door, using different wording."}
+{"model": "qwen3:14b", "key": "sz.cat.duoduo", "verdict": "same", "note": "Both describe Duoduo lying in the sun and looking up at the sound of keys."}
+{"model": "qwen3:14b", "key": "sync.eyebrow", "verdict": "same", "note": "Both express the idea of two phones and one journey, using different phrasing."}
+{"model": "qwen3:14b", "key": "sync.title", "verdict": "same", "note": "Both mean to transfer progress, using different wording."}
+{"model": "qwen3:14b", "key": "sync.subtitle", "verdict": "same", "note": "Both explain that progress is on each phone and the letter opens after both finish."}
+{"model": "qwen3:14b", "key": "sync.mine", "verdict": "same", "note": "Both refer to the code belonging to a specific name."}
+{"model": "qwen3:14b", "key": "sync.mine.hint", "verdict": "same", "note": "Both explain that the code changes with progress and should be resent."}
+{"model": "qwen3:14b", "key": "sync.copy.link", "verdict": "same", "note": "Both mean to copy a link, using different wording."}
+{"model": "qwen3:14b", "key": "sync.copy.code", "verdict": "same", "note": "Both mean 'copy code'; wording differs but meaning is identical."}
+{"model": "qwen3:14b", "key": "sync.share", "verdict": "same", "note": "Both mean 'share'; wording differs but meaning is identical."}
+{"model": "qwen3:14b", "key": "sync.share.text", "verdict": "same", "note": "Both indicate levels cleared and prompt to open; wording differs."}
+{"model": "qwen3:14b", "key": "sync.copied", "verdict": "same", "note": "Both indicate copying and sending; wording differs."}
+{"model": "qwen3:14b", "key": "sync.theirs", "verdict": "same", "note": "Both mean 'enter {name}’s code'; wording differs."}
+{"model": "qwen3:14b", "key": "sync.theirs.hint", "verdict": "shifted", "note": "English adds 'only ever goes up' for emphasis; Chinese is more direct."}
+{"model": "qwen3:14b", "key": "sync.placeholder", "verdict": "same", "note": "Both provide an example code; wording differs."}
+{"model": "qwen3:14b", "key": "sync.merge", "verdict": "different", "note": "Chinese means 'merge in'; English is ambiguous between 'merge' and other actions."}
+{"model": "qwen3:14b", "key": "sync.merged", "verdict": "same", "note": "Both convey the same message about progress in the game."}
+{"model": "qwen3:14b", "key": "sync.bad", "verdict": "shifted", "note": "English adds 'one of ours' which is not in Chinese."}
+{"model": "qwen3:14b", "key": "sync.back", "verdict": "same", "note": "Both indicate returning to the town."}
+{"model": "qwen3:14b", "key": "world.sync", "verdict": "different", "note": "Chinese refers to 'progress synchronization', English says 'carry progress'."}
+{"model": "qwen3:14b", "key": "world.partner.sync", "verdict": "same", "note": "Both refer to bringing someone's progress."}
+{"model": "qwen3:14b", "key": "world.sound.on", "verdict": "same", "note": "Both indicate sound is on."}
+{"model": "qwen3:14b", "key": "world.sound.off", "verdict": "same", "note": "Both indicate sound is off."}
+{"model": "qwen3:14b", "key": "world.cat.coffee", "verdict": "same", "note": "Both refer to the item 'coffee'."}
+{"model": "qwen3:14b", "key": "world.cat.coffee.guard", "verdict": "same", "note": "Both convey the same message with slight differences in wording."}
+{"model": "qwen3:14b", "key": "world.cat.coffee.rest", "verdict": "same", "note": "Both describe the same action with slight differences in phrasing."}
+{"model": "qwen3:14b", "key": "world.cat.duoduo", "verdict": "same", "note": "Direct translation with no change in meaning."}
+{"model": "qwen3:14b", "key": "world.cat.duoduo.guard", "verdict": "same", "note": "Both convey the same message with slight differences in wording."}
+{"model": "qwen3:14b", "key": "world.cat.duoduo.rest", "verdict": "same", "note": "Both describe the same action with slight differences in phrasing."}
+{"model": "qwen3:14b", "key": "world.partner.line", "verdict": "shifted", "note": "English adds 'levels' which is not explicitly stated in Chinese."}
+{"model": "qwen3:14b", "key": "world.partner.epilogue", "verdict": "same", "note": "Both convey the same message with slight differences in wording."}
+{"model": "qwen3:14b", "key": "world.partner.epilogue.go", "verdict": "same", "note": "Both convey the same instruction with slight differences in phrasing."}
+{"model": "qwen3:14b", "key": "guide.hello", "verdict": "same", "note": "Both convey the same message with slight differences in wording."}
+{"model": "qwen3:14b", "key": "guide.ask.next", "verdict": "same", "note": "Both ask about the next step, using different phrasing."}
+{"model": "qwen3:14b", "key": "guide.ask.about", "verdict": "same", "note": "Both ask about the location, with slight wording differences."}
+{"model": "qwen3:14b", "key": "guide.ask.levels", "verdict": "shifted", "note": "English uses 'levels' while Chinese says '关', which may imply different concepts."}
+{"model": "qwen3:14b", "key": "guide.ask.town", "verdict": "same", "note": "Both ask about other things in town, with minor phrasing differences."}
+{"model": "qwen3:14b", "key": "guide.ask.me", "verdict": "same", "note": "Both ask about identity, with slight wording differences."}
+{"model": "qwen3:14b", "key": "guide.back", "verdict": "shifted", "note": "English says 'Something else' while Chinese says '换个问题', which is more direct."}
+{"model": "qwen3:14b", "key": "guide.bye", "verdict": "same", "note": "Both express ending the conversation and thanking."}
+{"model": "qwen3:14b", "key": "guide.take", "verdict": "same", "note": "Both express the same intent to be taken somewhere."}
+{"model": "qwen3:14b", "key": "guide.about", "verdict": "same", "note": "Both describe the town, its purpose, and the game mechanics."}
+{"model": "qwen3:14b", "key": "guide.me", "verdict": "same", "note": "Both introduce Rayford and explain his role and location."}
+{"model": "qwen3:14b", "key": "guide.me.yifan", "verdict": "shifted", "note": "Chinese refers to 'yourself,' English refers to 'Jingyi.'"}
+{"model": "qwen3:14b", "key": "guide.town", "verdict": "same", "note": "Both describe the cats, fountain, mailbox, and progress sync."}
+{"model": "qwen3:14b", "key": "guide.levels", "verdict": "same", "note": "Both state total levels and cleared levels."}
+{"model": "qwen3:14b", "key": "guide.next", "verdict": "same", "note": "Both state the next house number and title with a hint."}
+{"model": "qwen3:14b", "key": "guide.hint.met", "verdict": "same", "note": "Both describe the task of answering a question and stating a line."}
+{"model": "qwen3:14b", "key": "guide.hint.map", "verdict": "same", "note": "Both convey the same message about six places on a map hiding hearts."}
+{"model": "qwen3:14b", "key": "guide.hint.tattoo", "verdict": "same", "note": "Both describe writing or drawing and inking on another person's arm or shoulder."}
+{"model": "qwen3:14b", "key": "guide.hint.moments", "verdict": "same", "note": "Both describe ordering days and reassembling a photo."}
+{"model": "qwen3:14b", "key": "guide.hint.gomoku", "verdict": "shifted", "note": "English adds 'stone' and 'heart' while Chinese uses '子' and '心'."}
+{"model": "qwen3:14b", "key": "guide.hint.songs", "verdict": "same", "note": "Both describe listening to short segments of songs and identifying them."}
+{"model": "qwen3:14b", "key": "guide.hint.stars", "verdict": "different", "note": "Chinese asks to connect stars for constellations, English says to draw both."}
+{"model": "qwen3:14b", "key": "guide.hint.poems", "verdict": "same", "note": "Both describe completing missing characters in ancient poems."}
+{"model": "qwen3:14b", "key": "guide.hint.ring", "verdict": "same", "note": "Both describe the last house, sound, and taking a photo with an item."}
+{"model": "qwen3:14b", "key": "guide.intro.more", "verdict": "same", "note": "Direct translation of question, same meaning."}
+{"model": "qwen3:14b", "key": "world.portal.name", "verdict": "shifted", "note": "Chinese says '时空的洞' (hole in time/space), English says 'a hole in time'."}
+{"model": "qwen3:14b", "key": "world.portal.line", "verdict": "shifted", "note": "English adds 'you can hear bells' and changes '钟声' to 'bells'."}
+{"model": "qwen3:14b", "key": "world.portal.go", "verdict": "same", "note": "Direct translation of instruction, same meaning."}
+{"model": "qwen3:14b", "key": "guide.portal", "verdict": "shifted", "note": "English adds 'this time it is not a secret' and rephrases slightly."}
+{"model": "qwen3:14b", "key": "guide.wed", "verdict": "shifted", "note": "English rephrases '西装的秘密已经揭晓了' as 'The secret of the suit is out'."}
+{"model": "qwen3:14b", "key": "guide.wed.yifan", "verdict": "same", "note": "Direct translation of message, same meaning."}
+{"model": "qwen3:14b", "key": "guide.ask.birthday", "verdict": "shifted", "note": "English adds 'again' and uses 'prologue' instead of '序章'."}
+{"model": "qwen3:14b", "key": "world.birthday", "verdict": "same", "note": "Both refer to the beginning of a birthday event, using different terms."}
+{"model": "qwen3:14b", "key": "world.wedding", "verdict": "same", "note": "Both refer to a wedding, with slight differences in wording."}
+{"model": "qwen3:14b", "key": "letter.more", "verdict": "same", "note": "Both express the idea of something final to say."}
+{"model": "qwen3:14b", "key": "world.partner.wed", "verdict": "same", "note": "Both announce marriage and offer to replay the wedding."}
+{"model": "qwen3:14b", "key": "world.partner.wed.go", "verdict": "same", "note": "Both suggest watching the wedding again."}
+{"model": "qwen3:14b", "key": "dash.clinic.title", "verdict": "same", "note": "Both refer to a medical facility in a town."}
+{"model": "qwen3:14b", "key": "dash.clinic.blurb", "verdict": "same", "note": "Both describe a place to hide after conflict and find pre-written messages."}
+{"model": "qwen3:14b", "key": "dash.clinic.open", "verdict": "same", "note": "Both indicate accessibility without restrictions."}
+{"model": "qwen3:14b", "key": "world.clinic", "verdict": "same", "note": "Both refer to the same place, using different terms."}
+{"model": "qwen3:14b", "key": "clinic.eyebrow", "verdict": "same", "note": "Both indicate location and name, with different formatting."}
+{"model": "qwen3:14b", "key": "clinic.title", "verdict": "same", "note": "Both refer to the same place, with slight variation in article use."}
+{"model": "qwen3:14b", "key": "clinic.subtitle", "verdict": "shifted", "note": "English adds 'the other one' and changes 'TA' to 'the other one'."}
+{"model": "qwen3:14b", "key": "clinic.door", "verdict": "shifted", "note": "English omits 'you do not have to answer' and changes 'left the words ready' to 'left the words ready'."}
+{"model": "qwen3:14b", "key": "clinic.desk.eyebrow", "verdict": "same", "note": "Both refer to the same action, using different terms."}
+{"model": "qwen3:14b", "key": "clinic.desk.title", "verdict": "same", "note": "Both ask about the same thing, using different phrasing."}
+{"model": "qwen3:14b", "key": "clinic.hurt.fight", "verdict": "same", "note": "Both refer to the same event, using different phrasing."}
+{"model": "qwen3:14b", "key": "clinic.hurt.hurt", "verdict": "shifted", "note": "Chinese implies being wronged; English says 'hurt me', which is similar but not identical."}
+{"model": "qwen3:14b", "key": "clinic.hurt.miss", "verdict": "same", "note": "Both express missing someone and reluctance to initiate contact."}
+{"model": "qwen3:14b", "key": "clinic.hurt.tired", "verdict": "same", "note": "Both state nothing happened and that the speaker is tired."}
+{"model": "qwen3:14b", "key": "clinic.visits.first", "verdict": "same", "note": "Both welcome the person and say the door is always open."}
+{"model": "qwen3:14b", "key": "clinic.visits", "verdict": "same", "note": "Both reference the number of visits and the safe exit."}
+{"model": "qwen3:14b", "key": "clinic.breath.eyebrow", "verdict": "same", "note": "Both instruct to breathe before doing something."}
+{"model": "qwen3:14b", "key": "clinic.breath.in", "verdict": "same", "note": "Both refer to the action of inhaling."}
+{"model": "qwen3:14b", "key": "clinic.breath.hold", "verdict": "same", "note": "Both instruct to hold one's breath."}
+{"model": "qwen3:14b", "key": "clinic.breath.out", "verdict": "same", "note": "Both indicate exhaling; wording differs but meaning is the same."}
+{"model": "qwen3:14b", "key": "clinic.breath.round", "verdict": "same", "note": "Both indicate the current item of a total; wording differs but meaning is the same."}
+{"model": "qwen3:14b", "key": "clinic.breath.skip", "verdict": "same", "note": "Both indicate skipping to the prescription; wording differs but meaning is the same."}
+{"model": "qwen3:14b", "key": "clinic.rx.eyebrow", "verdict": "same", "note": "Both indicate the prescription and a hurt; wording differs but meaning is the same."}
+{"model": "qwen3:14b", "key": "clinic.rx.empty", "verdict": "shifted", "note": "English adds 'note' and 'instead' which are not in the Chinese."}
+{"model": "qwen3:14b", "key": "clinic.rx.listen", "verdict": "same", "note": "Both indicate listening to someone read; wording differs but meaning is the same."}
+{"model": "qwen3:14b", "key": "clinic.rx.another", "verdict": "same", "note": "Both indicate a different type of hurt; wording differs but meaning is the same."}
+{"model": "qwen3:14b", "key": "clinic.rx.better", "verdict": "shifted", "note": "English adds 'Back to town' which is not explicitly in the Chinese."}
+{"model": "qwen3:14b", "key": "clinic.better.toast", "verdict": "same", "note": "Both convey the same message about being discharged and the door being open."}
+{"model": "qwen3:14b", "key": "clinic.cabinet.eyebrow", "verdict": "same", "note": "Both list two items with the same names in different languages."}
+{"model": "qwen3:14b", "key": "clinic.cabinet.title", "verdict": "same", "note": "Both instruct to take one item, using different phrasing."}
+{"model": "qwen3:14b", "key": "clinic.cabinet.more", "verdict": "same", "note": "Both refer to taking another dose, with slight phrasing differences."}
+{"model": "qwen3:14b", "key": "clinic.cabinet.empty", "verdict": "shifted", "note": "Chinese says 'this grid,' English says 'shelf,' but both mean a space waiting for someone."}
+{"model": "qwen3:14b", "key": "clinic.chart.eyebrow", "verdict": "same", "note": "Both indicate the chart is private and for one person only."}
+{"model": "qwen3:14b", "key": "clinic.chart.title", "verdict": "shifted", "note": "Chinese says 'write here,' English says 'what you want to say but will not.'"}
+{"model": "qwen3:14b", "key": "clinic.chart.placeholder", "verdict": "same", "note": "Both clarify that the message is not sent and stored only on the phone."}
+{"model": "qwen3:14b", "key": "clinic.chart.save", "verdict": "same", "note": "Both mean to record something; wording differs but meaning is identical."}
+{"model": "qwen3:14b", "key": "clinic.chart.erase", "verdict": "same", "note": "Both mean to destroy something by pulling apart; wording differs but meaning is identical."}
+{"model": "qwen3:14b", "key": "clinic.chart.empty", "verdict": "same", "note": "Both state the chart is empty and that it's fine; wording differs but meaning is identical."}
+{"model": "qwen3:14b", "key": "clinic.rx.now.night", "verdict": "same", "note": "Both describe the time and the person sleeping, and checking for a message; wording differs but meaning is identical."}
+{"model": "qwen3:14b", "key": "clinic.rx.now.dawn", "verdict": "same", "note": "Both describe the time and the person about to wake up; wording differs but meaning is identical."}
+{"model": "qwen3:14b", "key": "clinic.rx.now.day", "verdict": "same", "note": "Both describe the time and the person being busy, but the letter is already written; wording differs but meaning is identical."}
+{"model": "qwen3:14b", "key": "clinic.rx.now.dusk", "verdict": "same", "note": "Both describe the time and the person thinking of the sender; wording differs but meaning is identical."}
+{"model": "qwen3:14b", "key": "clinic.rx.tell", "verdict": "same", "note": "Both mean to inform the person that the speaker is out; wording differs but meaning is identical."}
+{"model": "qwen3:14b", "key": "clinic.rx.tell.msg", "verdict": "shifted", "note": "Adds 'hid' and 'I am out now' for emphasis and context."}
+{"model": "qwen3:14b", "key": "clinic.rx.tell.copied", "verdict": "same", "note": "Conveys the same message with different wording."}
+{"model": "qwen3:14b", "key": "guide.ask.clinic", "verdict": "same", "note": "Direct translation with no added or omitted details."}
+{"model": "qwen3:14b", "key": "guide.clinic", "verdict": "same", "note": "Same message with slight rephrasing and structure."}
+{"model": "qwen3:14b", "key": "update.ready", "verdict": "same", "note": "Same message with different phrasing."}
+{"model": "qwen3:14b", "key": "update.go", "verdict": "same", "note": "Direct translation with no added or omitted details."}
+{"model": "qwen3:14b", "key": "clinic.back", "verdict": "same", "note": "Direct translation with no added or omitted details."}
+{"model": "qwen3:14b", "key": "dash.mm.blurb", "verdict": "different", "note": "Chinese specifies 'each action,' English says 'every phase of the motion.'"}
+{"model": "qwen3:14b", "key": "dash.mm.status", "verdict": "same", "note": "Both use the same symbols and term, though '开源' is translated as 'open source'."}
+{"model": "qwen3:14b", "key": "dash.ask.title", "verdict": "different", "note": "Chinese refers to '小杨', English says 'Yifan', which may not be the same person."}
+{"model": "qwen3:14b", "key": "dash.ask.blurb", "verdict": "same", "note": "Both convey the message of writing and attaching files for the other side."}
+{"model": "qwen3:14b", "key": "ask.sub", "verdict": "same", "note": "Both instruct to write, add files, send, and leave the rest to someone else."}
+{"model": "qwen3:14b", "key": "ask.placeholder", "verdict": "same", "note": "Both ask what the other can do for them, phrased similarly."}
+{"model": "qwen3:14b", "key": "ask.attach", "verdict": "same", "note": "Both mean to add files, though phrased differently."}
+{"model": "qwen3:14b", "key": "ask.remove", "verdict": "same", "note": "Both mean to remove something, phrased similarly."}
+{"model": "qwen3:14b", "key": "ask.send", "verdict": "same", "note": "Both mean to send, though English provides an alternative."}
+{"model": "qwen3:14b", "key": "ask.sending", "verdict": "same", "note": "Both indicate something is in transit."}
+{"model": "qwen3:14b", "key": "ask.sent", "verdict": "different", "note": "Names differ (小杨 vs Yifan)."}
+{"model": "qwen3:14b", "key": "ask.retry", "verdict": "same", "note": "Both mean to send again."}
+{"model": "qwen3:14b", "key": "ask.refiles", "verdict": "same", "note": "Both indicate files need to be added again."}
+{"model": "qwen3:14b", "key": "ask.adding", "verdict": "same", "note": "Both indicate preparing files."}
+{"model": "qwen3:14b", "key": "ask.total", "verdict": "same", "note": "Both indicate progress of file size."}
+{"model": "qwen3:14b", "key": "ask.empty", "verdict": "same", "note": "Both indicate messages are stored permanently."}
+{"model": "qwen3:14b", "key": "ask.drop", "verdict": "shifted", "note": "English adds 'to attach' which is not in Chinese."}
+{"model": "qwen3:14b", "key": "ask.err.empty", "verdict": "same", "note": "Both convey the same instruction, using different wording."}
+{"model": "qwen3:14b", "key": "ask.err.too-big", "verdict": "same", "note": "Both indicate files exceed 18 MB and suggest sending in parts or via WeChat."}
+{"model": "qwen3:14b", "key": "ask.err.too-many", "verdict": "same", "note": "Both state a limit of 10 files per send, using different phrasing."}
+{"model": "qwen3:14b", "key": "ask.err.network", "verdict": "same", "note": "Both state the message failed due to network issues and can be resent."}
+{"model": "qwen3:14b", "key": "ask.err.server", "verdict": "same", "note": "Both indicate a problem occurred, but the message is still available and suggest using WeChat."}
+{"model": "qwen3:14b", "key": "dash.photos.title", "verdict": "same", "note": "Both refer to the same concept, 'our album,' in different languages."}
+{"model": "qwen3:14b", "key": "dash.photos.blurb", "verdict": "same", "note": "Both describe the same functionality of the photo feature."}
+{"model": "qwen3:14b", "key": "dash.photos.count", "verdict": "same", "note": "Both refer to the same quantity of photos, using different formatting."}
+{"model": "qwen3:14b", "key": "photos.sub", "verdict": "same", "note": "Both convey the same message about tracking details."}
+{"model": "qwen3:14b", "key": "photos.tab.grid", "verdict": "same", "note": "Direct translation of '照片' as 'Photos'."}
+{"model": "qwen3:14b", "key": "photos.tab.map", "verdict": "same", "note": "Direct translation of '旅行地图' as 'Travel map'."}
+{"model": "qwen3:14b", "key": "photos.upload", "verdict": "shifted", "note": "English adds 'Add' to imply an action."}
+{"model": "qwen3:14b", "key": "photos.as", "verdict": "same", "note": "Direct translation of '我是' as 'I am'."}
+{"model": "qwen3:14b", "key": "photos.search", "verdict": "same", "note": "Both list examples for search terms."}
+{"model": "qwen3:14b", "key": "photos.from", "verdict": "same", "note": "Direct translation of '从' as 'From'."}
+{"model": "qwen3:14b", "key": "photos.to", "verdict": "shifted", "note": "English provides two possible translations."}
+{"model": "qwen3:14b", "key": "photos.who.all", "verdict": "same", "note": "Both express 'both of us' in different wording."}
+{"model": "qwen3:14b", "key": "photos.who.mine", "verdict": "different", "note": "Chinese implies transmission, English implies addition by a person."}
+{"model": "qwen3:14b", "key": "photos.clear", "verdict": "same", "note": "Both mean to clear a filter, using different wording."}
+{"model": "qwen3:14b", "key": "photos.count", "verdict": "different", "note": "Chinese refers to 'sheets,' English refers to 'photos.'"}
+{"model": "qwen3:14b", "key": "photos.count.of", "verdict": "same", "note": "Both express a fraction of total items, using different wording."}
+{"model": "qwen3:14b", "key": "photos.loading", "verdict": "same", "note": "Both express the action of fetching an album, using different wording."}
+{"model": "qwen3:14b", "key": "photos.empty", "verdict": "same", "note": "Both express the absence of photos and the action to add one."}
+{"model": "qwen3:14b", "key": "photos.none", "verdict": "same", "note": "Both express no matches and suggest trying different terms or dates."}
+{"model": "qwen3:14b", "key": "photos.pair.title", "verdict": "same", "note": "Both convey the same message about entering the front-door password again."}
+{"model": "qwen3:14b", "key": "photos.pair.body", "verdict": "shifted", "note": "English adds 'after this' and omits 'no longer need to enter it again.'"}
+{"model": "qwen3:14b", "key": "photos.pair.input", "verdict": "same", "note": "Both refer to the front-door password directly."}
+{"model": "qwen3:14b", "key": "photos.pair.save", "verdict": "same", "note": "Both refer to opening the album directly."}
+{"model": "qwen3:14b", "key": "photos.pair.bad", "verdict": "same", "note": "Both convey the same message about incorrect password and retrying."}
+{"model": "qwen3:14b", "key": "photos.pair.locked", "verdict": "same", "note": "Both convey the same message about too many attempts and waiting."}
+{"model": "qwen3:14b", "key": "photos.pair.forget", "verdict": "same", "note": "Both refer to forgetting the password on the device."}
+{"model": "qwen3:14b", "key": "photos.err.network", "verdict": "same", "note": "Both convey the same message about network issues and the album."}
+{"model": "qwen3:14b", "key": "photos.err.server", "verdict": "same", "note": "Both convey the same message about an issue and a suggestion to try again."}
+{"model": "qwen3:14b", "key": "photos.err.full", "verdict": "shifted", "note": "English omits 'tell Yifan' and uses 'adds a shelf' instead of 'he adds a shelf'."}
+{"model": "qwen3:14b", "key": "photos.up.preparing", "verdict": "same", "note": "Both indicate preparation is underway, though phrased differently."}
+{"model": "qwen3:14b", "key": "photos.up.sending", "verdict": "same", "note": "Both indicate a transfer process is happening, though phrased differently."}
+{"model": "qwen3:14b", "key": "photos.up.done", "verdict": "shifted", "note": "English uses 'Added' instead of 'transferred successfully'."}
+{"model": "qwen3:14b", "key": "photos.up.dup", "verdict": "same", "note": "Both indicate the item is already in the album."}
+{"model": "qwen3:14b", "key": "photos.up.decode", "verdict": "same", "note": "Both indicate the file cannot open and suggest trying from the phone."}
+{"model": "qwen3:14b", "key": "photos.up.fail", "verdict": "same", "note": "Both indicate the transfer was unsuccessful."}
+{"model": "qwen3:14b", "key": "photos.up.retry", "verdict": "same", "note": "Both mean to attempt again, though phrased differently."}
+{"model": "qwen3:14b", "key": "photos.date.file", "verdict": "same", "note": "Both indicate the date is from the file and may be inaccurate."}
+{"model": "qwen3:14b", "key": "photos.date.edit", "verdict": "same", "note": "Both mean to change the date, with no difference in meaning."}
+{"model": "qwen3:14b", "key": "photos.save", "verdict": "same", "note": "Both mean to save, with no difference in meaning."}
+{"model": "qwen3:14b", "key": "photos.redescribe", "verdict": "same", "note": "Both mean to look again, with no difference in meaning."}
+{"model": "qwen3:14b", "key": "photos.reading", "verdict": "same", "note": "Both indicate the action of looking is in progress."}
+{"model": "qwen3:14b", "key": "photos.nocaption", "verdict": "same", "note": "Both indicate the item hasn't been read and suggest looking again."}
+{"model": "qwen3:14b", "key": "photos.delete", "verdict": "same", "note": "Both mean to delete, with no difference in meaning."}
+{"model": "qwen3:14b", "key": "photos.delete.confirm", "verdict": "same", "note": "Both convey the warning that deletion is irreversible."}
+{"model": "qwen3:14b", "key": "photos.close", "verdict": "same", "note": "Direct translation of the verb '关上' as 'Close'."}
+{"model": "qwen3:14b", "key": "photos.prev", "verdict": "same", "note": "Direct translation of '上一张' as 'Previous'."}
+{"model": "qwen3:14b", "key": "photos.next", "verdict": "same", "note": "Direct translation of '下一张' as 'Next'."}
+{"model": "qwen3:14b", "key": "photos.by", "verdict": "same", "note": "Both indicate the photo was added by a specific person."}
+{"model": "qwen3:14b", "key": "photos.map.none", "verdict": "same", "note": "Both explain how to enable location for photos."}
+{"model": "qwen3:14b", "key": "photos.trips", "verdict": "same", "note": "Both refer to shared travel experiences."}
+{"model": "qwen3:14b", "key": "photos.trip.n", "verdict": "same", "note": "Both indicate the number of photos."}
+{"model": "qwen3:14b", "key": "photos.trip.show", "verdict": "shifted", "note": "English adds 'trip' while Chinese says 'this segment'"}
+{"model": "qwen3:14b", "key": "photos.unknown", "verdict": "same", "note": "Both mean an unspecified location; wording differs"}
+{"model": "qwen3:14b", "key": "dash.trip.title", "verdict": "same", "note": "Both express a future meeting in New York"}
+{"model": "qwen3:14b", "key": "dash.trip.blurb", "verdict": "same", "note": "Both convey the same flight and timeline details"}
+{"model": "qwen3:14b", "key": "dash.trip.before", "verdict": "same", "note": "Both indicate the number of days remaining"}
+{"model": "qwen3:14b", "key": "dash.trip.before.one", "verdict": "same", "note": "Both indicate one day remaining"}
+{"model": "qwen3:14b", "key": "dash.trip.out", "verdict": "same", "note": "Both indicate being in flight"}
+{"model": "qwen3:14b", "key": "dash.trip.together", "verdict": "same", "note": "Both indicate the day count in a relationship"}
+{"model": "qwen3:14b", "key": "dash.trip.back", "verdict": "same", "note": "Both convey the same meaning, though phrased differently."}
+{"model": "qwen3:14b", "key": "dash.trip.after", "verdict": "shifted", "note": "Chinese implies arrival, English is a location."}
+{"model": "qwen3:14b", "key": "trip.eyebrow", "verdict": "same", "note": "Same information, different order of date and city."}
+{"model": "qwen3:14b", "key": "trip.title", "verdict": "same", "note": "Same message, different phrasing."}
+{"model": "qwen3:14b", "key": "trip.subtitle", "verdict": "same", "note": "Same information, different wording and structure."}
+{"model": "qwen3:14b", "key": "trip.now.before", "verdict": "same", "note": "Same meaning, different phrasing."}
+{"model": "qwen3:14b", "key": "trip.now.out", "verdict": "same", "note": "Same message, different phrasing and structure."}
+{"model": "qwen3:14b", "key": "trip.now.together", "verdict": "same", "note": "Same meaning, different phrasing and punctuation."}
+{"model": "qwen3:14b", "key": "trip.now.together.left", "verdict": "same", "note": "Both indicate the time until returning home, though phrased differently."}
+{"model": "qwen3:14b", "key": "trip.now.back", "verdict": "same", "note": "Both state the journey home and time until landing in Hong Kong."}
+{"model": "qwen3:14b", "key": "trip.now.after", "verdict": "same", "note": "Both express arrival home and the ongoing journey metaphorically."}
+{"model": "qwen3:14b", "key": "trip.leg.out", "verdict": "same", "note": "Both refer to the journey going away from home."}
+{"model": "qwen3:14b", "key": "trip.leg.back", "verdict": "shifted", "note": "Chinese says 'return journey,' English says 'home,' softening the meaning."}
+{"model": "qwen3:14b", "key": "trip.duration", "verdict": "same", "note": "Both indicate time in hours and minutes with the same format."}
+{"model": "qwen3:14b", "key": "trip.nextday", "verdict": "same", "note": "Both indicate an additional day in the same format."}
+{"model": "qwen3:14b", "key": "trip.local", "verdict": "same", "note": "Both indicate that times are local, though phrased differently."}
+{"model": "qwen3:14b", "key": "trip.plan.eyebrow", "verdict": "same", "note": "Both refer to 'eleven days' without additional or missing details."}
+{"model": "qwen3:14b", "key": "trip.plan.title", "verdict": "same", "note": "Both refer to 'the plan' without additional or missing details."}
+{"model": "qwen3:14b", "key": "trip.day.n", "verdict": "same", "note": "Both refer to 'Day {n}' without additional or missing details."}
+{"model": "qwen3:14b", "key": "trip.day.empty", "verdict": "same", "note": "Both indicate ongoing growth without additional or missing details."}
+{"model": "qwen3:14b", "key": "trip.day.photos", "verdict": "same", "note": "Both refer to '{n} photos' without additional or missing details."}
+{"model": "qwen3:14b", "key": "trip.back", "verdict": "shifted", "note": "Chinese says 'back to the front page,' English adds a slash for alternative phrasing."}
+{"model": "mistral-small3.2:24b", "key": "dash.title", "verdict": "same", "note": "Names translated literally."}
+{"model": "mistral-small3.2:24b", "key": "dash.subtitle", "verdict": "shifted", "note": "English omits 'small things'."}
+{"model": "mistral-small3.2:24b", "key": "dash.enter", "verdict": "same", "note": "Direct translation."}
+{"model": "mistral-small3.2:24b", "key": "dash.town.title", "verdict": "shifted", "note": "English omits '小镇' (town)."}
+{"model": "mistral-small3.2:24b", "key": "dash.town.blurb", "verdict": "same", "note": "Structure and meaning preserved."}
+{"model": "mistral-small3.2:24b", "key": "dash.soon.title", "verdict": "same", "note": "Direct translation."}
+{"model": "mistral-small3.2:24b", "key": "dash.soon.blurb", "verdict": "same", "note": "Direct translation."}
+{"model": "mistral-small3.2:24b", "key": "site.title", "verdict": "shifted", "note": "English omits '钟情' (love at first sight)."}
+{"model": "mistral-small3.2:24b", "key": "nav.journey", "verdict": "same", "note": "same meaning, different words"}
+{"model": "mistral-small3.2:24b", "key": "start.eyebrow", "verdict": "shifted", "note": "English adds detail about game levels"}
+{"model": "mistral-small3.2:24b", "key": "start.title", "verdict": "same", "note": "same question, different wording"}
+{"model": "mistral-small3.2:24b", "key": "start.subtitle", "verdict": "shifted", "note": "English omits device-specific detail"}
+{"model": "mistral-small3.2:24b", "key": "start.as.jingyi", "verdict": "shifted", "note": "English simplifies character name"}
+{"model": "mistral-small3.2:24b", "key": "start.as.yifan", "verdict": "shifted", "note": "English simplifies character name"}
+{"model": "mistral-small3.2:24b", "key": "journey.eyebrow", "verdict": "same", "note": "same structure, different words"}
+{"model": "mistral-small3.2:24b", "key": "journey.title", "verdict": "shifted", "note": "English adds possessive form"}
+{"model": "mistral-small3.2:24b", "key": "journey.progress", "verdict": "same", "note": "same meaning, different wording"}
+{"model": "mistral-small3.2:24b", "key": "journey.complete", "verdict": "same", "note": "same meaning, different wording"}
+{"model": "mistral-small3.2:24b", "key": "journey.switch", "verdict": "same", "note": "same meaning, different wording"}
+{"model": "mistral-small3.2:24b", "key": "journey.reset", "verdict": "same", "note": "same meaning, different wording"}
+{"model": "mistral-small3.2:24b", "key": "journey.reset.confirm", "verdict": "same", "note": "same meaning, different wording"}
+{"model": "mistral-small3.2:24b", "key": "quest.locked", "verdict": "same", "note": "same meaning, different wording"}
+{"model": "mistral-small3.2:24b", "key": "quest.level.met", "verdict": "different", "note": "Chinese is more general"}
+{"model": "mistral-small3.2:24b", "key": "quest.level.map", "verdict": "different", "note": "Chinese is more literal"}
+{"model": "mistral-small3.2:24b", "key": "quest.level.tattoo", "verdict": "same", "note": "Direct translation of the word."}
+{"model": "mistral-small3.2:24b", "key": "quest.level.moments", "verdict": "shifted", "note": "Chinese implies 'at all times'; English is more general."}
+{"model": "mistral-small3.2:24b", "key": "quest.level.gomoku", "verdict": "same", "note": "Both refer to the game Gomoku."}
+{"model": "mistral-small3.2:24b", "key": "quest.level.songs", "verdict": "shifted", "note": "Chinese is singular; English is plural."}
+{"model": "mistral-small3.2:24b", "key": "quest.level.poems", "verdict": "shifted", "note": "Chinese implies classical poetry; English specifies 'old verse'."}
+{"model": "mistral-small3.2:24b", "key": "quest.level.ring", "verdict": "same", "note": "Both refer to a meridian line."}
+{"model": "mistral-small3.2:24b", "key": "quest.story.met", "verdict": "same", "note": "Exact translation of the date and phrase."}
+{"model": "mistral-small3.2:24b", "key": "quest.story.map", "verdict": "shifted", "note": "Chinese specifies study places; English generalizes."}
+{"model": "mistral-small3.2:24b", "key": "quest.story.tattoo", "verdict": "shifted", "note": "Chinese implies permanent marking; English says 'ink it'"}
+{"model": "mistral-small3.2:24b", "key": "quest.story.moments", "verdict": "shifted", "note": "Chinese adds '拼得回来' (put back together)"}
+{"model": "mistral-small3.2:24b", "key": "quest.story.gomoku", "verdict": "shifted", "note": "Chinese specifies 'Zoom whiteboard'; English generalizes"}
+{"model": "mistral-small3.2:24b", "key": "quest.story.songs", "verdict": "shifted", "note": "Chinese says '前奏一响' (first bars); English says 'two bars'"}
+{"model": "mistral-small3.2:24b", "key": "quest.story.poems", "verdict": "same", "note": "Both convey same idea about old poets' words"}
+{"model": "mistral-small3.2:24b", "key": "quest.story.ring", "verdict": "same", "note": "Both convey that the last level isn't the end"}
+{"model": "mistral-small3.2:24b", "key": "quest.cleared.eyebrow", "verdict": "same", "note": "Both convey level completion status"}
+{"model": "mistral-small3.2:24b", "key": "quest.cleared.next", "verdict": "shifted", "note": "Chinese specifies '下一栋' (next building); English generalizes"}
+{"model": "mistral-small3.2:24b", "key": "quest.cleared.done", "verdict": "same", "note": "same meaning, different wording"}
+{"model": "mistral-small3.2:24b", "key": "quest.walk", "verdict": "same", "note": "same meaning, different wording"}
+{"model": "mistral-small3.2:24b", "key": "quest.back.town", "verdict": "same", "note": "same meaning, different wording"}
+{"model": "mistral-small3.2:24b", "key": "quest.cleared.stay", "verdict": "same", "note": "same meaning, different wording"}
+{"model": "mistral-small3.2:24b", "key": "quest.task.met", "verdict": "same", "note": "same meaning, different wording"}
+{"model": "mistral-small3.2:24b", "key": "home.vow.unlocked", "verdict": "shifted", "note": "English adds 'for you to say'"}
+{"model": "mistral-small3.2:24b", "key": "home.vow.eyebrow", "verdict": "same", "note": "same meaning, different wording"}
+{"model": "mistral-small3.2:24b", "key": "home.vow.title", "verdict": "same", "note": "same meaning, different wording"}
+{"model": "mistral-small3.2:24b", "key": "home.vow.ask", "verdict": "shifted", "note": "Chinese specifies 'say out this sentence'"}
+{"model": "mistral-small3.2:24b", "key": "home.vow.said", "verdict": "same", "note": "Same meaning, different phrasing"}
+{"model": "mistral-small3.2:24b", "key": "home.vow.mic", "verdict": "same", "note": "Same meaning, different phrasing"}
+{"model": "mistral-small3.2:24b", "key": "home.vow.listening", "verdict": "shifted", "note": "Chinese implies continuation"}
+{"model": "mistral-small3.2:24b", "key": "home.vow.type", "verdict": "same", "note": "Same meaning, different phrasing"}
+{"model": "mistral-small3.2:24b", "key": "home.vow.ortype", "verdict": "same", "note": "Same meaning, different phrasing"}
+{"model": "mistral-small3.2:24b", "key": "home.vow.send", "verdict": "same", "note": "Same meaning, different phrasing"}
+{"model": "mistral-small3.2:24b", "key": "home.vow.yes", "verdict": "same", "note": "Same meaning, different phrasing"}
+{"model": "mistral-small3.2:24b", "key": "home.vow.notyet", "verdict": "shifted", "note": "Chinese suggests a missing detail; English states it."}
+{"model": "mistral-small3.2:24b", "key": "home.vow.silence", "verdict": "shifted", "note": "Chinese specifies 'tap'; English omits."}
+{"model": "mistral-small3.2:24b", "key": "home.vow.denied", "verdict": "same", "note": "Both explain browser permission issue and solutions."}
+{"model": "mistral-small3.2:24b", "key": "quest.task.met.wrong", "verdict": "same", "note": "Both indicate a mistake and prompt reconsideration."}
+{"model": "mistral-small3.2:24b", "key": "quest.task.map", "verdict": "shifted", "note": "Chinese mentions 'street view'; English omits."}
+{"model": "mistral-small3.2:24b", "key": "map.quiz.count", "verdict": "same", "note": "Both indicate position in a sequence."}
+{"model": "mistral-small3.2:24b", "key": "map.quiz.ask", "verdict": "same", "note": "Both ask for location identification."}
+{"model": "mistral-small3.2:24b", "key": "map.quiz.right", "verdict": "shifted", "note": "Chinese specifies 'tap to hide'; English omits."}
+{"model": "mistral-small3.2:24b", "key": "map.quiz.go", "verdict": "shifted", "note": "Chinese specifies location; English omits."}
+{"model": "mistral-small3.2:24b", "key": "map.quiz.wrong", "verdict": "same", "note": "Same meaning, slightly different phrasing."}
+{"model": "mistral-small3.2:24b", "key": "map.quiz.photo", "verdict": "same", "note": "Both indicate a photo, minimal difference."}
+{"model": "mistral-small3.2:24b", "key": "quest.task.map.found", "verdict": "shifted", "note": "Chinese specifies 'pearls'; English omits."}
+{"model": "mistral-small3.2:24b", "key": "quest.task.moments", "verdict": "same", "note": "Same instructions, different phrasing."}
+{"model": "mistral-small3.2:24b", "key": "quest.task.moments.ordered", "verdict": "same", "note": "Same meaning, different phrasing."}
+{"model": "mistral-small3.2:24b", "key": "quest.task.moments.check", "verdict": "same", "note": "Same meaning, different phrasing."}
+{"model": "mistral-small3.2:24b", "key": "quest.task.moments.wrong", "verdict": "shifted", "note": "Chinese more specific about order."}
+{"model": "mistral-small3.2:24b", "key": "quest.task.gomoku", "verdict": "same", "note": "minor wording differences"}
+{"model": "mistral-small3.2:24b", "key": "quest.task.songs", "verdict": "shifted", "note": "English adds 'right'"}
+{"model": "mistral-small3.2:24b", "key": "songs.title", "verdict": "same", "note": "direct translation"}
+{"model": "mistral-small3.2:24b", "key": "songs.subtitle", "verdict": "shifted", "note": "English adds 'tap the record'"}
+{"model": "mistral-small3.2:24b", "key": "songs.count", "verdict": "same", "note": "direct translation"}
+{"model": "mistral-small3.2:24b", "key": "songs.play", "verdict": "same", "note": "direct translation"}
+{"model": "mistral-small3.2:24b", "key": "songs.pause", "verdict": "same", "note": "direct translation"}
+{"model": "mistral-small3.2:24b", "key": "songs.tap", "verdict": "shifted", "note": "English adds 'to hear'"}
+{"model": "mistral-small3.2:24b", "key": "songs.tap.embed", "verdict": "shifted", "note": "Chinese specifies 'record', English generalizes to 'song'"}
+{"model": "mistral-small3.2:24b", "key": "songs.embed.qq", "verdict": "same", "note": "Same meaning, different phrasing"}
+{"model": "mistral-small3.2:24b", "key": "songs.embed.yt", "verdict": "same", "note": "Same meaning, different phrasing"}
+{"model": "mistral-small3.2:24b", "key": "songs.source.yt", "verdict": "same", "note": "Same meaning, different phrasing"}
+{"model": "mistral-small3.2:24b", "key": "songs.source.qq", "verdict": "same", "note": "Same meaning, different phrasing"}
+{"model": "mistral-small3.2:24b", "key": "songs.listening", "verdict": "same", "note": "Same meaning, different phrasing"}
+{"model": "mistral-small3.2:24b", "key": "songs.missing", "verdict": "same", "note": "Same meaning, different phrasing"}
+{"model": "mistral-small3.2:24b", "key": "songs.which", "verdict": "same", "note": "Same meaning, different phrasing"}
+{"model": "mistral-small3.2:24b", "key": "songs.next", "verdict": "same", "note": "Direct translation of 'next song'"}
+{"model": "mistral-small3.2:24b", "key": "songs.prev", "verdict": "same", "note": "Direct translation of 'previous song'"}
+{"model": "mistral-small3.2:24b", "key": "songs.right", "verdict": "same", "note": "Direct translation of 'that’s the one'"}
+{"model": "mistral-small3.2:24b", "key": "songs.wrong", "verdict": "same", "note": "Direct translation of 'not that one'"}
+{"model": "mistral-small3.2:24b", "key": "songs.listen.first", "verdict": "same", "note": "Direct translation of 'listen first'"}
+{"model": "mistral-small3.2:24b", "key": "ring.v1.name", "verdict": "same", "note": "Direct translation of 'version 1'"}
+{"model": "mistral-small3.2:24b", "key": "ring.v1.date", "verdict": "same", "note": "Same date, different format"}
+{"model": "mistral-small3.2:24b", "key": "ring.v1.note", "verdict": "shifted", "note": "English adds 'too tall and loud'"}
+{"model": "mistral-small3.2:24b", "key": "ring.v2.name", "verdict": "different", "note": "Chinese mentions '嵌入式' (embedded), English says 'flush set'"}
+{"model": "mistral-small3.2:24b", "key": "ring.v2.date", "verdict": "same", "note": "Same date, different formats"}
+{"model": "mistral-small3.2:24b", "key": "ring.v2.note", "verdict": "same", "note": "Describes the same ring design"}
+{"model": "mistral-small3.2:24b", "key": "ring.eyebrow", "verdict": "same", "note": "Both convey an unasked question"}
+{"model": "mistral-small3.2:24b", "key": "ring.title", "verdict": "same", "note": "Both mean 'meridian'"}
+{"model": "mistral-small3.2:24b", "key": "ring.subtitle", "verdict": "same", "note": "Describes the same pair of rings"}
+{"model": "mistral-small3.2:24b", "key": "ring.history.title", "verdict": "same", "note": "Both refer to design history"}
+{"model": "mistral-small3.2:24b", "key": "ring.history.text", "verdict": "shifted", "note": "English adds detail about 3D viewing"}
+{"model": "mistral-small3.2:24b", "key": "ring.history.view", "verdict": "same", "note": "same meaning, different wording"}
+{"model": "mistral-small3.2:24b", "key": "ring.hint", "verdict": "same", "note": "same meaning, different wording"}
+{"model": "mistral-small3.2:24b", "key": "ring.tryon.first", "verdict": "same", "note": "same meaning, different wording"}
+{"model": "mistral-small3.2:24b", "key": "ring.shot", "verdict": "same", "note": "same meaning, different wording"}
+{"model": "mistral-small3.2:24b", "key": "ring.shot.save", "verdict": "same", "note": "same meaning, different wording"}
+{"model": "mistral-small3.2:24b", "key": "ring.shot.close", "verdict": "same", "note": "same meaning, different wording"}
+{"model": "mistral-small3.2:24b", "key": "ring.together.title", "verdict": "shifted", "note": "English adds detail about process"}
+{"model": "mistral-small3.2:24b", "key": "ring.together.text", "verdict": "shifted", "note": "English adds detail about privacy"}
+{"model": "mistral-small3.2:24b", "key": "ring.together.hers", "verdict": "same", "note": "name and photo"}
+{"model": "mistral-small3.2:24b", "key": "ring.together.his", "verdict": "same", "note": "name and photo"}
+{"model": "mistral-small3.2:24b", "key": "ring.together.save", "verdict": "shifted", "note": "Chinese specifies group photo"}
+{"model": "mistral-small3.2:24b", "key": "ring.together.note", "verdict": "shifted", "note": "Chinese mentions automatic merging"}
+{"model": "mistral-small3.2:24b", "key": "ring.tryon", "verdict": "same", "note": "try on"}
+{"model": "mistral-small3.2:24b", "key": "ring.tryon.exit", "verdict": "same", "note": "take off"}
+{"model": "mistral-small3.2:24b", "key": "ring.tryon.flip", "verdict": "same", "note": "switch camera"}
+{"model": "mistral-small3.2:24b", "key": "ring.tryon.starting", "verdict": "same", "note": "opening camera"}
+{"model": "mistral-small3.2:24b", "key": "ring.tryon.hint", "verdict": "same", "note": "same meaning, different wording"}
+{"model": "mistral-small3.2:24b", "key": "ring.tryon.privacy", "verdict": "same", "note": "same meaning, different wording"}
+{"model": "mistral-small3.2:24b", "key": "ring.tryon.denied", "verdict": "shifted", "note": "Chinese adds 'try-on photo' detail"}
+{"model": "mistral-small3.2:24b", "key": "ring.hers", "verdict": "same", "note": "same meaning, different wording"}
+{"model": "mistral-small3.2:24b", "key": "ring.his", "verdict": "same", "note": "same meaning, different wording"}
+{"model": "mistral-small3.2:24b", "key": "ring.fact.names", "verdict": "shifted", "note": "English adds quotes around names"}
+{"model": "mistral-small3.2:24b", "key": "ring.loading", "verdict": "same", "note": "same meaning, different wording"}
+{"model": "mistral-small3.2:24b", "key": "ring.view.outside", "verdict": "same", "note": "same meaning, different wording"}
+{"model": "mistral-small3.2:24b", "key": "ring.view.inside", "verdict": "same", "note": "same meaning, different wording"}
+{"model": "mistral-small3.2:24b", "key": "ring.fact.met", "verdict": "shifted", "note": "English adds emotional context"}
+{"model": "mistral-small3.2:24b", "key": "ring.fact.coords", "verdict": "shifted", "note": "English adds emotional context"}
+{"model": "mistral-small3.2:24b", "key": "ring.fact.compass", "verdict": "same", "note": "same meaning, different wording"}
+{"model": "mistral-small3.2:24b", "key": "ring.fact.sapphire", "verdict": "same", "note": "same meaning, different wording"}
+{"model": "mistral-small3.2:24b", "key": "lang.toggle", "verdict": "different", "note": "opposite languages"}
+{"model": "mistral-small3.2:24b", "key": "home.eyebrow", "verdict": "same", "note": "same meaning, different wording"}
+{"model": "mistral-small3.2:24b", "key": "home.greeting", "verdict": "same", "note": "same meaning, different wording"}
+{"model": "mistral-small3.2:24b", "key": "home.greeting.yifan", "verdict": "same", "note": "same meaning, different names"}
+{"model": "mistral-small3.2:24b", "key": "home.subline", "verdict": "same", "note": "same meaning, different phrasing"}
+{"model": "mistral-small3.2:24b", "key": "home.counter.prefix", "verdict": "shifted", "note": "Chinese is incomplete"}
+{"model": "mistral-small3.2:24b", "key": "home.counter.suffix", "verdict": "shifted", "note": "English adds 'since we met'"}
+{"model": "mistral-small3.2:24b", "key": "home.clock.her", "verdict": "same", "note": "same meaning, different format"}
+{"model": "mistral-small3.2:24b", "key": "home.clock.him", "verdict": "same", "note": "same meaning, different format"}
+{"model": "mistral-small3.2:24b", "key": "home.clock.day", "verdict": "same", "note": "same meaning, different word"}
+{"model": "mistral-small3.2:24b", "key": "home.clock.night", "verdict": "same", "note": "same meaning, different word"}
+{"model": "mistral-small3.2:24b", "key": "home.diff", "verdict": "same", "note": "same meaning, different wording"}
+{"model": "mistral-small3.2:24b", "key": "home.countdown.title", "verdict": "shifted", "note": "English drops 'distance' detail"}
+{"model": "mistral-small3.2:24b", "key": "home.countdown.together", "verdict": "shifted", "note": "English softens 'finally' to 'at last'"}
+{"model": "mistral-small3.2:24b", "key": "home.countdown.days", "verdict": "same", "note": "same meaning, different wording"}
+{"model": "mistral-small3.2:24b", "key": "home.countdown.hours", "verdict": "same", "note": "same meaning, different wording"}
+{"model": "mistral-small3.2:24b", "key": "home.countdown.minutes", "verdict": "same", "note": "same meaning, different wording"}
+{"model": "mistral-small3.2:24b", "key": "home.letter.title", "verdict": "same", "note": "same meaning, different wording"}
+{"model": "mistral-small3.2:24b", "key": "map.title", "verdict": "different", "note": "different concepts: map vs. location"}
+{"model": "mistral-small3.2:24b", "key": "map.story", "verdict": "same", "note": "same meaning, different wording"}
+{"model": "mistral-small3.2:24b", "key": "map.next", "verdict": "same", "note": "direct translation, same meaning"}
+{"model": "mistral-small3.2:24b", "key": "map.finale", "verdict": "same", "note": "direct translation, same meaning"}
+{"model": "mistral-small3.2:24b", "key": "map.close", "verdict": "same", "note": "direct translation, same meaning"}
+{"model": "mistral-small3.2:24b", "key": "map.meeting", "verdict": "same", "note": "same meaning, different wording"}
+{"model": "mistral-small3.2:24b", "key": "map.media.missing", "verdict": "shifted", "note": "English specifies 'this photo'"}
+{"model": "mistral-small3.2:24b", "key": "map.flight", "verdict": "same", "note": "same structure, same meaning"}
+{"model": "mistral-small3.2:24b", "key": "map.zoom.in", "verdict": "same", "note": "direct translation, same meaning"}
+{"model": "mistral-small3.2:24b", "key": "map.zoom.out", "verdict": "same", "note": "Different words, same action."}
+{"model": "mistral-small3.2:24b", "key": "quest.task.tattoo", "verdict": "shifted", "note": "English adds 'handwrite' and 'on an arm or a shoulder'."}
+{"model": "mistral-small3.2:24b", "key": "tattoo.title", "verdict": "same", "note": "Direct translation."}
+{"model": "mistral-small3.2:24b", "key": "tattoo.subtitle", "verdict": "shifted", "note": "English adds 'A line, or a little drawing'."}
+{"model": "mistral-small3.2:24b", "key": "tattoo.spot", "verdict": "same", "note": "Different words, same meaning."}
+{"model": "mistral-small3.2:24b", "key": "tattoo.arm", "verdict": "same", "note": "Direct translation."}
+{"model": "mistral-small3.2:24b", "key": "tattoo.shoulder", "verdict": "same", "note": "Direct translation."}
+{"model": "mistral-small3.2:24b", "key": "tattoo.canvas", "verdict": "shifted", "note": "English adds 'to write'."}
+{"model": "mistral-small3.2:24b", "key": "tattoo.undo", "verdict": "same", "note": "Different wording, same meaning."}
+{"model": "mistral-small3.2:24b", "key": "tattoo.clear", "verdict": "same", "note": "Different wording, same meaning."}
+{"model": "mistral-small3.2:24b", "key": "tattoo.ink", "verdict": "same", "note": "Different wording, same meaning."}
+{"model": "mistral-small3.2:24b", "key": "tattoo.more", "verdict": "shifted", "note": "English adds 'that is not a tattoo yet.'"}
+{"model": "mistral-small3.2:24b", "key": "tattoo.hint", "verdict": "shifted", "note": "English adds 'a line' and 'a small drawing.'"}
+{"model": "mistral-small3.2:24b", "key": "tattoo.done", "verdict": "shifted", "note": "English adds 'This one is yours, for {name}.'"}
+{"model": "mistral-small3.2:24b", "key": "tattoo.again", "verdict": "same", "note": "Different wording, same meaning."}
+{"model": "mistral-small3.2:24b", "key": "tattoo.save", "verdict": "same", "note": "Different wording, same meaning."}
+{"model": "mistral-small3.2:24b", "key": "tattoo.save.failed", "verdict": "same", "note": "screenshot as alternative"}
+{"model": "mistral-small3.2:24b", "key": "tattoo.for", "verdict": "same", "note": "tattoo for someone"}
+{"model": "mistral-small3.2:24b", "key": "moments.title", "verdict": "same", "note": "our shared moments"}
+{"model": "mistral-small3.2:24b", "key": "moments.subtitle", "verdict": "shifted", "note": "English adds 'counted from'"}
+{"model": "mistral-small3.2:24b", "key": "moments.day", "verdict": "same", "note": "day number placeholder"}
+{"model": "mistral-small3.2:24b", "key": "moments.count", "verdict": "shifted", "note": "English adds 'and counting'"}
+{"model": "mistral-small3.2:24b", "key": "moments.more", "verdict": "same", "note": "many more moments"}
+{"model": "mistral-small3.2:24b", "key": "gomoku.title", "verdict": "same", "note": "board game name"}
+{"model": "mistral-small3.2:24b", "key": "gomoku.subtitle", "verdict": "same", "note": "colors and names match; stones stay"}
+{"model": "mistral-small3.2:24b", "key": "gomoku.puzzle", "verdict": "same", "note": "turn order and win condition"}
+{"model": "mistral-small3.2:24b", "key": "gomoku.solved", "verdict": "same", "note": "position and win condition"}
+{"model": "mistral-small3.2:24b", "key": "gomoku.heart", "verdict": "same", "note": "stones and heart metaphor"}
+{"model": "mistral-small3.2:24b", "key": "gomoku.right", "verdict": "same", "note": "emphasizing the key point"}
+{"model": "mistral-small3.2:24b", "key": "gomoku.wrong", "verdict": "shifted", "note": "Chinese implies further action"}
+{"model": "mistral-small3.2:24b", "key": "gomoku.cell", "verdict": "same", "note": "grid coordinates"}
+{"model": "mistral-small3.2:24b", "key": "quest.level.stars", "verdict": "same", "note": "zodiac signs"}
+{"model": "mistral-small3.2:24b", "key": "quest.story.stars", "verdict": "shifted", "note": "Chinese mentions 'in the sky', English doesn't"}
+{"model": "mistral-small3.2:24b", "key": "quest.task.puzzle", "verdict": "shifted", "note": "Chinese specifies 'two tiles', English doesn't"}
+{"model": "mistral-small3.2:24b", "key": "quest.task.puzzle.done", "verdict": "same", "note": "Both convey completion of the puzzle"}
+{"model": "mistral-small3.2:24b", "key": "quest.task.puzzle.shuffle", "verdict": "same", "note": "Both indicate moving to another photo"}
+{"model": "mistral-small3.2:24b", "key": "quest.task.stars", "verdict": "shifted", "note": "Chinese is more concise, English more detailed"}
+{"model": "mistral-small3.2:24b", "key": "stars.hint", "verdict": "same", "note": "Both instruct to show the constellations"}
+{"model": "mistral-small3.2:24b", "key": "stars.unhint", "verdict": "same", "note": "Both instruct to hide the constellations"}
+{"model": "mistral-small3.2:24b", "key": "stars.miss", "verdict": "shifted", "note": "Chinese specifies 'no line', English implies it"}
+{"model": "mistral-small3.2:24b", "key": "stars.again", "verdict": "shifted", "note": "Chinese says 'connected', English says 'drawn'"}
+{"model": "mistral-small3.2:24b", "key": "stars.done.one", "verdict": "shifted", "note": "Chinese says 'connected', English says 'complete'"}
+{"model": "mistral-small3.2:24b", "key": "stars.claws", "verdict": "same", "note": "Same meaning, different wording"}
+{"model": "mistral-small3.2:24b", "key": "quest.task.poems", "verdict": "same", "note": "Same meaning, different wording"}
+{"model": "mistral-small3.2:24b", "key": "ring.task", "verdict": "same", "note": "Same meaning, different wording"}
+{"model": "mistral-small3.2:24b", "key": "poems.title", "verdict": "shifted", "note": "Chinese implies 'in poetry', English says 'in Old Verse'"}
+{"model": "mistral-small3.2:24b", "key": "poems.subtitle", "verdict": "same", "note": "Same meaning, different wording"}
+{"model": "mistral-small3.2:24b", "key": "poems.count", "verdict": "same", "note": "Same meaning, different wording"}
+{"model": "mistral-small3.2:24b", "key": "poems.bank", "verdict": "same", "note": "Different wording, same meaning."}
+{"model": "mistral-small3.2:24b", "key": "poems.box", "verdict": "same", "note": "Different wording, same meaning."}
+{"model": "mistral-small3.2:24b", "key": "poems.hint", "verdict": "same", "note": "Different wording, same meaning."}
+{"model": "mistral-small3.2:24b", "key": "poems.next", "verdict": "same", "note": "Different wording, same meaning."}
+{"model": "mistral-small3.2:24b", "key": "poems.prev", "verdict": "same", "note": "Different wording, same meaning."}
+{"model": "mistral-small3.2:24b", "key": "poems.right", "verdict": "same", "note": "Different wording, same meaning."}
+{"model": "mistral-small3.2:24b", "key": "poems.wrong", "verdict": "shifted", "note": "English is more concise."}
+{"model": "mistral-small3.2:24b", "key": "stars.title", "verdict": "different", "note": "Chinese refers to constellations."}
+{"model": "mistral-small3.2:24b", "key": "stars.subtitle", "verdict": "shifted", "note": "English omits 'put them together'"}
+{"model": "mistral-small3.2:24b", "key": "puzzle.title", "verdict": "same", "note": "Direct translation"}
+{"model": "mistral-small3.2:24b", "key": "puzzle.subtitle.him", "verdict": "shifted", "note": "English omits 'cut into nine pieces'"}
+{"model": "mistral-small3.2:24b", "key": "puzzle.subtitle.her", "verdict": "shifted", "note": "English omits 'cut into nine pieces'"}
+{"model": "mistral-small3.2:24b", "key": "quest.celebrate.listen", "verdict": "same", "note": "Direct translation"}
+{"model": "mistral-small3.2:24b", "key": "letter.title", "verdict": "same", "note": "Direct translation"}
+{"model": "mistral-small3.2:24b", "key": "letter.eyebrow", "verdict": "same", "note": "Direct translation"}
+{"model": "mistral-small3.2:24b", "key": "letter.locked", "verdict": "same", "note": "Same meaning, different wording"}
+{"model": "mistral-small3.2:24b", "key": "letter.locked.one", "verdict": "shifted", "note": "Chinese specifies who is missing; English generalizes."}
+{"model": "mistral-small3.2:24b", "key": "letter.back", "verdict": "same", "note": "Same meaning, different phrasing."}
+{"model": "mistral-small3.2:24b", "key": "journey.epilogue", "verdict": "same", "note": "Same meaning, different phrasing."}
+{"model": "mistral-small3.2:24b", "key": "gate.eyebrow", "verdict": "same", "note": "Same meaning, different phrasing."}
+{"model": "mistral-small3.2:24b", "key": "gate.title", "verdict": "same", "note": "Same meaning, different phrasing."}
+{"model": "mistral-small3.2:24b", "key": "gate.question", "verdict": "same", "note": "Same meaning, different phrasing."}
+{"model": "mistral-small3.2:24b", "key": "gate.placeholder", "verdict": "same", "note": "Same meaning, different phrasing."}
+{"model": "mistral-small3.2:24b", "key": "gate.enter", "verdict": "same", "note": "Same meaning, different phrasing."}
+{"model": "mistral-small3.2:24b", "key": "gate.wrong", "verdict": "same", "note": "Same meaning, different wording."}
+{"model": "mistral-small3.2:24b", "key": "ring.intro.skip", "verdict": "same", "note": "Direct translation, same meaning."}
+{"model": "mistral-small3.2:24b", "key": "ring.intro.replay", "verdict": "same", "note": "Same meaning, different phrasing."}
+{"model": "mistral-small3.2:24b", "key": "world.title", "verdict": "same", "note": "Direct translation, same meaning."}
+{"model": "mistral-small3.2:24b", "key": "world.subtitle", "verdict": "shifted", "note": "English omits 'walk up to a door'."}
+{"model": "mistral-small3.2:24b", "key": "world.intro.keys", "verdict": "shifted", "note": "English adds 'play its level'."}
+{"model": "mistral-small3.2:24b", "key": "world.intro.touch", "verdict": "shifted", "note": "English adds 'press A to play'."}
+{"model": "mistral-small3.2:24b", "key": "world.intro.go", "verdict": "same", "note": "Same meaning, different phrasing."}
+{"model": "mistral-small3.2:24b", "key": "world.hint.keys", "verdict": "shifted", "note": "Chinese mentions 'Esc to close'; English doesn't."}
+{"model": "mistral-small3.2:24b", "key": "world.hint.touch", "verdict": "shifted", "note": "Chinese mentions 'A key'; English says 'A goes in or talks'."}
+{"model": "mistral-small3.2:24b", "key": "world.enter", "verdict": "same", "note": "Same meaning, different wording."}
+{"model": "mistral-small3.2:24b", "key": "world.again", "verdict": "same", "note": "Same meaning, different wording."}
+{"model": "mistral-small3.2:24b", "key": "world.later", "verdict": "same", "note": "Same meaning, different wording."}
+{"model": "mistral-small3.2:24b", "key": "world.close", "verdict": "same", "note": "Same meaning, different wording."}
+{"model": "mistral-small3.2:24b", "key": "world.list", "verdict": "same", "note": "Same meaning, different wording."}
+{"model": "mistral-small3.2:24b", "key": "world.town", "verdict": "shifted", "note": "Chinese says '回到小镇'; English says 'Back to the town'."}
+{"model": "mistral-small3.2:24b", "key": "world.cleared.tag", "verdict": "same", "note": "Both indicate completion."}
+{"model": "mistral-small3.2:24b", "key": "cs.eyebrow", "verdict": "same", "note": "Both specify the location."}
+{"model": "mistral-small3.2:24b", "key": "cs.title", "verdict": "shifted", "note": "English specifies whose day."}
+{"model": "mistral-small3.2:24b", "key": "cs.subtitle", "verdict": "shifted", "note": "English adds 'on this side of the ocean'."}
+{"model": "mistral-small3.2:24b", "key": "cs.now", "verdict": "shifted", "note": "English specifies 'here'."}
+{"model": "mistral-small3.2:24b", "key": "cs.me", "verdict": "same", "note": "Both convey time and place."}
+{"model": "mistral-small3.2:24b", "key": "cs.stop.home", "verdict": "same", "note": "Both mean the same location."}
+{"model": "mistral-small3.2:24b", "key": "cs.stop.southside", "verdict": "same", "note": "Both refer to the same gym."}
+{"model": "mistral-small3.2:24b", "key": "cs.stop.office", "verdict": "same", "note": "Same meaning, different wording."}
+{"model": "mistral-small3.2:24b", "key": "cs.stop.golf", "verdict": "same", "note": "Same meaning, different wording."}
+{"model": "mistral-small3.2:24b", "key": "cs.stop.rec", "verdict": "same", "note": "Same meaning, different wording."}
+{"model": "mistral-small3.2:24b", "key": "cs.stop.pool", "verdict": "same", "note": "Same meaning, different wording."}
+{"model": "mistral-small3.2:24b", "key": "cs.stop.grocery", "verdict": "shifted", "note": "English drops 'supermarket'."}
+{"model": "mistral-small3.2:24b", "key": "cs.story.home", "verdict": "shifted", "note": "English omits 'video'."}
+{"model": "mistral-small3.2:24b", "key": "cs.story.southside", "verdict": "same", "note": "Same meaning, different wording."}
+{"model": "mistral-small3.2:24b", "key": "cs.story.office", "verdict": "shifted", "note": "English adds 'lab meeting'."}
+{"model": "mistral-small3.2:24b", "key": "cs.story.golf", "verdict": "shifted", "note": "Chinese mentions 'ball field', English omits"}
+{"model": "mistral-small3.2:24b", "key": "cs.story.rec", "verdict": "shifted", "note": "Chinese specifies 'Rec gym', English omits"}
+{"model": "mistral-small3.2:24b", "key": "cs.story.pool", "verdict": "shifted", "note": "Chinese mentions 'tiredness', English omits"}
+{"model": "mistral-small3.2:24b", "key": "cs.story.grocery", "verdict": "same", "note": "Same meaning, different wording"}
+{"model": "mistral-small3.2:24b", "key": "world.sign.name", "verdict": "same", "note": "Direct translation"}
+{"model": "mistral-small3.2:24b", "key": "world.sign.cs", "verdict": "shifted", "note": "Chinese specifies 'College Station', English omits"}
+{"model": "mistral-small3.2:24b", "key": "world.sign.sz", "verdict": "shifted", "note": "Chinese specifies 'Shenzhen', English omits"}
+{"model": "mistral-small3.2:24b", "key": "world.back.town", "verdict": "same", "note": "Direct translation"}
+{"model": "mistral-small3.2:24b", "key": "world.sign.go", "verdict": "same", "note": "Same meaning, different wording."}
+{"model": "mistral-small3.2:24b", "key": "world.cs", "verdict": "shifted", "note": "English specifies 'day of Yifan’s'."}
+{"model": "mistral-small3.2:24b", "key": "world.mailbox.name", "verdict": "same", "note": "Same meaning, different wording."}
+{"model": "mistral-small3.2:24b", "key": "world.mailbox.empty", "verdict": "shifted", "note": "English adds 'for now'."}
+{"model": "mistral-small3.2:24b", "key": "world.mailbox.line", "verdict": "same", "note": "Same meaning, different wording."}
+{"model": "mistral-small3.2:24b", "key": "music.on", "verdict": "same", "note": "Same meaning, different wording."}
+{"model": "mistral-small3.2:24b", "key": "music.off", "verdict": "same", "note": "Same meaning, different wording."}
+{"model": "mistral-small3.2:24b", "key": "music.next", "verdict": "same", "note": "Same meaning, different wording."}
+{"model": "mistral-small3.2:24b", "key": "world.sz", "verdict": "same", "note": "Same meaning, different wording."}
+{"model": "mistral-small3.2:24b", "key": "sz.eyebrow", "verdict": "same", "note": "Same place names, different format."}
+{"model": "mistral-small3.2:24b", "key": "sz.title", "verdict": "same", "note": "Same meaning, different wording."}
+{"model": "mistral-small3.2:24b", "key": "sz.subtitle", "verdict": "shifted", "note": "English adds 'walk' and 'on Shenzhen time'."}
+{"model": "mistral-small3.2:24b", "key": "sz.now", "verdict": "shifted", "note": "English specifies 'in Shenzhen'."}
+{"model": "mistral-small3.2:24b", "key": "sz.me", "verdict": "shifted", "note": "English specifies 'here'."}
+{"model": "mistral-small3.2:24b", "key": "sz.stop.home", "verdict": "same", "note": "Same meaning, different wording."}
+{"model": "mistral-small3.2:24b", "key": "sz.stop.tesla", "verdict": "shifted", "note": "English adds 'The'."}
+{"model": "mistral-small3.2:24b", "key": "sz.stop.office", "verdict": "same", "note": "Same company name."}
+{"model": "mistral-small3.2:24b", "key": "sz.stop.lunch", "verdict": "same", "note": "Same meal time."}
+{"model": "mistral-small3.2:24b", "key": "sz.stop.bay", "verdict": "same", "note": "Same location name."}
+{"model": "mistral-small3.2:24b", "key": "sz.story.home", "verdict": "shifted", "note": "Chinese mentions home; English omits."}
+{"model": "mistral-small3.2:24b", "key": "sz.story.tesla", "verdict": "shifted", "note": "Chinese omits 'no metro'; English adds."}
+{"model": "mistral-small3.2:24b", "key": "sz.story.office", "verdict": "same", "note": "Same job description."}
+{"model": "mistral-small3.2:24b", "key": "sz.story.lunch", "verdict": "shifted", "note": "Chinese omits 'good night'; English adds."}
+{"model": "mistral-small3.2:24b", "key": "sz.story.bay", "verdict": "shifted", "note": "Chinese omits 'something good to eat'; English adds."}
+{"model": "mistral-small3.2:24b", "key": "sz.cat.coffee", "verdict": "shifted", "note": "Chinese specifies location; English implies waiting at home."}
+{"model": "mistral-small3.2:24b", "key": "sz.cat.duoduo", "verdict": "same", "note": "Both describe Duoduo's actions and reaction."}
+{"model": "mistral-small3.2:24b", "key": "sync.eyebrow", "verdict": "different", "note": "Chinese mentions phones and progress; English implies a journey."}
+{"model": "mistral-small3.2:24b", "key": "sync.title", "verdict": "shifted", "note": "Chinese specifies progress; English implies carrying it."}
+{"model": "mistral-small3.2:24b", "key": "sync.subtitle", "verdict": "same", "note": "Both explain progress sharing and letter opening."}
+{"model": "mistral-small3.2:24b", "key": "sync.mine", "verdict": "same", "note": "Both refer to a person's code."}
+{"model": "mistral-small3.2:24b", "key": "sync.mine.hint", "verdict": "shifted", "note": "Chinese adds reminder to send code after new level."}
+{"model": "mistral-small3.2:24b", "key": "sync.copy.link", "verdict": "same", "note": "Both instruct to copy a link."}
+{"model": "mistral-small3.2:24b", "key": "sync.copy.code", "verdict": "same", "note": "Direct translation, no detail difference."}
+{"model": "mistral-small3.2:24b", "key": "sync.share", "verdict": "same", "note": "Direct translation, no detail difference."}
+{"model": "mistral-small3.2:24b", "key": "sync.share.text", "verdict": "shifted", "note": "Chinese is more concise, English adds 'Open to see'."}
+{"model": "mistral-small3.2:24b", "key": "sync.copied", "verdict": "shifted", "note": "Chinese specifies '发给 TA 吧', English is more general."}
+{"model": "mistral-small3.2:24b", "key": "sync.theirs", "verdict": "same", "note": "Direct translation, no detail difference."}
+{"model": "mistral-small3.2:24b", "key": "sync.theirs.hint", "verdict": "shifted", "note": "Chinese specifies '进度只会增加，不会减少', English is more concise."}
+{"model": "mistral-small3.2:24b", "key": "sync.placeholder", "verdict": "same", "note": "Direct translation, no detail difference."}
+{"model": "mistral-small3.2:24b", "key": "sync.merge", "verdict": "same", "note": "Direct translation, no detail difference."}
+{"model": "mistral-small3.2:24b", "key": "sync.merged", "verdict": "shifted", "note": "English omits '已通过'"}
+{"model": "mistral-small3.2:24b", "key": "sync.bad", "verdict": "different", "note": "Chinese asks to recheck, English questions origin"}
+{"model": "mistral-small3.2:24b", "key": "sync.back", "verdict": "same", "note": "Same meaning, different wording"}
+{"model": "mistral-small3.2:24b", "key": "world.sync", "verdict": "different", "note": "Chinese means sync progress, English means carry progress"}
+{"model": "mistral-small3.2:24b", "key": "world.partner.sync", "verdict": "same", "note": "Same meaning, different wording"}
+{"model": "mistral-small3.2:24b", "key": "world.sound.on", "verdict": "same", "note": "Same meaning, different wording"}
+{"model": "mistral-small3.2:24b", "key": "world.sound.off", "verdict": "same", "note": "Same meaning, different wording"}
+{"model": "mistral-small3.2:24b", "key": "world.cat.coffee", "verdict": "same", "note": "Same meaning, different wording"}
+{"model": "mistral-small3.2:24b", "key": "world.cat.coffee.guard", "verdict": "shifted", "note": "Chinese adds '咖啡趴在门口，不肯挪'"}
+{"model": "mistral-small3.2:24b", "key": "world.cat.coffee.rest", "verdict": "same", "note": "Same meaning, different wording"}
+{"model": "mistral-small3.2:24b", "key": "world.cat.duoduo", "verdict": "same", "note": "Same name, different script"}
+{"model": "mistral-small3.2:24b", "key": "world.cat.duoduo.guard", "verdict": "shifted", "note": "Chinese adds '盯着你'"}
+{"model": "mistral-small3.2:24b", "key": "world.cat.duoduo.rest", "verdict": "same", "note": "Same meaning, different wording"}
+{"model": "mistral-small3.2:24b", "key": "world.partner.line", "verdict": "same", "note": "Same meaning, different wording"}
+{"model": "mistral-small3.2:24b", "key": "world.partner.epilogue", "verdict": "same", "note": "Same meaning, different wording"}
+{"model": "mistral-small3.2:24b", "key": "world.partner.epilogue.go", "verdict": "same", "note": "Same meaning, different wording"}
+{"model": "mistral-small3.2:24b", "key": "guide.hello", "verdict": "shifted", "note": "Chinese asks if the player wants to ask something; English asks directly."}
+{"model": "mistral-small3.2:24b", "key": "guide.ask.next", "verdict": "same", "note": "Same meaning, different wording."}
+{"model": "mistral-small3.2:24b", "key": "guide.ask.about", "verdict": "same", "note": "Same meaning, different wording."}
+{"model": "mistral-small3.2:24b", "key": "guide.ask.levels", "verdict": "shifted", "note": "Chinese asks for the total number of levels; English asks for the levels themselves."}
+{"model": "mistral-small3.2:24b", "key": "guide.ask.town", "verdict": "same", "note": "Same meaning, different wording."}
+{"model": "mistral-small3.2:24b", "key": "guide.ask.me", "verdict": "same", "note": "Same meaning, different wording."}
+{"model": "mistral-small3.2:24b", "key": "guide.back", "verdict": "shifted", "note": "Chinese asks to change the question; English implies asking something else."}
+{"model": "mistral-small3.2:24b", "key": "guide.bye", "verdict": "same", "note": "Same meaning, different wording."}
+{"model": "mistral-small3.2:24b", "key": "guide.take", "verdict": "same", "note": "Both convey the same request."}
+{"model": "mistral-small3.2:24b", "key": "guide.about", "verdict": "shifted", "note": "English adds more context and details."}
+{"model": "mistral-small3.2:24b", "key": "guide.me", "verdict": "shifted", "note": "English softens 'but先别说' to 'but don’t say it yet'."}
+{"model": "mistral-small3.2:24b", "key": "guide.me.yifan", "verdict": "shifted", "note": "English changes '你的英文名' to 'your English name'."}
+{"model": "mistral-small3.2:24b", "key": "guide.town", "verdict": "shifted", "note": "English adds 'out loud into the microphone, or typed'."}
+{"model": "mistral-small3.2:24b", "key": "guide.levels", "verdict": "shifted", "note": "English rephrases the progress statement."}
+{"model": "mistral-small3.2:24b", "key": "guide.next", "verdict": "same", "note": "Both convey the same information."}
+{"model": "mistral-small3.2:24b", "key": "guide.hint.met", "verdict": "shifted", "note": "English adds 'out loud into the microphone, or typed'."}
+{"model": "mistral-small3.2:24b", "key": "guide.hint.map", "verdict": "shifted", "note": "Chinese specifies 'recognize the street view'; English says 'name the street view'"}
+{"model": "mistral-small3.2:24b", "key": "guide.hint.tattoo", "verdict": "same", "note": "Same meaning, slightly different wording"}
+{"model": "mistral-small3.2:24b", "key": "guide.hint.moments", "verdict": "same", "note": "Same meaning, slightly different wording"}
+{"model": "mistral-small3.2:24b", "key": "guide.hint.gomoku", "verdict": "same", "note": "Same meaning, slightly different wording"}
+{"model": "mistral-small3.2:24b", "key": "guide.hint.songs", "verdict": "shifted", "note": "Chinese says 'our songs'; English says 'which of ours it is'"}
+{"model": "mistral-small3.2:24b", "key": "guide.hint.stars", "verdict": "same", "note": "Same meaning, slightly different wording"}
+{"model": "mistral-small3.2:24b", "key": "guide.hint.poems", "verdict": "same", "note": "Same meaning, slightly different wording"}
+{"model": "mistral-small3.2:24b", "key": "guide.hint.ring", "verdict": "shifted", "note": "Chinese says 'put that thing on your hand'; English says 'put what you find on your hand'"}
+{"model": "mistral-small3.2:24b", "key": "guide.intro.more", "verdict": "same", "note": "Direct translation, no difference."}
+{"model": "mistral-small3.2:24b", "key": "world.portal.name", "verdict": "shifted", "note": "Chinese is more literal, English poetic."}
+{"model": "mistral-small3.2:24b", "key": "world.portal.line", "verdict": "shifted", "note": "English omits 'last house' detail."}
+{"model": "mistral-small3.2:24b", "key": "world.portal.go", "verdict": "same", "note": "Direct translation, no difference."}
+{"model": "mistral-small3.2:24b", "key": "guide.portal", "verdict": "shifted", "note": "English omits 'really, this time it is not a secret.'"}
+{"model": "mistral-small3.2:24b", "key": "guide.wed", "verdict": "different", "note": "Chinese addresses Jingyi, English addresses Mrs Yang."}
+{"model": "mistral-small3.2:24b", "key": "guide.wed.yifan", "verdict": "different", "note": "Chinese addresses Yifan, English addresses Mrs Yang."}
+{"model": "mistral-small3.2:24b", "key": "guide.ask.birthday", "verdict": "same", "note": "Direct translation, no difference."}
+{"model": "mistral-small3.2:24b", "key": "world.birthday", "verdict": "same", "note": "same meaning, different wording"}
+{"model": "mistral-small3.2:24b", "key": "world.wedding", "verdict": "same", "note": "same meaning, different wording"}
+{"model": "mistral-small3.2:24b", "key": "letter.more", "verdict": "shifted", "note": "Chinese implies more urgency"}
+{"model": "mistral-small3.2:24b", "key": "world.partner.wed", "verdict": "shifted", "note": "English is more direct"}
+{"model": "mistral-small3.2:24b", "key": "world.partner.wed.go", "verdict": "same", "note": "same meaning, different wording"}
+{"model": "mistral-small3.2:24b", "key": "dash.clinic.title", "verdict": "shifted", "note": "Chinese is more specific"}
+{"model": "mistral-small3.2:24b", "key": "dash.clinic.blurb", "verdict": "shifted", "note": "Chinese is more detailed"}
+{"model": "mistral-small3.2:24b", "key": "dash.clinic.open", "verdict": "same", "note": "same meaning, different wording"}
+{"model": "mistral-small3.2:24b", "key": "world.clinic", "verdict": "same", "note": "Both mean medical treatment room."}
+{"model": "mistral-small3.2:24b", "key": "clinic.eyebrow", "verdict": "shifted", "note": "English adds location detail."}
+{"model": "mistral-small3.2:24b", "key": "clinic.title", "verdict": "shifted", "note": "English adds article."}
+{"model": "mistral-small3.2:24b", "key": "clinic.subtitle", "verdict": "shifted", "note": "English softens '受委屈了'."}
+{"model": "mistral-small3.2:24b", "key": "clinic.door", "verdict": "shifted", "note": "English shortens and simplifies."}
+{"model": "mistral-small3.2:24b", "key": "clinic.desk.eyebrow", "verdict": "same", "note": "Both mean registration."}
+{"model": "mistral-small3.2:24b", "key": "clinic.desk.title", "verdict": "same", "note": "Both ask about pain."}
+{"model": "mistral-small3.2:24b", "key": "clinic.hurt.fight", "verdict": "same", "note": "Both state a fight occurred."}
+{"model": "mistral-small3.2:24b", "key": "clinic.hurt.hurt", "verdict": "shifted", "note": "Chinese implies regret, English implies pain"}
+{"model": "mistral-small3.2:24b", "key": "clinic.hurt.miss", "verdict": "same", "note": "Same meaning, different phrasing"}
+{"model": "mistral-small3.2:24b", "key": "clinic.hurt.tired", "verdict": "same", "note": "Same meaning, different phrasing"}
+{"model": "mistral-small3.2:24b", "key": "clinic.visits.first", "verdict": "shifted", "note": "Chinese implies a welcoming tone, English implies a welcoming tone"}
+{"model": "mistral-small3.2:24b", "key": "clinic.visits", "verdict": "same", "note": "Same meaning, different phrasing"}
+{"model": "mistral-small3.2:24b", "key": "clinic.breath.eyebrow", "verdict": "shifted", "note": "Chinese implies a pause, English implies an action"}
+{"model": "mistral-small3.2:24b", "key": "clinic.breath.in", "verdict": "same", "note": "Same meaning, different phrasing"}
+{"model": "mistral-small3.2:24b", "key": "clinic.breath.hold", "verdict": "same", "note": "Same meaning, different phrasing"}
+{"model": "mistral-small3.2:24b", "key": "clinic.breath.out", "verdict": "same", "note": "same action, different wording"}
+{"model": "mistral-small3.2:24b", "key": "clinic.breath.round", "verdict": "same", "note": "same meaning, different format"}
+{"model": "mistral-small3.2:24b", "key": "clinic.breath.skip", "verdict": "same", "note": "same action, different phrasing"}
+{"model": "mistral-small3.2:24b", "key": "clinic.rx.eyebrow", "verdict": "same", "note": "same structure, different wording"}
+{"model": "mistral-small3.2:24b", "key": "clinic.rx.empty", "verdict": "shifted", "note": "English omits 'cabinet' detail"}
+{"model": "mistral-small3.2:24b", "key": "clinic.rx.listen", "verdict": "same", "note": "same action, different phrasing"}
+{"model": "mistral-small3.2:24b", "key": "clinic.rx.another", "verdict": "same", "note": "same meaning, different phrasing"}
+{"model": "mistral-small3.2:24b", "key": "clinic.rx.better", "verdict": "shifted", "note": "English omits 'a little' detail"}
+{"model": "mistral-small3.2:24b", "key": "clinic.better.toast", "verdict": "same", "note": "same meaning, slightly different phrasing"}
+{"model": "mistral-small3.2:24b", "key": "clinic.cabinet.eyebrow", "verdict": "same", "note": "direct translation of terms"}
+{"model": "mistral-small3.2:24b", "key": "clinic.cabinet.title", "verdict": "shifted", "note": "English omits 'randomly'"}
+{"model": "mistral-small3.2:24b", "key": "clinic.cabinet.more", "verdict": "same", "note": "direct translation of concept"}
+{"model": "mistral-small3.2:24b", "key": "clinic.cabinet.empty", "verdict": "same", "note": "same meaning, slightly different phrasing"}
+{"model": "mistral-small3.2:24b", "key": "clinic.chart.eyebrow", "verdict": "same", "note": "direct translation of terms"}
+{"model": "mistral-small3.2:24b", "key": "clinic.chart.title", "verdict": "shifted", "note": "English omits 'write here'"}
+{"model": "mistral-small3.2:24b", "key": "clinic.chart.placeholder", "verdict": "same", "note": "same meaning, slightly different phrasing"}
+{"model": "mistral-small3.2:24b", "key": "clinic.chart.save", "verdict": "same", "note": "Synonymous actions"}
+{"model": "mistral-small3.2:24b", "key": "clinic.chart.erase", "verdict": "same", "note": "Synonymous actions"}
+{"model": "mistral-small3.2:24b", "key": "clinic.chart.empty", "verdict": "shifted", "note": "English adds 'the chart'"}
+{"model": "mistral-small3.2:24b", "key": "clinic.rx.now.night", "verdict": "same", "note": "Same meaning, different phrasing"}
+{"model": "mistral-small3.2:24b", "key": "clinic.rx.now.dawn", "verdict": "same", "note": "Same meaning, different phrasing"}
+{"model": "mistral-small3.2:24b", "key": "clinic.rx.now.day", "verdict": "same", "note": "Same meaning, different phrasing"}
+{"model": "mistral-small3.2:24b", "key": "clinic.rx.now.dusk", "verdict": "same", "note": "Same meaning, different phrasing"}
+{"model": "mistral-small3.2:24b", "key": "clinic.rx.tell", "verdict": "same", "note": "Same meaning, different phrasing"}
+{"model": "mistral-small3.2:24b", "key": "clinic.rx.tell.msg", "verdict": "shifted", "note": "Chinese says 'waited', English says 'hid'"}
+{"model": "mistral-small3.2:24b", "key": "clinic.rx.tell.copied", "verdict": "shifted", "note": "Chinese mentions copying, English omits"}
+{"model": "mistral-small3.2:24b", "key": "guide.ask.clinic", "verdict": "same", "note": "Both ask where the infirmary is"}
+{"model": "mistral-small3.2:24b", "key": "guide.clinic", "verdict": "same", "note": "Both describe the infirmary's location and purpose"}
+{"model": "mistral-small3.2:24b", "key": "update.ready", "verdict": "shifted", "note": "Chinese says 'new version', English says 'ready'"}
+{"model": "mistral-small3.2:24b", "key": "update.go", "verdict": "shifted", "note": "Chinese says 'click to update', English omits"}
+{"model": "mistral-small3.2:24b", "key": "clinic.back", "verdict": "same", "note": "Both mean returning to the town"}
+{"model": "mistral-small3.2:24b", "key": "dash.mm.blurb", "verdict": "shifted", "note": "Chinese says 'watch clearly', English omits"}
+{"model": "mistral-small3.2:24b", "key": "dash.mm.status", "verdict": "same", "note": "same meaning, different wording"}
+{"model": "mistral-small3.2:24b", "key": "dash.ask.title", "verdict": "different", "note": "names differ, context unclear"}
+{"model": "mistral-small3.2:24b", "key": "dash.ask.blurb", "verdict": "shifted", "note": "English adds 'files' detail"}
+{"model": "mistral-small3.2:24b", "key": "ask.sub", "verdict": "shifted", "note": "English softens 'he' to 'me'"}
+{"model": "mistral-small3.2:24b", "key": "ask.placeholder", "verdict": "shifted", "note": "English more concise, same intent"}
+{"model": "mistral-small3.2:24b", "key": "ask.attach", "verdict": "same", "note": "same action, different phrasing"}
+{"model": "mistral-small3.2:24b", "key": "ask.remove", "verdict": "same", "note": "same action, different phrasing"}
+{"model": "mistral-small3.2:24b", "key": "ask.send", "verdict": "same", "note": "same action, different phrasing"}
+{"model": "mistral-small3.2:24b", "key": "ask.sending", "verdict": "same", "note": "both indicate something is in transit"}
+{"model": "mistral-small3.2:24b", "key": "ask.sent", "verdict": "different", "note": "different recipients: 小杨 vs Yifan"}
+{"model": "mistral-small3.2:24b", "key": "ask.retry", "verdict": "same", "note": "both mean resending"}
+{"model": "mistral-small3.2:24b", "key": "ask.refiles", "verdict": "same", "note": "both mean files need re-uploading"}
+{"model": "mistral-small3.2:24b", "key": "ask.adding", "verdict": "same", "note": "both indicate preparing files"}
+{"model": "mistral-small3.2:24b", "key": "ask.total", "verdict": "same", "note": "both show file size progress"}
+{"model": "mistral-small3.2:24b", "key": "ask.empty", "verdict": "same", "note": "both mean sent items are stored"}
+{"model": "mistral-small3.2:24b", "key": "ask.drop", "verdict": "same", "note": "both mean release to upload"}
+{"model": "mistral-small3.2:24b", "key": "ask.err.empty", "verdict": "shifted", "note": "Chinese adds '先' (first) and '放个' (drop a)"}
+{"model": "mistral-small3.2:24b", "key": "ask.err.too-big", "verdict": "shifted", "note": "English softens '超过' (exceed) to 'pass'"}
+{"model": "mistral-small3.2:24b", "key": "ask.err.too-many", "verdict": "same", "note": "Same message, different wording"}
+{"model": "mistral-small3.2:24b", "key": "ask.err.network", "verdict": "same", "note": "Same message, different wording"}
+{"model": "mistral-small3.2:24b", "key": "ask.err.server", "verdict": "shifted", "note": "English drops '等会儿再发一次' (send again later)"}
+{"model": "mistral-small3.2:24b", "key": "dash.photos.title", "verdict": "same", "note": "Same message, different wording"}
+{"model": "mistral-small3.2:24b", "key": "dash.photos.blurb", "verdict": "shifted", "note": "Chinese adds '按日子找' (find by day)"}
+{"model": "mistral-small3.2:24b", "key": "dash.photos.count", "verdict": "same", "note": "Same message, different wording"}
+{"model": "mistral-small3.2:24b", "key": "photos.sub", "verdict": "shifted", "note": "English omits details of recording"}
+{"model": "mistral-small3.2:24b", "key": "photos.tab.grid", "verdict": "same", "note": "Direct translation of '照片'"}
+{"model": "mistral-small3.2:24b", "key": "photos.tab.map", "verdict": "same", "note": "Direct translation of '旅行地图'"}
+{"model": "mistral-small3.2:24b", "key": "photos.upload", "verdict": "shifted", "note": "English softens '传照片' to 'Add photos'"}
+{"model": "mistral-small3.2:24b", "key": "photos.as", "verdict": "same", "note": "Direct translation of '我是'"}
+{"model": "mistral-small3.2:24b", "key": "photos.search", "verdict": "shifted", "note": "English omits '找找看'"}
+{"model": "mistral-small3.2:24b", "key": "photos.from", "verdict": "same", "note": "Direct translation of '从'"}
+{"model": "mistral-small3.2:24b", "key": "photos.to", "verdict": "same", "note": "Direct translation of '到'"}
+{"model": "mistral-small3.2:24b", "key": "photos.who.all", "verdict": "same", "note": "Both convey the same meaning."}
+{"model": "mistral-small3.2:24b", "key": "photos.who.mine", "verdict": "shifted", "note": "Chinese implies transmission, English implies addition."}
+{"model": "mistral-small3.2:24b", "key": "photos.clear", "verdict": "shifted", "note": "Chinese specifies clearing a filter, English is more general."}
+{"model": "mistral-small3.2:24b", "key": "photos.count", "verdict": "same", "note": "Both indicate a count of photos."}
+{"model": "mistral-small3.2:24b", "key": "photos.count.of", "verdict": "same", "note": "Both show a count out of a total."}
+{"model": "mistral-small3.2:24b", "key": "photos.loading", "verdict": "same", "note": "Both describe fetching an album."}
+{"model": "mistral-small3.2:24b", "key": "photos.empty", "verdict": "shifted", "note": "Chinese specifies first photo, English is more general."}
+{"model": "mistral-small3.2:24b", "key": "photos.none", "verdict": "same", "note": "Both suggest trying different search terms or dates."}
+{"model": "mistral-small3.2:24b", "key": "photos.pair.title", "verdict": "shifted", "note": "Chinese specifies 'input', English omits"}
+{"model": "mistral-small3.2:24b", "key": "photos.pair.body", "verdict": "shifted", "note": "Chinese mentions 'device remembers', English omits"}
+{"model": "mistral-small3.2:24b", "key": "photos.pair.input", "verdict": "same", "note": "Direct translation, no difference"}
+{"model": "mistral-small3.2:24b", "key": "photos.pair.save", "verdict": "same", "note": "Direct translation, no difference"}
+{"model": "mistral-small3.2:24b", "key": "photos.pair.bad", "verdict": "shifted", "note": "Chinese softer: 'wrong', English firmer: 'not the password'"}
+{"model": "mistral-small3.2:24b", "key": "photos.pair.locked", "verdict": "same", "note": "Same meaning, slight wording difference"}
+{"model": "mistral-small3.2:24b", "key": "photos.pair.forget", "verdict": "same", "note": "Direct translation, no difference"}
+{"model": "mistral-small3.2:24b", "key": "photos.err.network", "verdict": "shifted", "note": "Chinese says 'network seems down', English omits"}
+{"model": "mistral-small3.2:24b", "key": "photos.err.server", "verdict": "shifted", "note": "Chinese softer, English more technical"}
+{"model": "mistral-small3.2:24b", "key": "photos.err.full", "verdict": "shifted", "note": "Chinese more detailed, English concise"}
+{"model": "mistral-small3.2:24b", "key": "photos.up.preparing", "verdict": "same", "note": "Same meaning, different phrasing"}
+{"model": "mistral-small3.2:24b", "key": "photos.up.sending", "verdict": "same", "note": "Same meaning, different phrasing"}
+{"model": "mistral-small3.2:24b", "key": "photos.up.done", "verdict": "shifted", "note": "Chinese more specific, English general"}
+{"model": "mistral-small3.2:24b", "key": "photos.up.dup", "verdict": "same", "note": "Same meaning, different phrasing"}
+{"model": "mistral-small3.2:24b", "key": "photos.up.decode", "verdict": "shifted", "note": "Chinese more detailed, English concise"}
+{"model": "mistral-small3.2:24b", "key": "photos.up.fail", "verdict": "same", "note": "Same meaning, different phrasing"}
+{"model": "mistral-small3.2:24b", "key": "photos.up.retry", "verdict": "shifted", "note": "Chinese is more literal"}
+{"model": "mistral-small3.2:24b", "key": "photos.date.file", "verdict": "same", "note": "Same meaning, different phrasing"}
+{"model": "mistral-small3.2:24b", "key": "photos.date.edit", "verdict": "same", "note": "Same meaning, different phrasing"}
+{"model": "mistral-small3.2:24b", "key": "photos.save", "verdict": "same", "note": "Same meaning, different phrasing"}
+{"model": "mistral-small3.2:24b", "key": "photos.redescribe", "verdict": "same", "note": "Same meaning, different phrasing"}
+{"model": "mistral-small3.2:24b", "key": "photos.reading", "verdict": "same", "note": "Same meaning, different phrasing"}
+{"model": "mistral-small3.2:24b", "key": "photos.nocaption", "verdict": "shifted", "note": "Chinese specifies action"}
+{"model": "mistral-small3.2:24b", "key": "photos.delete", "verdict": "same", "note": "Same meaning, different phrasing"}
+{"model": "mistral-small3.2:24b", "key": "photos.delete.confirm", "verdict": "shifted", "note": "Chinese mentions 'retrieval', English emphasizes 'undo'"}
+{"model": "mistral-small3.2:24b", "key": "photos.close", "verdict": "different", "note": "Chinese is 'Close', English is 'Close'"}
+{"model": "mistral-small3.2:24b", "key": "photos.prev", "verdict": "same", "note": "Both mean 'previous' in context"}
+{"model": "mistral-small3.2:24b", "key": "photos.next", "verdict": "same", "note": "Both mean 'next' in context"}
+{"model": "mistral-small3.2:24b", "key": "photos.by", "verdict": "same", "note": "Both indicate who added the photos"}
+{"model": "mistral-small3.2:24b", "key": "photos.map.none", "verdict": "shifted", "note": "Chinese is more specific about map appearance"}
+{"model": "mistral-small3.2:24b", "key": "photos.trips", "verdict": "shifted", "note": "Chinese is more general, English specifies 'trips'"}
+{"model": "mistral-small3.2:24b", "key": "photos.trip.n", "verdict": "same", "note": "Both indicate number of photos"}
+{"model": "mistral-small3.2:24b", "key": "photos.trip.show", "verdict": "shifted", "note": "Chinese is more general; English specifies 'trip'"}
+{"model": "mistral-small3.2:24b", "key": "photos.unknown", "verdict": "same", "note": "Both convey the same vague location"}
+{"model": "mistral-small3.2:24b", "key": "dash.trip.title", "verdict": "shifted", "note": "Chinese is more direct; English softens with 'See You'"}
+{"model": "mistral-small3.2:24b", "key": "dash.trip.blurb", "verdict": "same", "note": "Same details; English reorders slightly"}
+{"model": "mistral-small3.2:24b", "key": "dash.trip.before", "verdict": "shifted", "note": "Chinese counts down; English states remaining days"}
+{"model": "mistral-small3.2:24b", "key": "dash.trip.before.one", "verdict": "same", "note": "Same specific countdown"}
+{"model": "mistral-small3.2:24b", "key": "dash.trip.out", "verdict": "same", "note": "Both convey being in flight"}
+{"model": "mistral-small3.2:24b", "key": "dash.trip.together", "verdict": "same", "note": "Same count of days together"}
+{"model": "mistral-small3.2:24b", "key": "dash.trip.back", "verdict": "same", "note": "same meaning, different wording"}
+{"model": "mistral-small3.2:24b", "key": "dash.trip.after", "verdict": "shifted", "note": "English is shorter, drops 'arrived'"}
+{"model": "mistral-small3.2:24b", "key": "trip.eyebrow", "verdict": "same", "note": "same meaning, different order"}
+{"model": "mistral-small3.2:24b", "key": "trip.title", "verdict": "shifted", "note": "English adds 'see you'"}
+{"model": "mistral-small3.2:24b", "key": "trip.subtitle", "verdict": "same", "note": "same meaning, different wording"}
+{"model": "mistral-small3.2:24b", "key": "trip.now.before", "verdict": "shifted", "note": "English drops 'distance'"}
+{"model": "mistral-small3.2:24b", "key": "trip.now.out", "verdict": "same", "note": "same meaning, different wording"}
+{"model": "mistral-small3.2:24b", "key": "trip.now.together", "verdict": "same", "note": "same meaning, different wording"}
+{"model": "mistral-small3.2:24b", "key": "trip.now.together.left", "verdict": "shifted", "note": "Chinese adds 'remaining time'"}
+{"model": "mistral-small3.2:24b", "key": "trip.now.back", "verdict": "same", "note": "Same meaning, different phrasing"}
+{"model": "mistral-small3.2:24b", "key": "trip.now.after", "verdict": "same", "note": "Same meaning, poetic phrasing"}
+{"model": "mistral-small3.2:24b", "key": "trip.leg.out", "verdict": "same", "note": "Same meaning, different phrasing"}
+{"model": "mistral-small3.2:24b", "key": "trip.leg.back", "verdict": "different", "note": "English is incomplete"}
+{"model": "mistral-small3.2:24b", "key": "trip.duration", "verdict": "same", "note": "Same format, different symbols"}
+{"model": "mistral-small3.2:24b", "key": "trip.nextday", "verdict": "same", "note": "Same meaning, different phrasing"}
+{"model": "mistral-small3.2:24b", "key": "trip.local", "verdict": "same", "note": "Same meaning, different phrasing"}
+{"model": "mistral-small3.2:24b", "key": "trip.plan.eyebrow", "verdict": "same", "note": "same number of days"}
+{"model": "mistral-small3.2:24b", "key": "trip.plan.title", "verdict": "shifted", "note": "Chinese is more general"}
+{"model": "mistral-small3.2:24b", "key": "trip.day.n", "verdict": "same", "note": "same day reference"}
+{"model": "mistral-small3.2:24b", "key": "trip.day.empty", "verdict": "shifted", "note": "Chinese implies planting"}
+{"model": "mistral-small3.2:24b", "key": "trip.day.photos", "verdict": "same", "note": "same photo count"}
+{"model": "mistral-small3.2:24b", "key": "trip.back", "verdict": "shifted", "note": "Chinese is more specific"}

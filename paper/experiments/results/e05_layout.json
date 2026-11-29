@@ -1,0 +1,2280 @@
+{
+ "widths": [
+  320,
+  360,
+  390,
+  430,
+  768,
+  1280
+ ],
+ "cells": {
+  "zh / 320": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 33,
+   "height": 2824,
+   "chars": 366
+  },
+  "zh / 360": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 33,
+   "height": 2900,
+   "chars": 366
+  },
+  "zh / 390": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 33,
+   "height": 2999,
+   "chars": 366
+  },
+  "zh / 430": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 33,
+   "height": 3153,
+   "chars": 366
+  },
+  "zh / 768": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 34,
+   "height": 1876,
+   "chars": 366
+  },
+  "zh / 1280": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 34,
+   "height": 1933,
+   "chars": 366
+  },
+  "zh /town 320": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 35,
+   "height": 1332,
+   "chars": 164
+  },
+  "zh /town 360": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 36,
+   "height": 1387,
+   "chars": 174
+  },
+  "zh /town 390": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 36,
+   "height": 1440,
+   "chars": 174
+  },
+  "zh /town 430": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 36,
+   "height": 1434,
+   "chars": 174
+  },
+  "zh /town 768": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 32,
+   "height": 1061,
+   "chars": 181
+  },
+  "zh /town 1280": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 32,
+   "height": 1124,
+   "chars": 181
+  },
+  "zh /journey 320": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 33,
+   "height": 1014,
+   "chars": 112
+  },
+  "zh /journey 360": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 33,
+   "height": 1082,
+   "chars": 112
+  },
+  "zh /journey 390": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 33,
+   "height": 1149,
+   "chars": 112
+  },
+  "zh /journey 430": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 33,
+   "height": 1212,
+   "chars": 112
+  },
+  "zh /journey 768": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 34,
+   "height": 1741,
+   "chars": 112
+  },
+  "zh /journey 1280": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 34,
+   "height": 1741,
+   "chars": 112
+  },
+  "zh /met 320": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 35,
+   "height": 1948,
+   "chars": 329
+  },
+  "zh /met 360": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 35,
+   "height": 1893,
+   "chars": 329
+  },
+  "zh /met 390": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 35,
+   "height": 1863,
+   "chars": 329
+  },
+  "zh /met 430": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 35,
+   "height": 1749,
+   "chars": 329
+  },
+  "zh /met 768": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 36,
+   "height": 1524,
+   "chars": 329
+  },
+  "zh /met 1280": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 36,
+   "height": 1524,
+   "chars": 329
+  },
+  "zh /map 320": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 24,
+   "height": 844,
+   "chars": 93
+  },
+  "zh /map 360": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 24,
+   "height": 844,
+   "chars": 93
+  },
+  "zh /map 390": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 24,
+   "height": 844,
+   "chars": 93
+  },
+  "zh /map 430": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 24,
+   "height": 844,
+   "chars": 93
+  },
+  "zh /map 768": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 25,
+   "height": 900,
+   "chars": 93
+  },
+  "zh /map 1280": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 25,
+   "height": 900,
+   "chars": 93
+  },
+  "zh /tattoo 320": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 15,
+   "height": 844,
+   "chars": 100
+  },
+  "zh /tattoo 360": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 15,
+   "height": 844,
+   "chars": 100
+  },
+  "zh /tattoo 390": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 15,
+   "height": 844,
+   "chars": 100
+  },
+  "zh /tattoo 430": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 15,
+   "height": 844,
+   "chars": 100
+  },
+  "zh /tattoo 768": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 16,
+   "height": 900,
+   "chars": 100
+  },
+  "zh /tattoo 1280": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 16,
+   "height": 900,
+   "chars": 100
+  },
+  "zh /moments 320": {
+   "sideways": false,
+   "past": 5,
+   "cut": 0,
+   "small": 0,
+   "texts": 57,
+   "height": 5818,
+   "chars": 1157
+  },
+  "zh /moments 360": {
+   "sideways": false,
+   "past": 5,
+   "cut": 0,
+   "small": 0,
+   "texts": 57,
+   "height": 5343,
+   "chars": 1157
+  },
+  "zh /moments 390": {
+   "sideways": false,
+   "past": 5,
+   "cut": 0,
+   "small": 0,
+   "texts": 57,
+   "height": 5326,
+   "chars": 1154
+  },
+  "zh /moments 430": {
+   "sideways": false,
+   "past": 5,
+   "cut": 0,
+   "small": 0,
+   "texts": 57,
+   "height": 5094,
+   "chars": 1154
+  },
+  "zh /moments 768": {
+   "sideways": false,
+   "past": 3,
+   "cut": 0,
+   "small": 0,
+   "texts": 58,
+   "height": 5353,
+   "chars": 1157
+  },
+  "zh /moments 1280": {
+   "sideways": false,
+   "past": 3,
+   "cut": 0,
+   "small": 0,
+   "texts": 58,
+   "height": 5302,
+   "chars": 1157
+  },
+  "zh /gomoku 320": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 9,
+   "height": 844,
+   "chars": 81
+  },
+  "zh /gomoku 360": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 9,
+   "height": 844,
+   "chars": 81
+  },
+  "zh /gomoku 390": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 9,
+   "height": 844,
+   "chars": 81
+  },
+  "zh /gomoku 430": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 9,
+   "height": 844,
+   "chars": 81
+  },
+  "zh /gomoku 768": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 10,
+   "height": 959,
+   "chars": 81
+  },
+  "zh /gomoku 1280": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 10,
+   "height": 959,
+   "chars": 81
+  },
+  "zh /songs 320": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 15,
+   "height": 844,
+   "chars": 120
+  },
+  "zh /songs 360": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 15,
+   "height": 844,
+   "chars": 120
+  },
+  "zh /songs 390": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 15,
+   "height": 844,
+   "chars": 120
+  },
+  "zh /songs 430": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 15,
+   "height": 844,
+   "chars": 120
+  },
+  "zh /songs 768": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 16,
+   "height": 900,
+   "chars": 120
+  },
+  "zh /songs 1280": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 16,
+   "height": 900,
+   "chars": 120
+  },
+  "zh /stars 320": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 16,
+   "height": 844,
+   "chars": 166
+  },
+  "zh /stars 360": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 16,
+   "height": 862,
+   "chars": 166
+  },
+  "zh /stars 390": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 16,
+   "height": 912,
+   "chars": 166
+  },
+  "zh /stars 430": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 16,
+   "height": 952,
+   "chars": 166
+  },
+  "zh /stars 768": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 17,
+   "height": 1181,
+   "chars": 166
+  },
+  "zh /stars 1280": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 17,
+   "height": 1181,
+   "chars": 166
+  },
+  "zh /poems 320": {
+   "sideways": true,
+   "past": 2,
+   "cut": 0,
+   "small": 0,
+   "texts": 21,
+   "height": 860,
+   "chars": 118
+  },
+  "zh /poems 360": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 21,
+   "height": 844,
+   "chars": 118
+  },
+  "zh /poems 390": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 21,
+   "height": 844,
+   "chars": 118
+  },
+  "zh /poems 430": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 21,
+   "height": 844,
+   "chars": 118
+  },
+  "zh /poems 768": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 22,
+   "height": 900,
+   "chars": 118
+  },
+  "zh /poems 1280": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 22,
+   "height": 900,
+   "chars": 118
+  },
+  "zh /ring 320": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 37,
+   "height": 3240,
+   "chars": 596
+  },
+  "zh /ring 360": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 37,
+   "height": 3278,
+   "chars": 596
+  },
+  "zh /ring 390": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 37,
+   "height": 3303,
+   "chars": 596
+  },
+  "zh /ring 430": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 37,
+   "height": 3322,
+   "chars": 596
+  },
+  "zh /ring 768": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 38,
+   "height": 2398,
+   "chars": 596
+  },
+  "zh /ring 1280": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 38,
+   "height": 2447,
+   "chars": 596
+  },
+  "zh /letter 320": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 17,
+   "height": 1192,
+   "chars": 229
+  },
+  "zh /letter 360": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 17,
+   "height": 1133,
+   "chars": 229
+  },
+  "zh /letter 390": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 17,
+   "height": 1120,
+   "chars": 229
+  },
+  "zh /letter 430": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 17,
+   "height": 1088,
+   "chars": 229
+  },
+  "zh /letter 768": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 18,
+   "height": 967,
+   "chars": 229
+  },
+  "zh /letter 1280": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 18,
+   "height": 967,
+   "chars": 229
+  },
+  "zh /birthday 320": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 1,
+   "texts": 10,
+   "height": 844,
+   "chars": 67
+  },
+  "zh /birthday 360": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 1,
+   "texts": 10,
+   "height": 844,
+   "chars": 67
+  },
+  "zh /birthday 390": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 1,
+   "texts": 10,
+   "height": 844,
+   "chars": 67
+  },
+  "zh /birthday 430": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 1,
+   "texts": 10,
+   "height": 844,
+   "chars": 67
+  },
+  "zh /birthday 768": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 11,
+   "height": 900,
+   "chars": 67
+  },
+  "zh /birthday 1280": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 11,
+   "height": 900,
+   "chars": 67
+  },
+  "zh /wedding 320": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 1,
+   "texts": 10,
+   "height": 844,
+   "chars": 46
+  },
+  "zh /wedding 360": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 1,
+   "texts": 10,
+   "height": 844,
+   "chars": 46
+  },
+  "zh /wedding 390": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 1,
+   "texts": 10,
+   "height": 844,
+   "chars": 46
+  },
+  "zh /wedding 430": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 1,
+   "texts": 10,
+   "height": 844,
+   "chars": 46
+  },
+  "zh /wedding 768": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 11,
+   "height": 900,
+   "chars": 46
+  },
+  "zh /wedding 1280": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 11,
+   "height": 900,
+   "chars": 46
+  },
+  "zh /sync 320": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 17,
+   "height": 1037,
+   "chars": 205
+  },
+  "zh /sync 360": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 17,
+   "height": 1000,
+   "chars": 205
+  },
+  "zh /sync 390": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 17,
+   "height": 1020,
+   "chars": 205
+  },
+  "zh /sync 430": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 17,
+   "height": 1026,
+   "chars": 205
+  },
+  "zh /sync 768": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 18,
+   "height": 964,
+   "chars": 205
+  },
+  "zh /sync 1280": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 18,
+   "height": 964,
+   "chars": 205
+  },
+  "zh /cs 320": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 7,
+   "texts": 31,
+   "height": 1361,
+   "chars": 258
+  },
+  "zh /cs 360": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 7,
+   "texts": 31,
+   "height": 1370,
+   "chars": 258
+  },
+  "zh /cs 390": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 7,
+   "texts": 31,
+   "height": 1422,
+   "chars": 258
+  },
+  "zh /cs 430": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 7,
+   "texts": 31,
+   "height": 1472,
+   "chars": 258
+  },
+  "zh /cs 768": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 7,
+   "texts": 27,
+   "height": 1196,
+   "chars": 265
+  },
+  "zh /cs 1280": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 7,
+   "texts": 27,
+   "height": 1196,
+   "chars": 265
+  },
+  "zh /sz 320": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 5,
+   "texts": 27,
+   "height": 1227,
+   "chars": 147
+  },
+  "zh /sz 360": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 5,
+   "texts": 27,
+   "height": 1282,
+   "chars": 147
+  },
+  "zh /sz 390": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 5,
+   "texts": 27,
+   "height": 1335,
+   "chars": 147
+  },
+  "zh /sz 430": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 5,
+   "texts": 27,
+   "height": 1385,
+   "chars": 147
+  },
+  "zh /sz 768": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 5,
+   "texts": 23,
+   "height": 1133,
+   "chars": 154
+  },
+  "zh /sz 1280": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 5,
+   "texts": 23,
+   "height": 1196,
+   "chars": 154
+  },
+  "zh /clinic 320": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 25,
+   "height": 1746,
+   "chars": 226
+  },
+  "zh /clinic 360": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 25,
+   "height": 1725,
+   "chars": 232
+  },
+  "zh /clinic 390": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 25,
+   "height": 1671,
+   "chars": 219
+  },
+  "zh /clinic 430": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 25,
+   "height": 1570,
+   "chars": 224
+  },
+  "zh /clinic 768": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 26,
+   "height": 1502,
+   "chars": 226
+  },
+  "zh /clinic 1280": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 26,
+   "height": 1502,
+   "chars": 219
+  },
+  "zh /trip 320": {
+   "sideways": true,
+   "past": 5,
+   "cut": 0,
+   "small": 1,
+   "texts": 83,
+   "height": 2424,
+   "chars": 624
+  },
+  "zh /trip 360": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 1,
+   "texts": 83,
+   "height": 2428,
+   "chars": 624
+  },
+  "zh /trip 390": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 1,
+   "texts": 83,
+   "height": 2375,
+   "chars": 624
+  },
+  "zh /trip 430": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 83,
+   "height": 2228,
+   "chars": 624
+  },
+  "zh /trip 768": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 84,
+   "height": 2163,
+   "chars": 624
+  },
+  "zh /trip 1280": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 84,
+   "height": 2163,
+   "chars": 624
+  },
+  "zh /ask 320": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 11,
+   "height": 844,
+   "chars": 63
+  },
+  "zh /ask 360": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 11,
+   "height": 844,
+   "chars": 63
+  },
+  "zh /ask 390": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 11,
+   "height": 845,
+   "chars": 63
+  },
+  "zh /ask 430": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 11,
+   "height": 845,
+   "chars": 63
+  },
+  "zh /ask 768": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 12,
+   "height": 908,
+   "chars": 63
+  },
+  "zh /ask 1280": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 12,
+   "height": 908,
+   "chars": 63
+  },
+  "en / 320": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 33,
+   "height": 2941,
+   "chars": 793
+  },
+  "en / 360": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 33,
+   "height": 3044,
+   "chars": 793
+  },
+  "en / 390": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 33,
+   "height": 3106,
+   "chars": 793
+  },
+  "en / 430": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 33,
+   "height": 3181,
+   "chars": 793
+  },
+  "en / 768": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 34,
+   "height": 1878,
+   "chars": 793
+  },
+  "en / 1280": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 34,
+   "height": 1935,
+   "chars": 793
+  },
+  "en /town 320": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 36,
+   "height": 1403,
+   "chars": 355
+  },
+  "en /town 360": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 36,
+   "height": 1426,
+   "chars": 355
+  },
+  "en /town 390": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 36,
+   "height": 1441,
+   "chars": 355
+  },
+  "en /town 430": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 36,
+   "height": 1491,
+   "chars": 355
+  },
+  "en /town 768": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 32,
+   "height": 1093,
+   "chars": 368
+  },
+  "en /town 1280": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 32,
+   "height": 1124,
+   "chars": 368
+  },
+  "en /journey 320": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 33,
+   "height": 1049,
+   "chars": 247
+  },
+  "en /journey 360": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 33,
+   "height": 1085,
+   "chars": 247
+  },
+  "en /journey 390": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 33,
+   "height": 1208,
+   "chars": 247
+  },
+  "en /journey 430": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 33,
+   "height": 1216,
+   "chars": 247
+  },
+  "en /journey 768": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 34,
+   "height": 1744,
+   "chars": 247
+  },
+  "en /journey 1280": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 34,
+   "height": 1744,
+   "chars": 247
+  },
+  "en /met 320": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 35,
+   "height": 2118,
+   "chars": 692
+  },
+  "en /met 360": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 35,
+   "height": 1938,
+   "chars": 692
+  },
+  "en /met 390": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 35,
+   "height": 1886,
+   "chars": 692
+  },
+  "en /met 430": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 35,
+   "height": 1894,
+   "chars": 692
+  },
+  "en /met 768": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 36,
+   "height": 1640,
+   "chars": 692
+  },
+  "en /met 1280": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 36,
+   "height": 1640,
+   "chars": 692
+  },
+  "en /map 320": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 24,
+   "height": 844,
+   "chars": 112
+  },
+  "en /map 360": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 24,
+   "height": 844,
+   "chars": 112
+  },
+  "en /map 390": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 24,
+   "height": 844,
+   "chars": 112
+  },
+  "en /map 430": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 24,
+   "height": 844,
+   "chars": 112
+  },
+  "en /map 768": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 25,
+   "height": 900,
+   "chars": 112
+  },
+  "en /map 1280": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 25,
+   "height": 900,
+   "chars": 112
+  },
+  "en /tattoo 320": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 15,
+   "height": 844,
+   "chars": 256
+  },
+  "en /tattoo 360": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 15,
+   "height": 855,
+   "chars": 256
+  },
+  "en /tattoo 390": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 15,
+   "height": 861,
+   "chars": 256
+  },
+  "en /tattoo 430": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 15,
+   "height": 844,
+   "chars": 256
+  },
+  "en /tattoo 768": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 16,
+   "height": 900,
+   "chars": 256
+  },
+  "en /tattoo 1280": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 16,
+   "height": 900,
+   "chars": 256
+  },
+  "en /moments 320": {
+   "sideways": false,
+   "past": 5,
+   "cut": 0,
+   "small": 0,
+   "texts": 57,
+   "height": 6708,
+   "chars": 2741
+  },
+  "en /moments 360": {
+   "sideways": false,
+   "past": 5,
+   "cut": 0,
+   "small": 0,
+   "texts": 57,
+   "height": 6252,
+   "chars": 2758
+  },
+  "en /moments 390": {
+   "sideways": false,
+   "past": 5,
+   "cut": 0,
+   "small": 0,
+   "texts": 57,
+   "height": 6073,
+   "chars": 2760
+  },
+  "en /moments 430": {
+   "sideways": false,
+   "past": 5,
+   "cut": 0,
+   "small": 0,
+   "texts": 57,
+   "height": 5722,
+   "chars": 2741
+  },
+  "en /moments 768": {
+   "sideways": false,
+   "past": 3,
+   "cut": 0,
+   "small": 0,
+   "texts": 58,
+   "height": 5991,
+   "chars": 2760
+  },
+  "en /moments 1280": {
+   "sideways": false,
+   "past": 3,
+   "cut": 0,
+   "small": 0,
+   "texts": 58,
+   "height": 5955,
+   "chars": 2758
+  },
+  "en /gomoku 320": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 9,
+   "height": 844,
+   "chars": 191
+  },
+  "en /gomoku 360": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 9,
+   "height": 844,
+   "chars": 191
+  },
+  "en /gomoku 390": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 9,
+   "height": 844,
+   "chars": 191
+  },
+  "en /gomoku 430": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 9,
+   "height": 844,
+   "chars": 191
+  },
+  "en /gomoku 768": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 10,
+   "height": 959,
+   "chars": 191
+  },
+  "en /gomoku 1280": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 10,
+   "height": 959,
+   "chars": 191
+  },
+  "en /songs 320": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 15,
+   "height": 844,
+   "chars": 253
+  },
+  "en /songs 360": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 15,
+   "height": 844,
+   "chars": 253
+  },
+  "en /songs 390": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 15,
+   "height": 844,
+   "chars": 253
+  },
+  "en /songs 430": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 15,
+   "height": 844,
+   "chars": 253
+  },
+  "en /songs 768": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 16,
+   "height": 900,
+   "chars": 253
+  },
+  "en /songs 1280": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 16,
+   "height": 900,
+   "chars": 253
+  },
+  "en /stars 320": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 16,
+   "height": 910,
+   "chars": 408
+  },
+  "en /stars 360": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 16,
+   "height": 937,
+   "chars": 408
+  },
+  "en /stars 390": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 16,
+   "height": 972,
+   "chars": 408
+  },
+  "en /stars 430": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 16,
+   "height": 1012,
+   "chars": 408
+  },
+  "en /stars 768": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 17,
+   "height": 1185,
+   "chars": 408
+  },
+  "en /stars 1280": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 17,
+   "height": 1185,
+   "chars": 408
+  },
+  "en /poems 320": {
+   "sideways": true,
+   "past": 2,
+   "cut": 0,
+   "small": 0,
+   "texts": 21,
+   "height": 869,
+   "chars": 324
+  },
+  "en /poems 360": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 21,
+   "height": 848,
+   "chars": 324
+  },
+  "en /poems 390": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 21,
+   "height": 894,
+   "chars": 324
+  },
+  "en /poems 430": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 21,
+   "height": 865,
+   "chars": 324
+  },
+  "en /poems 768": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 22,
+   "height": 900,
+   "chars": 324
+  },
+  "en /poems 1280": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 22,
+   "height": 900,
+   "chars": 324
+  },
+  "en /ring 320": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 37,
+   "height": 3813,
+   "chars": 1588
+  },
+  "en /ring 360": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 37,
+   "height": 3678,
+   "chars": 1588
+  },
+  "en /ring 390": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 37,
+   "height": 3675,
+   "chars": 1588
+  },
+  "en /ring 430": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 37,
+   "height": 3643,
+   "chars": 1588
+  },
+  "en /ring 768": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 38,
+   "height": 2541,
+   "chars": 1588
+  },
+  "en /ring 1280": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 38,
+   "height": 2591,
+   "chars": 1588
+  },
+  "en /letter 320": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 17,
+   "height": 1468,
+   "chars": 607
+  },
+  "en /letter 360": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 17,
+   "height": 1341,
+   "chars": 607
+  },
+  "en /letter 390": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 17,
+   "height": 1341,
+   "chars": 607
+  },
+  "en /letter 430": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 17,
+   "height": 1273,
+   "chars": 607
+  },
+  "en /letter 768": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 18,
+   "height": 1055,
+   "chars": 607
+  },
+  "en /letter 1280": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 18,
+   "height": 1055,
+   "chars": 607
+  },
+  "en /birthday 320": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 1,
+   "texts": 10,
+   "height": 844,
+   "chars": 88
+  },
+  "en /birthday 360": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 1,
+   "texts": 10,
+   "height": 844,
+   "chars": 88
+  },
+  "en /birthday 390": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 1,
+   "texts": 10,
+   "height": 844,
+   "chars": 88
+  },
+  "en /birthday 430": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 1,
+   "texts": 10,
+   "height": 844,
+   "chars": 88
+  },
+  "en /birthday 768": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 11,
+   "height": 900,
+   "chars": 88
+  },
+  "en /birthday 1280": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 11,
+   "height": 900,
+   "chars": 88
+  },
+  "en /wedding 320": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 1,
+   "texts": 10,
+   "height": 844,
+   "chars": 119
+  },
+  "en /wedding 360": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 1,
+   "texts": 10,
+   "height": 844,
+   "chars": 119
+  },
+  "en /wedding 390": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 1,
+   "texts": 10,
+   "height": 844,
+   "chars": 119
+  },
+  "en /wedding 430": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 1,
+   "texts": 10,
+   "height": 844,
+   "chars": 119
+  },
+  "en /wedding 768": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 11,
+   "height": 900,
+   "chars": 119
+  },
+  "en /wedding 1280": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 11,
+   "height": 900,
+   "chars": 119
+  },
+  "en /sync 320": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 17,
+   "height": 1181,
+   "chars": 463
+  },
+  "en /sync 360": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 17,
+   "height": 1106,
+   "chars": 463
+  },
+  "en /sync 390": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 17,
+   "height": 1144,
+   "chars": 463
+  },
+  "en /sync 430": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 17,
+   "height": 1100,
+   "chars": 463
+  },
+  "en /sync 768": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 18,
+   "height": 964,
+   "chars": 463
+  },
+  "en /sync 1280": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 18,
+   "height": 964,
+   "chars": 463
+  },
+  "en /cs 320": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 7,
+   "texts": 31,
+   "height": 1416,
+   "chars": 430
+  },
+  "en /cs 360": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 7,
+   "texts": 31,
+   "height": 1435,
+   "chars": 430
+  },
+  "en /cs 390": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 7,
+   "texts": 31,
+   "height": 1473,
+   "chars": 430
+  },
+  "en /cs 430": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 7,
+   "texts": 31,
+   "height": 1523,
+   "chars": 430
+  },
+  "en /cs 768": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 7,
+   "texts": 27,
+   "height": 1196,
+   "chars": 443
+  },
+  "en /cs 1280": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 7,
+   "texts": 27,
+   "height": 1220,
+   "chars": 443
+  },
+  "en /sz 320": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 5,
+   "texts": 27,
+   "height": 1352,
+   "chars": 316
+  },
+  "en /sz 360": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 5,
+   "texts": 27,
+   "height": 1323,
+   "chars": 316
+  },
+  "en /sz 390": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 5,
+   "texts": 27,
+   "height": 1385,
+   "chars": 316
+  },
+  "en /sz 430": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 5,
+   "texts": 27,
+   "height": 1435,
+   "chars": 316
+  },
+  "en /sz 768": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 5,
+   "texts": 23,
+   "height": 1133,
+   "chars": 329
+  },
+  "en /sz 1280": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 5,
+   "texts": 23,
+   "height": 1196,
+   "chars": 329
+  },
+  "en /clinic 320": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 25,
+   "height": 1978,
+   "chars": 611
+  },
+  "en /clinic 360": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 25,
+   "height": 1801,
+   "chars": 625
+  },
+  "en /clinic 390": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 25,
+   "height": 1845,
+   "chars": 638
+  },
+  "en /clinic 430": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 25,
+   "height": 1680,
+   "chars": 624
+  },
+  "en /clinic 768": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 26,
+   "height": 1544,
+   "chars": 648
+  },
+  "en /clinic 1280": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 26,
+   "height": 1544,
+   "chars": 648
+  },
+  "en /trip 320": {
+   "sideways": true,
+   "past": 5,
+   "cut": 0,
+   "small": 1,
+   "texts": 83,
+   "height": 2647,
+   "chars": 1042
+  },
+  "en /trip 360": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 1,
+   "texts": 83,
+   "height": 2588,
+   "chars": 1042
+  },
+  "en /trip 390": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 1,
+   "texts": 83,
+   "height": 2517,
+   "chars": 1042
+  },
+  "en /trip 430": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 83,
+   "height": 2440,
+   "chars": 1042
+  },
+  "en /trip 768": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 84,
+   "height": 2166,
+   "chars": 1042
+  },
+  "en /trip 1280": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 84,
+   "height": 2166,
+   "chars": 1042
+  },
+  "en /ask 320": {
+   "sideways": true,
+   "past": 2,
+   "cut": 0,
+   "small": 0,
+   "texts": 11,
+   "height": 961,
+   "chars": 130
+  },
+  "en /ask 360": {
+   "sideways": true,
+   "past": 2,
+   "cut": 0,
+   "small": 0,
+   "texts": 11,
+   "height": 854,
+   "chars": 130
+  },
+  "en /ask 390": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 11,
+   "height": 845,
+   "chars": 130
+  },
+  "en /ask 430": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 11,
+   "height": 845,
+   "chars": 130
+  },
+  "en /ask 768": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 12,
+   "height": 908,
+   "chars": 130
+  },
+  "en /ask 1280": {
+   "sideways": false,
+   "past": 0,
+   "cut": 0,
+   "small": 0,
+   "texts": 12,
+   "height": 908,
+   "chars": 130
+  }
+ }
+}

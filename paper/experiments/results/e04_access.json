@@ -1,0 +1,778 @@
+{
+ "zh /": {
+  "violations": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "nodes": 17,
+    "help": "Elements must meet minimum color contrast ratio thresholds"
+   }
+  ],
+  "passes": 19,
+  "incomplete": 2,
+  "targets": {
+   "n": 13,
+   "under24": 1,
+   "under44": 7
+  },
+  "html_lang": "zh-CN"
+ },
+ "zh /town": {
+  "violations": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "nodes": 2,
+    "help": "Elements must meet minimum color contrast ratio thresholds"
+   }
+  ],
+  "passes": 22,
+  "incomplete": 2,
+  "targets": {
+   "n": 24,
+   "under24": 6,
+   "under44": 17
+  },
+  "html_lang": "zh-CN"
+ },
+ "zh /journey": {
+  "violations": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "nodes": 3,
+    "help": "Elements must meet minimum color contrast ratio thresholds"
+   }
+  ],
+  "passes": 24,
+  "incomplete": 1,
+  "targets": {
+   "n": 11,
+   "under24": 2,
+   "under44": 10
+  },
+  "html_lang": "zh-CN"
+ },
+ "zh /met": {
+  "violations": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "nodes": 7,
+    "help": "Elements must meet minimum color contrast ratio thresholds"
+   }
+  ],
+  "passes": 19,
+  "incomplete": 1,
+  "targets": {
+   "n": 8,
+   "under24": 1,
+   "under44": 7
+  },
+  "html_lang": "zh-CN"
+ },
+ "zh /map": {
+  "violations": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "nodes": 1,
+    "help": "Elements must meet minimum color contrast ratio thresholds"
+   },
+   {
+    "id": "target-size",
+    "impact": "serious",
+    "nodes": 1,
+    "help": "All touch targets must be 24px large, or leave sufficient space"
+   }
+  ],
+  "passes": 23,
+  "incomplete": 2,
+  "targets": {
+   "n": 22,
+   "under24": 3,
+   "under44": 21
+  },
+  "html_lang": "zh-CN"
+ },
+ "zh /tattoo": {
+  "violations": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "nodes": 3,
+    "help": "Elements must meet minimum color contrast ratio thresholds"
+   }
+  ],
+  "passes": 22,
+  "incomplete": 1,
+  "targets": {
+   "n": 13,
+   "under24": 1,
+   "under44": 12
+  },
+  "html_lang": "zh-CN"
+ },
+ "zh /moments": {
+  "violations": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "nodes": 3,
+    "help": "Elements must meet minimum color contrast ratio thresholds"
+   },
+   {
+    "id": "scrollable-region-focusable",
+    "impact": "serious",
+    "nodes": 5,
+    "help": "Scrollable region must have keyboard access"
+   }
+  ],
+  "passes": 24,
+  "incomplete": 1,
+  "targets": {
+   "n": 18,
+   "under24": 1,
+   "under44": 8
+  },
+  "html_lang": "zh-CN"
+ },
+ "zh /gomoku": {
+  "violations": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "nodes": 1,
+    "help": "Elements must meet minimum color contrast ratio thresholds"
+   }
+  ],
+  "passes": 19,
+  "incomplete": 1,
+  "targets": {
+   "n": 232,
+   "under24": 1,
+   "under44": 232
+  },
+  "html_lang": "zh-CN"
+ },
+ "zh /songs": {
+  "violations": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "nodes": 6,
+    "help": "Elements must meet minimum color contrast ratio thresholds"
+   }
+  ],
+  "passes": 21,
+  "incomplete": 2,
+  "targets": {
+   "n": 7,
+   "under24": 1,
+   "under44": 6
+  },
+  "html_lang": "zh-CN"
+ },
+ "zh /stars": {
+  "violations": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "nodes": 1,
+    "help": "Elements must meet minimum color contrast ratio thresholds"
+   },
+   {
+    "id": "nested-interactive",
+    "impact": "serious",
+    "nodes": 1,
+    "help": "Interactive controls must not be nested"
+   },
+   {
+    "id": "svg-img-alt",
+    "impact": "serious",
+    "nodes": 1,
+    "help": "<svg> elements with an img role must have an alternative text"
+   }
+  ],
+  "passes": 23,
+  "incomplete": 1,
+  "targets": {
+   "n": 29,
+   "under24": 22,
+   "under44": 29
+  },
+  "html_lang": "zh-CN"
+ },
+ "zh /poems": {
+  "violations": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "nodes": 4,
+    "help": "Elements must meet minimum color contrast ratio thresholds"
+   }
+  ],
+  "passes": 19,
+  "incomplete": 1,
+  "targets": {
+   "n": 8,
+   "under24": 1,
+   "under44": 8
+  },
+  "html_lang": "zh-CN"
+ },
+ "zh /ring": {
+  "violations": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "nodes": 10,
+    "help": "Elements must meet minimum color contrast ratio thresholds"
+   }
+  ],
+  "passes": 26,
+  "incomplete": 1,
+  "targets": {
+   "n": 15,
+   "under24": 1,
+   "under44": 15
+  },
+  "html_lang": "zh-CN"
+ },
+ "zh /letter": {
+  "violations": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "nodes": 2,
+    "help": "Elements must meet minimum color contrast ratio thresholds"
+   }
+  ],
+  "passes": 19,
+  "incomplete": 1,
+  "targets": {
+   "n": 9,
+   "under24": 1,
+   "under44": 7
+  },
+  "html_lang": "zh-CN"
+ },
+ "zh /birthday": {
+  "violations": [],
+  "passes": 19,
+  "incomplete": 1,
+  "targets": {
+   "n": 7,
+   "under24": 1,
+   "under44": 7
+  },
+  "html_lang": "zh-CN"
+ },
+ "zh /wedding": {
+  "violations": [],
+  "passes": 19,
+  "incomplete": 1,
+  "targets": {
+   "n": 7,
+   "under24": 1,
+   "under44": 7
+  },
+  "html_lang": "zh-CN"
+ },
+ "zh /sync": {
+  "violations": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "nodes": 6,
+    "help": "Elements must meet minimum color contrast ratio thresholds"
+   }
+  ],
+  "passes": 22,
+  "incomplete": 1,
+  "targets": {
+   "n": 12,
+   "under24": 2,
+   "under44": 8
+  },
+  "html_lang": "zh-CN"
+ },
+ "zh /cs": {
+  "violations": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "nodes": 2,
+    "help": "Elements must meet minimum color contrast ratio thresholds"
+   }
+  ],
+  "passes": 21,
+  "incomplete": 2,
+  "targets": {
+   "n": 14,
+   "under24": 2,
+   "under44": 8
+  },
+  "html_lang": "zh-CN"
+ },
+ "zh /sz": {
+  "violations": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "nodes": 2,
+    "help": "Elements must meet minimum color contrast ratio thresholds"
+   }
+  ],
+  "passes": 21,
+  "incomplete": 2,
+  "targets": {
+   "n": 14,
+   "under24": 2,
+   "under44": 8
+  },
+  "html_lang": "zh-CN"
+ },
+ "zh /clinic": {
+  "violations": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "nodes": 9,
+    "help": "Elements must meet minimum color contrast ratio thresholds"
+   }
+  ],
+  "passes": 23,
+  "incomplete": 1,
+  "targets": {
+   "n": 15,
+   "under24": 1,
+   "under44": 9
+  },
+  "html_lang": "zh-CN"
+ },
+ "zh /trip": {
+  "violations": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "nodes": 21,
+    "help": "Elements must meet minimum color contrast ratio thresholds"
+   }
+  ],
+  "passes": 21,
+  "incomplete": 1,
+  "targets": {
+   "n": 8,
+   "under24": 1,
+   "under44": 7
+  },
+  "html_lang": "zh-CN"
+ },
+ "zh /ask": {
+  "violations": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "nodes": 3,
+    "help": "Elements must meet minimum color contrast ratio thresholds"
+   }
+  ],
+  "passes": 23,
+  "incomplete": 1,
+  "targets": {
+   "n": 10,
+   "under24": 1,
+   "under44": 8
+  },
+  "html_lang": "zh-CN"
+ },
+ "en /": {
+  "violations": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "nodes": 17,
+    "help": "Elements must meet minimum color contrast ratio thresholds"
+   }
+  ],
+  "passes": 20,
+  "incomplete": 2,
+  "targets": {
+   "n": 13,
+   "under24": 1,
+   "under44": 7
+  },
+  "html_lang": "en"
+ },
+ "en /town": {
+  "violations": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "nodes": 2,
+    "help": "Elements must meet minimum color contrast ratio thresholds"
+   }
+  ],
+  "passes": 23,
+  "incomplete": 2,
+  "targets": {
+   "n": 24,
+   "under24": 6,
+   "under44": 18
+  },
+  "html_lang": "en"
+ },
+ "en /journey": {
+  "violations": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "nodes": 3,
+    "help": "Elements must meet minimum color contrast ratio thresholds"
+   }
+  ],
+  "passes": 25,
+  "incomplete": 1,
+  "targets": {
+   "n": 11,
+   "under24": 2,
+   "under44": 10
+  },
+  "html_lang": "en"
+ },
+ "en /met": {
+  "violations": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "nodes": 7,
+    "help": "Elements must meet minimum color contrast ratio thresholds"
+   }
+  ],
+  "passes": 20,
+  "incomplete": 1,
+  "targets": {
+   "n": 8,
+   "under24": 1,
+   "under44": 7
+  },
+  "html_lang": "en"
+ },
+ "en /map": {
+  "violations": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "nodes": 1,
+    "help": "Elements must meet minimum color contrast ratio thresholds"
+   },
+   {
+    "id": "target-size",
+    "impact": "serious",
+    "nodes": 1,
+    "help": "All touch targets must be 24px large, or leave sufficient space"
+   }
+  ],
+  "passes": 24,
+  "incomplete": 2,
+  "targets": {
+   "n": 22,
+   "under24": 3,
+   "under44": 21
+  },
+  "html_lang": "en"
+ },
+ "en /tattoo": {
+  "violations": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "nodes": 3,
+    "help": "Elements must meet minimum color contrast ratio thresholds"
+   }
+  ],
+  "passes": 23,
+  "incomplete": 1,
+  "targets": {
+   "n": 13,
+   "under24": 1,
+   "under44": 12
+  },
+  "html_lang": "en"
+ },
+ "en /moments": {
+  "violations": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "nodes": 3,
+    "help": "Elements must meet minimum color contrast ratio thresholds"
+   },
+   {
+    "id": "scrollable-region-focusable",
+    "impact": "serious",
+    "nodes": 5,
+    "help": "Scrollable region must have keyboard access"
+   }
+  ],
+  "passes": 25,
+  "incomplete": 1,
+  "targets": {
+   "n": 18,
+   "under24": 1,
+   "under44": 8
+  },
+  "html_lang": "en"
+ },
+ "en /gomoku": {
+  "violations": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "nodes": 1,
+    "help": "Elements must meet minimum color contrast ratio thresholds"
+   }
+  ],
+  "passes": 20,
+  "incomplete": 1,
+  "targets": {
+   "n": 232,
+   "under24": 1,
+   "under44": 232
+  },
+  "html_lang": "en"
+ },
+ "en /songs": {
+  "violations": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "nodes": 6,
+    "help": "Elements must meet minimum color contrast ratio thresholds"
+   }
+  ],
+  "passes": 22,
+  "incomplete": 2,
+  "targets": {
+   "n": 7,
+   "under24": 1,
+   "under44": 6
+  },
+  "html_lang": "en"
+ },
+ "en /stars": {
+  "violations": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "nodes": 1,
+    "help": "Elements must meet minimum color contrast ratio thresholds"
+   },
+   {
+    "id": "nested-interactive",
+    "impact": "serious",
+    "nodes": 1,
+    "help": "Interactive controls must not be nested"
+   },
+   {
+    "id": "svg-img-alt",
+    "impact": "serious",
+    "nodes": 1,
+    "help": "<svg> elements with an img role must have an alternative text"
+   }
+  ],
+  "passes": 24,
+  "incomplete": 1,
+  "targets": {
+   "n": 29,
+   "under24": 22,
+   "under44": 29
+  },
+  "html_lang": "en"
+ },
+ "en /poems": {
+  "violations": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "nodes": 4,
+    "help": "Elements must meet minimum color contrast ratio thresholds"
+   }
+  ],
+  "passes": 20,
+  "incomplete": 1,
+  "targets": {
+   "n": 8,
+   "under24": 1,
+   "under44": 8
+  },
+  "html_lang": "en"
+ },
+ "en /ring": {
+  "violations": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "nodes": 10,
+    "help": "Elements must meet minimum color contrast ratio thresholds"
+   }
+  ],
+  "passes": 27,
+  "incomplete": 1,
+  "targets": {
+   "n": 15,
+   "under24": 1,
+   "under44": 15
+  },
+  "html_lang": "en"
+ },
+ "en /letter": {
+  "violations": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "nodes": 2,
+    "help": "Elements must meet minimum color contrast ratio thresholds"
+   }
+  ],
+  "passes": 20,
+  "incomplete": 1,
+  "targets": {
+   "n": 9,
+   "under24": 1,
+   "under44": 7
+  },
+  "html_lang": "en"
+ },
+ "en /birthday": {
+  "violations": [],
+  "passes": 20,
+  "incomplete": 1,
+  "targets": {
+   "n": 7,
+   "under24": 1,
+   "under44": 7
+  },
+  "html_lang": "en"
+ },
+ "en /wedding": {
+  "violations": [],
+  "passes": 20,
+  "incomplete": 1,
+  "targets": {
+   "n": 7,
+   "under24": 1,
+   "under44": 7
+  },
+  "html_lang": "en"
+ },
+ "en /sync": {
+  "violations": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "nodes": 6,
+    "help": "Elements must meet minimum color contrast ratio thresholds"
+   }
+  ],
+  "passes": 23,
+  "incomplete": 1,
+  "targets": {
+   "n": 12,
+   "under24": 2,
+   "under44": 8
+  },
+  "html_lang": "en"
+ },
+ "en /cs": {
+  "violations": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "nodes": 2,
+    "help": "Elements must meet minimum color contrast ratio thresholds"
+   }
+  ],
+  "passes": 22,
+  "incomplete": 2,
+  "targets": {
+   "n": 14,
+   "under24": 2,
+   "under44": 8
+  },
+  "html_lang": "en"
+ },
+ "en /sz": {
+  "violations": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "nodes": 2,
+    "help": "Elements must meet minimum color contrast ratio thresholds"
+   }
+  ],
+  "passes": 22,
+  "incomplete": 2,
+  "targets": {
+   "n": 14,
+   "under24": 2,
+   "under44": 8
+  },
+  "html_lang": "en"
+ },
+ "en /clinic": {
+  "violations": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "nodes": 9,
+    "help": "Elements must meet minimum color contrast ratio thresholds"
+   }
+  ],
+  "passes": 24,
+  "incomplete": 1,
+  "targets": {
+   "n": 15,
+   "under24": 1,
+   "under44": 9
+  },
+  "html_lang": "en"
+ },
+ "en /trip": {
+  "violations": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "nodes": 22,
+    "help": "Elements must meet minimum color contrast ratio thresholds"
+   }
+  ],
+  "passes": 22,
+  "incomplete": 1,
+  "targets": {
+   "n": 8,
+   "under24": 1,
+   "under44": 7
+  },
+  "html_lang": "en"
+ },
+ "en /ask": {
+  "violations": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "nodes": 3,
+    "help": "Elements must meet minimum color contrast ratio thresholds"
+   }
+  ],
+  "passes": 24,
+  "incomplete": 1,
+  "targets": {
+   "n": 10,
+   "under24": 1,
+   "under44": 8
+  },
+  "html_lang": "en"
+ }
+}

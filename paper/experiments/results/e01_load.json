@@ -1,0 +1,3418 @@
+{
+ "nets": {
+  "wifi": [
+   30000,
+   15000,
+   2
+  ],
+  "4g": [
+   9000,
+   9000,
+   170
+  ],
+  "slow-4g": [
+   1600,
+   750,
+   150
+  ],
+  "3g": [
+   400,
+   400,
+   400
+  ]
+ },
+ "cpu": 4,
+ "runs": 5,
+ "summary": {
+  "wifi /": {
+   "first": {
+    "ready": 154.70000004768372,
+    "fcp": 112,
+    "lcp": 188,
+    "bytes": 350268,
+    "requests": 14
+   },
+   "return": {
+    "ready": 159.29999995231628,
+    "fcp": 112,
+    "lcp": 172,
+    "bytes": 0,
+    "requests": 14
+   }
+  },
+  "wifi /town": {
+   "first": {
+    "ready": 188.39999985694885,
+    "fcp": 192,
+    "lcp": 236,
+    "bytes": 296820,
+    "requests": 6
+   },
+   "return": {
+    "ready": 198.5,
+    "fcp": 168,
+    "lcp": 168,
+    "bytes": 0,
+    "requests": 6
+   }
+  },
+  "wifi /map": {
+   "first": {
+    "ready": 244,
+    "fcp": 116,
+    "lcp": 248,
+    "bytes": 360459,
+    "requests": 13
+   },
+   "return": {
+    "ready": 244.59999990463257,
+    "fcp": 120,
+    "lcp": 244,
+    "bytes": 8291,
+    "requests": 13
+   }
+  },
+  "wifi /ring": {
+   "first": {
+    "ready": 1427.3999998569489,
+    "fcp": 120,
+    "lcp": 120,
+    "bytes": 1522370,
+    "requests": 13
+   },
+   "return": {
+    "ready": 1320.8999998569489,
+    "fcp": 116,
+    "lcp": 116,
+    "bytes": 174163,
+    "requests": 11
+   }
+  },
+  "wifi /clinic": {
+   "first": {
+    "ready": 164.60000014305115,
+    "fcp": 120,
+    "lcp": 232,
+    "bytes": 545296,
+    "requests": 9
+   },
+   "return": {
+    "ready": 150.40000009536743,
+    "fcp": 108,
+    "lcp": 168,
+    "bytes": 0,
+    "requests": 9
+   }
+  },
+  "wifi /trip": {
+   "first": {
+    "ready": 184.20000004768372,
+    "fcp": 124,
+    "lcp": 124,
+    "bytes": 301816,
+    "requests": 9
+   },
+   "return": {
+    "ready": 176.29999995231628,
+    "fcp": 112,
+    "lcp": 112,
+    "bytes": 0,
+    "requests": 9
+   }
+  },
+  "wifi /ask": {
+   "first": {
+    "ready": 150.79999995231628,
+    "fcp": 116,
+    "lcp": 156,
+    "bytes": 302495,
+    "requests": 8
+   },
+   "return": {
+    "ready": 147.20000004768372,
+    "fcp": 112,
+    "lcp": 152,
+    "bytes": 0,
+    "requests": 8
+   }
+  },
+  "4g /": {
+   "first": {
+    "ready": 670.2000000476837,
+    "fcp": 484,
+    "lcp": 908,
+    "bytes": 350268,
+    "requests": 14
+   },
+   "return": {
+    "ready": 153.40000009536743,
+    "fcp": 108,
+    "lcp": 164,
+    "bytes": 0,
+    "requests": 14
+   }
+  },
+  "4g /town": {
+   "first": {
+    "ready": 541.2999999523163,
+    "fcp": 544,
+    "lcp": 924,
+    "bytes": 296820,
+    "requests": 7
+   },
+   "return": {
+    "ready": 199.5,
+    "fcp": 172,
+    "lcp": 172,
+    "bytes": 0,
+    "requests": 6
+   }
+  },
+  "4g /map": {
+   "first": {
+    "ready": 806.6000001430511,
+    "fcp": 488,
+    "lcp": 812,
+    "bytes": 360459,
+    "requests": 13
+   },
+   "return": {
+    "ready": 394.5,
+    "fcp": 120,
+    "lcp": 392,
+    "bytes": 8291,
+    "requests": 13
+   }
+  },
+  "4g /ring": {
+   "first": {
+    "ready": 2038.7000000476837,
+    "fcp": 480,
+    "lcp": 480,
+    "bytes": 1522370,
+    "requests": 13
+   },
+   "return": {
+    "ready": 1512.7999999523163,
+    "fcp": 104,
+    "lcp": 104,
+    "bytes": 174163,
+    "requests": 11
+   }
+  },
+  "4g /clinic": {
+   "first": {
+    "ready": 678.1000001430511,
+    "fcp": 484,
+    "lcp": 1072,
+    "bytes": 545296,
+    "requests": 9
+   },
+   "return": {
+    "ready": 144.80000019073486,
+    "fcp": 108,
+    "lcp": 156,
+    "bytes": 0,
+    "requests": 9
+   }
+  },
+  "4g /trip": {
+   "first": {
+    "ready": 692.2000000476837,
+    "fcp": 484,
+    "lcp": 484,
+    "bytes": 301816,
+    "requests": 9
+   },
+   "return": {
+    "ready": 176.80000019073486,
+    "fcp": 116,
+    "lcp": 116,
+    "bytes": 0,
+    "requests": 9
+   }
+  },
+  "4g /ask": {
+   "first": {
+    "ready": 676.3999998569489,
+    "fcp": 500,
+    "lcp": 680,
+    "bytes": 302495,
+    "requests": 8
+   },
+   "return": {
+    "ready": 145.39999985694885,
+    "fcp": 112,
+    "lcp": 152,
+    "bytes": 0,
+    "requests": 8
+   }
+  },
+  "slow-4g /": {
+   "first": {
+    "ready": 867.5,
+    "fcp": 684,
+    "lcp": 1428,
+    "bytes": 350268,
+    "requests": 14
+   },
+   "return": {
+    "ready": 159.20000004768372,
+    "fcp": 112,
+    "lcp": 172,
+    "bytes": 0,
+    "requests": 14
+   }
+  },
+  "slow-4g /town": {
+   "first": {
+    "ready": 731.1999998092651,
+    "fcp": 736,
+    "lcp": 2092,
+    "bytes": 296820,
+    "requests": 7
+   },
+   "return": {
+    "ready": 205.40000009536743,
+    "fcp": 176,
+    "lcp": 176,
+    "bytes": 0,
+    "requests": 6
+   }
+  },
+  "slow-4g /map": {
+   "first": {
+    "ready": 1383.4000000953674,
+    "fcp": 680,
+    "lcp": 1388,
+    "bytes": 360459,
+    "requests": 13
+   },
+   "return": {
+    "ready": 397.09999990463257,
+    "fcp": 112,
+    "lcp": 396,
+    "bytes": 8291,
+    "requests": 13
+   }
+  },
+  "slow-4g /ring": {
+   "first": {
+    "ready": 3670.5,
+    "fcp": 684,
+    "lcp": 684,
+    "bytes": 1522370,
+    "requests": 13
+   },
+   "return": {
+    "ready": 2253.4000000953674,
+    "fcp": 108,
+    "lcp": 108,
+    "bytes": 174163,
+    "requests": 11
+   }
+  },
+  "slow-4g /clinic": {
+   "first": {
+    "ready": 951.2000000476837,
+    "fcp": 676,
+    "lcp": 3264,
+    "bytes": 545296,
+    "requests": 9
+   },
+   "return": {
+    "ready": 147.59999990463257,
+    "fcp": 112,
+    "lcp": 160,
+    "bytes": 0,
+    "requests": 9
+   }
+  },
+  "slow-4g /trip": {
+   "first": {
+    "ready": 902.4000000953674,
+    "fcp": 676,
+    "lcp": 1864,
+    "bytes": 301816,
+    "requests": 9
+   },
+   "return": {
+    "ready": 168,
+    "fcp": 112,
+    "lcp": 112,
+    "bytes": 0,
+    "requests": 9
+   }
+  },
+  "slow-4g /ask": {
+   "first": {
+    "ready": 885.4000000953674,
+    "fcp": 676,
+    "lcp": 892,
+    "bytes": 302495,
+    "requests": 8
+   },
+   "return": {
+    "ready": 136,
+    "fcp": 108,
+    "lcp": 140,
+    "bytes": 0,
+    "requests": 8
+   }
+  },
+  "3g /": {
+   "first": {
+    "ready": 2475.300000190735,
+    "fcp": 1996,
+    "lcp": 4572,
+    "bytes": 356066,
+    "requests": 15
+   },
+   "return": {
+    "ready": 153.70000004768372,
+    "fcp": 108,
+    "lcp": 168,
+    "bytes": 0,
+    "requests": 15
+   }
+  },
+  "3g /town": {
+   "first": {
+    "ready": 2059,
+    "fcp": 2064,
+    "lcp": 7308,
+    "bytes": 296820,
+    "requests": 7
+   },
+   "return": {
+    "ready": 205.5,
+    "fcp": 172,
+    "lcp": 172,
+    "bytes": 0,
+    "requests": 6
+   }
+  },
+  "3g /map": {
+   "first": {
+    "ready": 4584.099999904633,
+    "fcp": 1992,
+    "lcp": 4588,
+    "bytes": 360459,
+    "requests": 13
+   },
+   "return": {
+    "ready": 807.4000000953674,
+    "fcp": 112,
+    "lcp": 804,
+    "bytes": 8291,
+    "requests": 13
+   }
+  },
+  "3g /ring": {
+   "first": {
+    "ready": 10632.399999856949,
+    "fcp": 1996,
+    "lcp": 1996,
+    "bytes": 1553796,
+    "requests": 14
+   },
+   "return": {
+    "ready": 5147.899999856949,
+    "fcp": 112,
+    "lcp": 112,
+    "bytes": 174163,
+    "requests": 12
+   }
+  },
+  "3g /clinic": {
+   "first": {
+    "ready": 2890.2999999523163,
+    "fcp": 1996,
+    "lcp": 12220,
+    "bytes": 545296,
+    "requests": 9
+   },
+   "return": {
+    "ready": 147.20000004768372,
+    "fcp": 108,
+    "lcp": 112,
+    "bytes": 0,
+    "requests": 9
+   }
+  },
+  "3g /trip": {
+   "first": {
+    "ready": 2643.5,
+    "fcp": 2016,
+    "lcp": 3596,
+    "bytes": 301816,
+    "requests": 9
+   },
+   "return": {
+    "ready": 182,
+    "fcp": 112,
+    "lcp": 112,
+    "bytes": 0,
+    "requests": 9
+   }
+  },
+  "3g /ask": {
+   "first": {
+    "ready": 2705.600000143051,
+    "fcp": 2032,
+    "lcp": 2712,
+    "bytes": 302495,
+    "requests": 8
+   },
+   "return": {
+    "ready": 155.79999995231628,
+    "fcp": 116,
+    "lcp": 160,
+    "bytes": 0,
+    "requests": 8
+   }
+  }
+ },
+ "rows": [
+  {
+   "net": "wifi",
+   "route": "/",
+   "run": 0,
+   "first": {
+    "ok": true,
+    "ready": 313.2000000476837,
+    "fcp": 244,
+    "lcp": 344,
+    "bytes": 350268,
+    "requests": 14
+   },
+   "return": {
+    "ok": true,
+    "ready": 178.09999990463257,
+    "fcp": 124,
+    "lcp": 188,
+    "bytes": 0,
+    "requests": 14
+   }
+  },
+  {
+   "net": "wifi",
+   "route": "/",
+   "run": 1,
+   "first": {
+    "ok": true,
+    "ready": 154.20000004768372,
+    "fcp": 112,
+    "lcp": 184,
+    "bytes": 350268,
+    "requests": 14
+   },
+   "return": {
+    "ok": true,
+    "ready": 159.29999995231628,
+    "fcp": 112,
+    "lcp": 168,
+    "bytes": 0,
+    "requests": 14
+   }
+  },
+  {
+   "net": "wifi",
+   "route": "/",
+   "run": 2,
+   "first": {
+    "ok": true,
+    "ready": 154.70000004768372,
+    "fcp": 112,
+    "lcp": 188,
+    "bytes": 350268,
+    "requests": 14
+   },
+   "return": {
+    "ok": true,
+    "ready": 190.20000004768372,
+    "fcp": 120,
+    "lcp": 208,
+    "bytes": 0,
+    "requests": 14
+   }
+  },
+  {
+   "net": "wifi",
+   "route": "/",
+   "run": 3,
+   "first": {
+    "ok": true,
+    "ready": 151.90000009536743,
+    "fcp": 108,
+    "lcp": 184,
+    "bytes": 350268,
+    "requests": 14
+   },
+   "return": {
+    "ok": true,
+    "ready": 150.59999990463257,
+    "fcp": 108,
+    "lcp": 172,
+    "bytes": 0,
+    "requests": 14
+   }
+  },
+  {
+   "net": "wifi",
+   "route": "/",
+   "run": 4,
+   "first": {
+    "ok": true,
+    "ready": 159.30000019073486,
+    "fcp": 116,
+    "lcp": 192,
+    "bytes": 350268,
+    "requests": 14
+   },
+   "return": {
+    "ok": true,
+    "ready": 150.5,
+    "fcp": 108,
+    "lcp": 164,
+    "bytes": 0,
+    "requests": 14
+   }
+  },
+  {
+   "net": "wifi",
+   "route": "/town",
+   "run": 0,
+   "first": {
+    "ok": true,
+    "ready": 188.39999985694885,
+    "fcp": 192,
+    "lcp": 236,
+    "bytes": 296820,
+    "requests": 6
+   },
+   "return": {
+    "ok": true,
+    "ready": 236.09999990463257,
+    "fcp": 196,
+    "lcp": 196,
+    "bytes": 0,
+    "requests": 6
+   }
+  },
+  {
+   "net": "wifi",
+   "route": "/town",
+   "run": 1,
+   "first": {
+    "ok": true,
+    "ready": 200.09999990463257,
+    "fcp": 192,
+    "lcp": 236,
+    "bytes": 296820,
+    "requests": 6
+   },
+   "return": {
+    "ok": true,
+    "ready": 181.40000009536743,
+    "fcp": 152,
+    "lcp": 152,
+    "bytes": 0,
+    "requests": 6
+   }
+  },
+  {
+   "net": "wifi",
+   "route": "/town",
+   "run": 2,
+   "first": {
+    "ok": true,
+    "ready": 178.19999980926514,
+    "fcp": 180,
+    "lcp": 228,
+    "bytes": 296820,
+    "requests": 6
+   },
+   "return": {
+    "ok": true,
+    "ready": 203.5,
+    "fcp": 172,
+    "lcp": 172,
+    "bytes": 0,
+    "requests": 6
+   }
+  },
+  {
+   "net": "wifi",
+   "route": "/town",
+   "run": 3,
+   "first": {
+    "ok": true,
+    "ready": 188.09999990463257,
+    "fcp": 180,
+    "lcp": 224,
+    "bytes": 296820,
+    "requests": 6
+   },
+   "return": {
+    "ok": true,
+    "ready": 183.70000004768372,
+    "fcp": 164,
+    "lcp": 164,
+    "bytes": 0,
+    "requests": 6
+   }
+  },
+  {
+   "net": "wifi",
+   "route": "/town",
+   "run": 4,
+   "first": {
+    "ok": true,
+    "ready": 216.69999980926514,
+    "fcp": 192,
+    "lcp": 244,
+    "bytes": 296820,
+    "requests": 6
+   },
+   "return": {
+    "ok": true,
+    "ready": 198.5,
+    "fcp": 168,
+    "lcp": 168,
+    "bytes": 0,
+    "requests": 6
+   }
+  },
+  {
+   "net": "wifi",
+   "route": "/map",
+   "run": 0,
+   "first": {
+    "ok": true,
+    "ready": 255.70000004768372,
+    "fcp": 112,
+    "lcp": 260,
+    "bytes": 360459,
+    "requests": 13
+   },
+   "return": {
+    "ok": true,
+    "ready": 229.5,
+    "fcp": 108,
+    "lcp": 228,
+    "bytes": 8291,
+    "requests": 13
+   }
+  },
+  {
+   "net": "wifi",
+   "route": "/map",
+   "run": 1,
+   "first": {
+    "ok": true,
+    "ready": 244,
+    "fcp": 116,
+    "lcp": 248,
+    "bytes": 360459,
+    "requests": 13
+   },
+   "return": {
+    "ok": true,
+    "ready": 244.59999990463257,
+    "fcp": 120,
+    "lcp": 244,
+    "bytes": 8291,
+    "requests": 13
+   }
+  },
+  {
+   "net": "wifi",
+   "route": "/map",
+   "run": 2,
+   "first": {
+    "ok": true,
+    "ready": 237.70000004768372,
+    "fcp": 116,
+    "lcp": 240,
+    "bytes": 360459,
+    "requests": 13
+   },
+   "return": {
+    "ok": true,
+    "ready": 233.79999995231628,
+    "fcp": 112,
+    "lcp": 232,
+    "bytes": 8291,
+    "requests": 13
+   }
+  },
+  {
+   "net": "wifi",
+   "route": "/map",
+   "run": 3,
+   "first": {
+    "ok": true,
+    "ready": 242.60000014305115,
+    "fcp": 120,
+    "lcp": 244,
+    "bytes": 360459,
+    "requests": 13
+   },
+   "return": {
+    "ok": true,
+    "ready": 316.2999999523163,
+    "fcp": 152,
+    "lcp": 320,
+    "bytes": 8291,
+    "requests": 13
+   }
+  },
+  {
+   "net": "wifi",
+   "route": "/map",
+   "run": 4,
+   "first": {
+    "ok": true,
+    "ready": 256.60000014305115,
+    "fcp": 128,
+    "lcp": 260,
+    "bytes": 360459,
+    "requests": 13
+   },
+   "return": {
+    "ok": true,
+    "ready": 360.10000014305115,
+    "fcp": 160,
+    "lcp": 360,
+    "bytes": 8291,
+    "requests": 13
+   }
+  },
+  {
+   "net": "wifi",
+   "route": "/ring",
+   "run": 0,
+   "first": {
+    "ok": true,
+    "ready": 1554.5,
+    "fcp": 124,
+    "lcp": 124,
+    "bytes": 1522370,
+    "requests": 13
+   },
+   "return": {
+    "ok": true,
+    "ready": 1270.8999998569489,
+    "fcp": 112,
+    "lcp": 112,
+    "bytes": 174163,
+    "requests": 11
+   }
+  },
+  {
+   "net": "wifi",
+   "route": "/ring",
+   "run": 1,
+   "first": {
+    "ok": true,
+    "ready": 1349.2000000476837,
+    "fcp": 120,
+    "lcp": 120,
+    "bytes": 1522370,
+    "requests": 13
+   },
+   "return": {
+    "ok": true,
+    "ready": 1303.8999998569489,
+    "fcp": 116,
+    "lcp": 116,
+    "bytes": 174163,
+    "requests": 11
+   }
+  },
+  {
+   "net": "wifi",
+   "route": "/ring",
+   "run": 2,
+   "first": {
+    "ok": true,
+    "ready": 1427.3999998569489,
+    "fcp": 112,
+    "lcp": 112,
+    "bytes": 1522370,
+    "requests": 13
+   },
+   "return": {
+    "ok": true,
+    "ready": 1320.8999998569489,
+    "fcp": 116,
+    "lcp": 116,
+    "bytes": 174163,
+    "requests": 11
+   }
+  },
+  {
+   "net": "wifi",
+   "route": "/ring",
+   "run": 3,
+   "first": {
+    "ok": true,
+    "ready": 1389.1000001430511,
+    "fcp": 116,
+    "lcp": 116,
+    "bytes": 1522370,
+    "requests": 13
+   },
+   "return": {
+    "ok": true,
+    "ready": 1385.4000000953674,
+    "fcp": 104,
+    "lcp": 104,
+    "bytes": 174163,
+    "requests": 11
+   }
+  },
+  {
+   "net": "wifi",
+   "route": "/ring",
+   "run": 4,
+   "first": {
+    "ok": true,
+    "ready": 1428.6999998092651,
+    "fcp": 120,
+    "lcp": 120,
+    "bytes": 1522370,
+    "requests": 13
+   },
+   "return": {
+    "ok": true,
+    "ready": 1499,
+    "fcp": 132,
+    "lcp": 132,
+    "bytes": 174163,
+    "requests": 11
+   }
+  },
+  {
+   "net": "wifi",
+   "route": "/clinic",
+   "run": 0,
+   "first": {
+    "ok": true,
+    "ready": 177.79999995231628,
+    "fcp": 132,
+    "lcp": 244,
+    "bytes": 545296,
+    "requests": 9
+   },
+   "return": {
+    "ok": true,
+    "ready": 161.09999990463257,
+    "fcp": 120,
+    "lcp": 180,
+    "bytes": 0,
+    "requests": 9
+   }
+  },
+  {
+   "net": "wifi",
+   "route": "/clinic",
+   "run": 1,
+   "first": {
+    "ok": true,
+    "ready": 164.60000014305115,
+    "fcp": 120,
+    "lcp": 244,
+    "bytes": 545296,
+    "requests": 9
+   },
+   "return": {
+    "ok": true,
+    "ready": 148.40000009536743,
+    "fcp": 108,
+    "lcp": 168,
+    "bytes": 0,
+    "requests": 9
+   }
+  },
+  {
+   "net": "wifi",
+   "route": "/clinic",
+   "run": 2,
+   "first": {
+    "ok": true,
+    "ready": 167,
+    "fcp": 124,
+    "lcp": 232,
+    "bytes": 545296,
+    "requests": 9
+   },
+   "return": {
+    "ok": true,
+    "ready": 150.40000009536743,
+    "fcp": 108,
+    "lcp": 108,
+    "bytes": 0,
+    "requests": 9
+   }
+  },
+  {
+   "net": "wifi",
+   "route": "/clinic",
+   "run": 3,
+   "first": {
+    "ok": true,
+    "ready": 147,
+    "fcp": 112,
+    "lcp": 224,
+    "bytes": 545296,
+    "requests": 9
+   },
+   "return": {
+    "ok": true,
+    "ready": 146.10000014305115,
+    "fcp": 108,
+    "lcp": 164,
+    "bytes": 0,
+    "requests": 9
+   }
+  },
+  {
+   "net": "wifi",
+   "route": "/clinic",
+   "run": 4,
+   "first": {
+    "ok": true,
+    "ready": 150.20000004768372,
+    "fcp": 108,
+    "lcp": 228,
+    "bytes": 545296,
+    "requests": 9
+   },
+   "return": {
+    "ok": true,
+    "ready": 179.10000014305115,
+    "fcp": 108,
+    "lcp": 200,
+    "bytes": 0,
+    "requests": 9
+   }
+  },
+  {
+   "net": "wifi",
+   "route": "/trip",
+   "run": 0,
+   "first": {
+    "ok": true,
+    "ready": 184.20000004768372,
+    "fcp": 112,
+    "lcp": 112,
+    "bytes": 301816,
+    "requests": 9
+   },
+   "return": {
+    "ok": true,
+    "ready": 171.79999995231628,
+    "fcp": 112,
+    "lcp": 112,
+    "bytes": 0,
+    "requests": 9
+   }
+  },
+  {
+   "net": "wifi",
+   "route": "/trip",
+   "run": 1,
+   "first": {
+    "ok": true,
+    "ready": 183.10000014305115,
+    "fcp": 128,
+    "lcp": 128,
+    "bytes": 301816,
+    "requests": 9
+   },
+   "return": {
+    "ok": true,
+    "ready": 254.79999995231628,
+    "fcp": 160,
+    "lcp": 160,
+    "bytes": 0,
+    "requests": 9
+   }
+  },
+  {
+   "net": "wifi",
+   "route": "/trip",
+   "run": 2,
+   "first": {
+    "ok": true,
+    "ready": 253.5,
+    "fcp": 164,
+    "lcp": 164,
+    "bytes": 301816,
+    "requests": 9
+   },
+   "return": {
+    "ok": true,
+    "ready": 208.09999990463257,
+    "fcp": 136,
+    "lcp": 136,
+    "bytes": 0,
+    "requests": 9
+   }
+  },
+  {
+   "net": "wifi",
+   "route": "/trip",
+   "run": 3,
+   "first": {
+    "ok": true,
+    "ready": 183.40000009536743,
+    "fcp": 120,
+    "lcp": 120,
+    "bytes": 301816,
+    "requests": 9
+   },
+   "return": {
+    "ok": true,
+    "ready": 176.29999995231628,
+    "fcp": 112,
+    "lcp": 112,
+    "bytes": 0,
+    "requests": 9
+   }
+  },
+  {
+   "net": "wifi",
+   "route": "/trip",
+   "run": 4,
+   "first": {
+    "ok": true,
+    "ready": 197.29999995231628,
+    "fcp": 124,
+    "lcp": 124,
+    "bytes": 301816,
+    "requests": 9
+   },
+   "return": {
+    "ok": true,
+    "ready": 174.79999995231628,
+    "fcp": 112,
+    "lcp": 112,
+    "bytes": 0,
+    "requests": 9
+   }
+  },
+  {
+   "net": "wifi",
+   "route": "/ask",
+   "run": 0,
+   "first": {
+    "ok": true,
+    "ready": 160.19999980926514,
+    "fcp": 124,
+    "lcp": 164,
+    "bytes": 302495,
+    "requests": 8
+   },
+   "return": {
+    "ok": true,
+    "ready": 160.59999990463257,
+    "fcp": 124,
+    "lcp": 164,
+    "bytes": 0,
+    "requests": 8
+   }
+  },
+  {
+   "net": "wifi",
+   "route": "/ask",
+   "run": 1,
+   "first": {
+    "ok": true,
+    "ready": 150.79999995231628,
+    "fcp": 116,
+    "lcp": 156,
+    "bytes": 302495,
+    "requests": 8
+   },
+   "return": {
+    "ok": true,
+    "ready": 147.79999995231628,
+    "fcp": 116,
+    "lcp": 152,
+    "bytes": 0,
+    "requests": 8
+   }
+  },
+  {
+   "net": "wifi",
+   "route": "/ask",
+   "run": 2,
+   "first": {
+    "ok": true,
+    "ready": 163.90000009536743,
+    "fcp": 128,
+    "lcp": 168,
+    "bytes": 302495,
+    "requests": 8
+   },
+   "return": {
+    "ok": true,
+    "ready": 147.20000004768372,
+    "fcp": 112,
+    "lcp": 152,
+    "bytes": 0,
+    "requests": 8
+   }
+  },
+  {
+   "net": "wifi",
+   "route": "/ask",
+   "run": 3,
+   "first": {
+    "ok": true,
+    "ready": 140.79999995231628,
+    "fcp": 112,
+    "lcp": 144,
+    "bytes": 302495,
+    "requests": 8
+   },
+   "return": {
+    "ok": true,
+    "ready": 143.70000004768372,
+    "fcp": 112,
+    "lcp": 148,
+    "bytes": 0,
+    "requests": 8
+   }
+  },
+  {
+   "net": "wifi",
+   "route": "/ask",
+   "run": 4,
+   "first": {
+    "ok": true,
+    "ready": 145.20000004768372,
+    "fcp": 112,
+    "lcp": 152,
+    "bytes": 302495,
+    "requests": 8
+   },
+   "return": {
+    "ok": true,
+    "ready": 132.89999985694885,
+    "fcp": 104,
+    "lcp": 136,
+    "bytes": 0,
+    "requests": 8
+   }
+  },
+  {
+   "net": "4g",
+   "route": "/",
+   "run": 0,
+   "first": {
+    "ok": true,
+    "ready": 671.3999998569489,
+    "fcp": 484,
+    "lcp": 904,
+    "bytes": 350268,
+    "requests": 14
+   },
+   "return": {
+    "ok": true,
+    "ready": 152.60000014305115,
+    "fcp": 108,
+    "lcp": 164,
+    "bytes": 0,
+    "requests": 14
+   }
+  },
+  {
+   "net": "4g",
+   "route": "/",
+   "run": 1,
+   "first": {
+    "ok": true,
+    "ready": 672.0999999046326,
+    "fcp": 488,
+    "lcp": 908,
+    "bytes": 350268,
+    "requests": 14
+   },
+   "return": {
+    "ok": true,
+    "ready": 168.29999995231628,
+    "fcp": 120,
+    "lcp": 180,
+    "bytes": 0,
+    "requests": 14
+   }
+  },
+  {
+   "net": "4g",
+   "route": "/",
+   "run": 2,
+   "first": {
+    "ok": true,
+    "ready": 668,
+    "fcp": 484,
+    "lcp": 908,
+    "bytes": 350268,
+    "requests": 14
+   },
+   "return": {
+    "ok": true,
+    "ready": 152.70000004768372,
+    "fcp": 108,
+    "lcp": 164,
+    "bytes": 0,
+    "requests": 14
+   }
+  },
+  {
+   "net": "4g",
+   "route": "/",
+   "run": 3,
+   "first": {
+    "ok": true,
+    "ready": 670.2000000476837,
+    "fcp": 492,
+    "lcp": 908,
+    "bytes": 350268,
+    "requests": 14
+   },
+   "return": {
+    "ok": true,
+    "ready": 159.29999995231628,
+    "fcp": 112,
+    "lcp": 168,
+    "bytes": 0,
+    "requests": 14
+   }
+  },
+  {
+   "net": "4g",
+   "route": "/",
+   "run": 4,
+   "first": {
+    "ok": true,
+    "ready": 662.5999999046326,
+    "fcp": 480,
+    "lcp": 900,
+    "bytes": 350268,
+    "requests": 14
+   },
+   "return": {
+    "ok": true,
+    "ready": 153.40000009536743,
+    "fcp": 108,
+    "lcp": 164,
+    "bytes": 0,
+    "requests": 14
+   }
+  },
+  {
+   "net": "4g",
+   "route": "/town",
+   "run": 0,
+   "first": {
+    "ok": true,
+    "ready": 542.5999999046326,
+    "fcp": 544,
+    "lcp": 924,
+    "bytes": 296820,
+    "requests": 7
+   },
+   "return": {
+    "ok": true,
+    "ready": 197.09999990463257,
+    "fcp": 164,
+    "lcp": 164,
+    "bytes": 0,
+    "requests": 6
+   }
+  },
+  {
+   "net": "4g",
+   "route": "/town",
+   "run": 1,
+   "first": {
+    "ok": true,
+    "ready": 540.9000000953674,
+    "fcp": 544,
+    "lcp": 920,
+    "bytes": 296820,
+    "requests": 7
+   },
+   "return": {
+    "ok": true,
+    "ready": 189.20000004768372,
+    "fcp": 168,
+    "lcp": 168,
+    "bytes": 0,
+    "requests": 6
+   }
+  },
+  {
+   "net": "4g",
+   "route": "/town",
+   "run": 2,
+   "first": {
+    "ok": true,
+    "ready": 541.0999999046326,
+    "fcp": 544,
+    "lcp": 924,
+    "bytes": 296820,
+    "requests": 7
+   },
+   "return": {
+    "ok": true,
+    "ready": 199.5,
+    "fcp": 172,
+    "lcp": 172,
+    "bytes": 0,
+    "requests": 6
+   }
+  },
+  {
+   "net": "4g",
+   "route": "/town",
+   "run": 3,
+   "first": {
+    "ok": true,
+    "ready": 551.5,
+    "fcp": 556,
+    "lcp": 928,
+    "bytes": 296820,
+    "requests": 7
+   },
+   "return": {
+    "ok": true,
+    "ready": 210,
+    "fcp": 176,
+    "lcp": 176,
+    "bytes": 0,
+    "requests": 6
+   }
+  },
+  {
+   "net": "4g",
+   "route": "/town",
+   "run": 4,
+   "first": {
+    "ok": true,
+    "ready": 541.2999999523163,
+    "fcp": 544,
+    "lcp": 920,
+    "bytes": 296820,
+    "requests": 7
+   },
+   "return": {
+    "ok": true,
+    "ready": 219.90000009536743,
+    "fcp": 180,
+    "lcp": 180,
+    "bytes": 0,
+    "requests": 6
+   }
+  },
+  {
+   "net": "4g",
+   "route": "/map",
+   "run": 0,
+   "first": {
+    "ok": true,
+    "ready": 829.5999999046326,
+    "fcp": 488,
+    "lcp": 836,
+    "bytes": 360459,
+    "requests": 13
+   },
+   "return": {
+    "ok": true,
+    "ready": 365.90000009536743,
+    "fcp": 108,
+    "lcp": 364,
+    "bytes": 8291,
+    "requests": 13
+   }
+  },
+  {
+   "net": "4g",
+   "route": "/map",
+   "run": 1,
+   "first": {
+    "ok": true,
+    "ready": 888.3999998569489,
+    "fcp": 484,
+    "lcp": 860,
+    "bytes": 360459,
+    "requests": 13
+   },
+   "return": {
+    "ok": true,
+    "ready": 429.89999985694885,
+    "fcp": 124,
+    "lcp": 428,
+    "bytes": 8291,
+    "requests": 13
+   }
+  },
+  {
+   "net": "4g",
+   "route": "/map",
+   "run": 2,
+   "first": {
+    "ok": true,
+    "ready": 806.6000001430511,
+    "fcp": 504,
+    "lcp": 812,
+    "bytes": 360459,
+    "requests": 13
+   },
+   "return": {
+    "ok": true,
+    "ready": 417.2999999523163,
+    "fcp": 120,
+    "lcp": 416,
+    "bytes": 8291,
+    "requests": 13
+   }
+  },
+  {
+   "net": "4g",
+   "route": "/map",
+   "run": 3,
+   "first": {
+    "ok": true,
+    "ready": 798,
+    "fcp": 484,
+    "lcp": 800,
+    "bytes": 360459,
+    "requests": 13
+   },
+   "return": {
+    "ok": true,
+    "ready": 373.2000000476837,
+    "fcp": 112,
+    "lcp": 372,
+    "bytes": 8291,
+    "requests": 13
+   }
+  },
+  {
+   "net": "4g",
+   "route": "/map",
+   "run": 4,
+   "first": {
+    "ok": true,
+    "ready": 802,
+    "fcp": 492,
+    "lcp": 808,
+    "bytes": 360459,
+    "requests": 13
+   },
+   "return": {
+    "ok": true,
+    "ready": 394.5,
+    "fcp": 132,
+    "lcp": 392,
+    "bytes": 8291,
+    "requests": 13
+   }
+  },
+  {
+   "net": "4g",
+   "route": "/ring",
+   "run": 0,
+   "first": {
+    "ok": true,
+    "ready": 2459.9000000953674,
+    "fcp": 488,
+    "lcp": 488,
+    "bytes": 1522370,
+    "requests": 13
+   },
+   "return": {
+    "ok": true,
+    "ready": 1562.5999999046326,
+    "fcp": 112,
+    "lcp": 112,
+    "bytes": 174163,
+    "requests": 11
+   }
+  },
+  {
+   "net": "4g",
+   "route": "/ring",
+   "run": 1,
+   "first": {
+    "ok": true,
+    "ready": 2023.8999998569489,
+    "fcp": 480,
+    "lcp": 480,
+    "bytes": 1522370,
+    "requests": 13
+   },
+   "return": {
+    "ok": true,
+    "ready": 1526.3999998569489,
+    "fcp": 104,
+    "lcp": 104,
+    "bytes": 174163,
+    "requests": 11
+   }
+  },
+  {
+   "net": "4g",
+   "route": "/ring",
+   "run": 2,
+   "first": {
+    "ok": true,
+    "ready": 2047.5999999046326,
+    "fcp": 480,
+    "lcp": 480,
+    "bytes": 1522370,
+    "requests": 13
+   },
+   "return": {
+    "ok": true,
+    "ready": 1512.7999999523163,
+    "fcp": 104,
+    "lcp": 104,
+    "bytes": 174163,
+    "requests": 11
+   }
+  },
+  {
+   "net": "4g",
+   "route": "/ring",
+   "run": 3,
+   "first": {
+    "ok": true,
+    "ready": 2015.7000000476837,
+    "fcp": 476,
+    "lcp": 476,
+    "bytes": 1522370,
+    "requests": 13
+   },
+   "return": {
+    "ok": true,
+    "ready": 1482.5,
+    "fcp": 104,
+    "lcp": 104,
+    "bytes": 174163,
+    "requests": 11
+   }
+  },
+  {
+   "net": "4g",
+   "route": "/ring",
+   "run": 4,
+   "first": {
+    "ok": true,
+    "ready": 2038.7000000476837,
+    "fcp": 480,
+    "lcp": 480,
+    "bytes": 1522370,
+    "requests": 13
+   },
+   "return": {
+    "ok": true,
+    "ready": 1506.7999999523163,
+    "fcp": 112,
+    "lcp": 112,
+    "bytes": 174163,
+    "requests": 11
+   }
+  },
+  {
+   "net": "4g",
+   "route": "/clinic",
+   "run": 0,
+   "first": {
+    "ok": true,
+    "ready": 678.1000001430511,
+    "fcp": 484,
+    "lcp": 1080,
+    "bytes": 545296,
+    "requests": 9
+   },
+   "return": {
+    "ok": true,
+    "ready": 143,
+    "fcp": 108,
+    "lcp": 156,
+    "bytes": 0,
+    "requests": 9
+   }
+  },
+  {
+   "net": "4g",
+   "route": "/clinic",
+   "run": 1,
+   "first": {
+    "ok": true,
+    "ready": 678.7999999523163,
+    "fcp": 484,
+    "lcp": 1072,
+    "bytes": 545296,
+    "requests": 9
+   },
+   "return": {
+    "ok": true,
+    "ready": 144.80000019073486,
+    "fcp": 108,
+    "lcp": 108,
+    "bytes": 0,
+    "requests": 9
+   }
+  },
+  {
+   "net": "4g",
+   "route": "/clinic",
+   "run": 2,
+   "first": {
+    "ok": true,
+    "ready": 681.7000000476837,
+    "fcp": 488,
+    "lcp": 1084,
+    "bytes": 545296,
+    "requests": 9
+   },
+   "return": {
+    "ok": true,
+    "ready": 145.79999995231628,
+    "fcp": 108,
+    "lcp": 164,
+    "bytes": 0,
+    "requests": 9
+   }
+  },
+  {
+   "net": "4g",
+   "route": "/clinic",
+   "run": 3,
+   "first": {
+    "ok": true,
+    "ready": 674.5999999046326,
+    "fcp": 480,
+    "lcp": 1072,
+    "bytes": 545296,
+    "requests": 9
+   },
+   "return": {
+    "ok": true,
+    "ready": 141.69999980926514,
+    "fcp": 108,
+    "lcp": 156,
+    "bytes": 0,
+    "requests": 9
+   }
+  },
+  {
+   "net": "4g",
+   "route": "/clinic",
+   "run": 4,
+   "first": {
+    "ok": true,
+    "ready": 675.3999998569489,
+    "fcp": 480,
+    "lcp": 1072,
+    "bytes": 545296,
+    "requests": 9
+   },
+   "return": {
+    "ok": true,
+    "ready": 146.19999980926514,
+    "fcp": 112,
+    "lcp": 112,
+    "bytes": 0,
+    "requests": 9
+   }
+  },
+  {
+   "net": "4g",
+   "route": "/trip",
+   "run": 0,
+   "first": {
+    "ok": true,
+    "ready": 689.7000000476837,
+    "fcp": 480,
+    "lcp": 480,
+    "bytes": 301816,
+    "requests": 9
+   },
+   "return": {
+    "ok": true,
+    "ready": 164,
+    "fcp": 108,
+    "lcp": 108,
+    "bytes": 0,
+    "requests": 9
+   }
+  },
+  {
+   "net": "4g",
+   "route": "/trip",
+   "run": 1,
+   "first": {
+    "ok": true,
+    "ready": 696.2000000476837,
+    "fcp": 492,
+    "lcp": 492,
+    "bytes": 301816,
+    "requests": 9
+   },
+   "return": {
+    "ok": true,
+    "ready": 176.80000019073486,
+    "fcp": 116,
+    "lcp": 116,
+    "bytes": 0,
+    "requests": 9
+   }
+  },
+  {
+   "net": "4g",
+   "route": "/trip",
+   "run": 2,
+   "first": {
+    "ok": true,
+    "ready": 686.0999999046326,
+    "fcp": 480,
+    "lcp": 480,
+    "bytes": 301816,
+    "requests": 9
+   },
+   "return": {
+    "ok": true,
+    "ready": 164.5,
+    "fcp": 108,
+    "lcp": 108,
+    "bytes": 0,
+    "requests": 9
+   }
+  },
+  {
+   "net": "4g",
+   "route": "/trip",
+   "run": 3,
+   "first": {
+    "ok": true,
+    "ready": 692.2000000476837,
+    "fcp": 484,
+    "lcp": 484,
+    "bytes": 301816,
+    "requests": 9
+   },
+   "return": {
+    "ok": true,
+    "ready": 182.29999995231628,
+    "fcp": 116,
+    "lcp": 116,
+    "bytes": 0,
+    "requests": 9
+   }
+  },
+  {
+   "net": "4g",
+   "route": "/trip",
+   "run": 4,
+   "first": {
+    "ok": true,
+    "ready": 721.5999999046326,
+    "fcp": 508,
+    "lcp": 508,
+    "bytes": 301816,
+    "requests": 9
+   },
+   "return": {
+    "ok": true,
+    "ready": 251.59999990463257,
+    "fcp": 156,
+    "lcp": 156,
+    "bytes": 0,
+    "requests": 9
+   }
+  },
+  {
+   "net": "4g",
+   "route": "/ask",
+   "run": 0,
+   "first": {
+    "ok": true,
+    "ready": 693.9000000953674,
+    "fcp": 516,
+    "lcp": 700,
+    "bytes": 302495,
+    "requests": 8
+   },
+   "return": {
+    "ok": true,
+    "ready": 151,
+    "fcp": 116,
+    "lcp": 156,
+    "bytes": 0,
+    "requests": 8
+   }
+  },
+  {
+   "net": "4g",
+   "route": "/ask",
+   "run": 1,
+   "first": {
+    "ok": true,
+    "ready": 723,
+    "fcp": 548,
+    "lcp": 728,
+    "bytes": 302495,
+    "requests": 8
+   },
+   "return": {
+    "ok": true,
+    "ready": 145.39999985694885,
+    "fcp": 112,
+    "lcp": 152,
+    "bytes": 0,
+    "requests": 8
+   }
+  },
+  {
+   "net": "4g",
+   "route": "/ask",
+   "run": 2,
+   "first": {
+    "ok": true,
+    "ready": 671.7000000476837,
+    "fcp": 492,
+    "lcp": 676,
+    "bytes": 302495,
+    "requests": 8
+   },
+   "return": {
+    "ok": true,
+    "ready": 151.90000009536743,
+    "fcp": 116,
+    "lcp": 156,
+    "bytes": 0,
+    "requests": 8
+   }
+  },
+  {
+   "net": "4g",
+   "route": "/ask",
+   "run": 3,
+   "first": {
+    "ok": true,
+    "ready": 673.7000000476837,
+    "fcp": 492,
+    "lcp": 676,
+    "bytes": 302495,
+    "requests": 8
+   },
+   "return": {
+    "ok": true,
+    "ready": 125.70000004768372,
+    "fcp": 100,
+    "lcp": 132,
+    "bytes": 0,
+    "requests": 8
+   }
+  },
+  {
+   "net": "4g",
+   "route": "/ask",
+   "run": 4,
+   "first": {
+    "ok": true,
+    "ready": 676.3999998569489,
+    "fcp": 500,
+    "lcp": 680,
+    "bytes": 302495,
+    "requests": 8
+   },
+   "return": {
+    "ok": true,
+    "ready": 141.29999995231628,
+    "fcp": 108,
+    "lcp": 148,
+    "bytes": 0,
+    "requests": 8
+   }
+  },
+  {
+   "net": "slow-4g",
+   "route": "/",
+   "run": 0,
+   "first": {
+    "ok": true,
+    "ready": 867.5,
+    "fcp": 684,
+    "lcp": 1432,
+    "bytes": 350268,
+    "requests": 14
+   },
+   "return": {
+    "ok": true,
+    "ready": 159.20000004768372,
+    "fcp": 112,
+    "lcp": 172,
+    "bytes": 0,
+    "requests": 14
+   }
+  },
+  {
+   "net": "slow-4g",
+   "route": "/",
+   "run": 1,
+   "first": {
+    "ok": true,
+    "ready": 870.9000000953674,
+    "fcp": 684,
+    "lcp": 1428,
+    "bytes": 350268,
+    "requests": 14
+   },
+   "return": {
+    "ok": true,
+    "ready": 146,
+    "fcp": 100,
+    "lcp": 156,
+    "bytes": 0,
+    "requests": 14
+   }
+  },
+  {
+   "net": "slow-4g",
+   "route": "/",
+   "run": 2,
+   "first": {
+    "ok": true,
+    "ready": 853,
+    "fcp": 672,
+    "lcp": 1420,
+    "bytes": 350268,
+    "requests": 14
+   },
+   "return": {
+    "ok": true,
+    "ready": 167.70000004768372,
+    "fcp": 120,
+    "lcp": 180,
+    "bytes": 0,
+    "requests": 14
+   }
+  },
+  {
+   "net": "slow-4g",
+   "route": "/",
+   "run": 3,
+   "first": {
+    "ok": true,
+    "ready": 869.3999998569489,
+    "fcp": 684,
+    "lcp": 1428,
+    "bytes": 350268,
+    "requests": 14
+   },
+   "return": {
+    "ok": true,
+    "ready": 159.59999990463257,
+    "fcp": 112,
+    "lcp": 172,
+    "bytes": 0,
+    "requests": 14
+   }
+  },
+  {
+   "net": "slow-4g",
+   "route": "/",
+   "run": 4,
+   "first": {
+    "ok": true,
+    "ready": 864.8999998569489,
+    "fcp": 684,
+    "lcp": 1420,
+    "bytes": 350268,
+    "requests": 14
+   },
+   "return": {
+    "ok": true,
+    "ready": 152.5,
+    "fcp": 108,
+    "lcp": 164,
+    "bytes": 0,
+    "requests": 14
+   }
+  },
+  {
+   "net": "slow-4g",
+   "route": "/town",
+   "run": 0,
+   "first": {
+    "ok": true,
+    "ready": 722.9000000953674,
+    "fcp": 728,
+    "lcp": 2084,
+    "bytes": 296820,
+    "requests": 7
+   },
+   "return": {
+    "ok": true,
+    "ready": 205.40000009536743,
+    "fcp": 184,
+    "lcp": 184,
+    "bytes": 0,
+    "requests": 6
+   }
+  },
+  {
+   "net": "slow-4g",
+   "route": "/town",
+   "run": 1,
+   "first": {
+    "ok": true,
+    "ready": 730,
+    "fcp": 732,
+    "lcp": 2092,
+    "bytes": 296820,
+    "requests": 7
+   },
+   "return": {
+    "ok": true,
+    "ready": 194.09999990463257,
+    "fcp": 172,
+    "lcp": 172,
+    "bytes": 0,
+    "requests": 6
+   }
+  },
+  {
+   "net": "slow-4g",
+   "route": "/town",
+   "run": 2,
+   "first": {
+    "ok": true,
+    "ready": 731.1999998092651,
+    "fcp": 736,
+    "lcp": 2084,
+    "bytes": 296820,
+    "requests": 7
+   },
+   "return": {
+    "ok": true,
+    "ready": 198.20000004768372,
+    "fcp": 168,
+    "lcp": 168,
+    "bytes": 0,
+    "requests": 6
+   }
+  },
+  {
+   "net": "slow-4g",
+   "route": "/town",
+   "run": 3,
+   "first": {
+    "ok": true,
+    "ready": 739.7000000476837,
+    "fcp": 744,
+    "lcp": 2096,
+    "bytes": 296820,
+    "requests": 7
+   },
+   "return": {
+    "ok": true,
+    "ready": 216.90000009536743,
+    "fcp": 184,
+    "lcp": 184,
+    "bytes": 0,
+    "requests": 6
+   }
+  },
+  {
+   "net": "slow-4g",
+   "route": "/town",
+   "run": 4,
+   "first": {
+    "ok": true,
+    "ready": 750.2999999523163,
+    "fcp": 756,
+    "lcp": 2100,
+    "bytes": 296820,
+    "requests": 7
+   },
+   "return": {
+    "ok": true,
+    "ready": 210.90000009536743,
+    "fcp": 176,
+    "lcp": 176,
+    "bytes": 0,
+    "requests": 6
+   }
+  },
+  {
+   "net": "slow-4g",
+   "route": "/map",
+   "run": 0,
+   "first": {
+    "ok": true,
+    "ready": 1383.4000000953674,
+    "fcp": 680,
+    "lcp": 1388,
+    "bytes": 360459,
+    "requests": 13
+   },
+   "return": {
+    "ok": true,
+    "ready": 397.09999990463257,
+    "fcp": 112,
+    "lcp": 396,
+    "bytes": 8291,
+    "requests": 13
+   }
+  },
+  {
+   "net": "slow-4g",
+   "route": "/map",
+   "run": 1,
+   "first": {
+    "ok": true,
+    "ready": 1385.7000000476837,
+    "fcp": 676,
+    "lcp": 1388,
+    "bytes": 360459,
+    "requests": 13
+   },
+   "return": {
+    "ok": true,
+    "ready": 393.89999985694885,
+    "fcp": 108,
+    "lcp": 392,
+    "bytes": 8291,
+    "requests": 13
+   }
+  },
+  {
+   "net": "slow-4g",
+   "route": "/map",
+   "run": 2,
+   "first": {
+    "ok": true,
+    "ready": 1395.1999998092651,
+    "fcp": 680,
+    "lcp": 1400,
+    "bytes": 360459,
+    "requests": 13
+   },
+   "return": {
+    "ok": true,
+    "ready": 387.10000014305115,
+    "fcp": 104,
+    "lcp": 388,
+    "bytes": 8291,
+    "requests": 13
+   }
+  },
+  {
+   "net": "slow-4g",
+   "route": "/map",
+   "run": 3,
+   "first": {
+    "ok": true,
+    "ready": 1356.5,
+    "fcp": 664,
+    "lcp": 1360,
+    "bytes": 360459,
+    "requests": 13
+   },
+   "return": {
+    "ok": true,
+    "ready": 403.5,
+    "fcp": 112,
+    "lcp": 400,
+    "bytes": 8291,
+    "requests": 13
+   }
+  },
+  {
+   "net": "slow-4g",
+   "route": "/map",
+   "run": 4,
+   "first": {
+    "ok": true,
+    "ready": 1380.1000001430511,
+    "fcp": 680,
+    "lcp": 1384,
+    "bytes": 360459,
+    "requests": 13
+   },
+   "return": {
+    "ok": true,
+    "ready": 421.69999980926514,
+    "fcp": 112,
+    "lcp": 420,
+    "bytes": 8291,
+    "requests": 13
+   }
+  },
+  {
+   "net": "slow-4g",
+   "route": "/ring",
+   "run": 0,
+   "first": {
+    "ok": true,
+    "ready": 3636.2999999523163,
+    "fcp": 684,
+    "lcp": 684,
+    "bytes": 1522370,
+    "requests": 13
+   },
+   "return": {
+    "ok": true,
+    "ready": 2673.7000000476837,
+    "fcp": 120,
+    "lcp": 120,
+    "bytes": 174163,
+    "requests": 11
+   }
+  },
+  {
+   "net": "slow-4g",
+   "route": "/ring",
+   "run": 1,
+   "first": {
+    "ok": true,
+    "ready": 3965.5,
+    "fcp": 684,
+    "lcp": 684,
+    "bytes": 1522370,
+    "requests": 13
+   },
+   "return": {
+    "ok": true,
+    "ready": 2251,
+    "fcp": 104,
+    "lcp": 104,
+    "bytes": 174163,
+    "requests": 11
+   }
+  },
+  {
+   "net": "slow-4g",
+   "route": "/ring",
+   "run": 2,
+   "first": {
+    "ok": true,
+    "ready": 3653,
+    "fcp": 676,
+    "lcp": 676,
+    "bytes": 1522370,
+    "requests": 13
+   },
+   "return": {
+    "ok": true,
+    "ready": 2253.4000000953674,
+    "fcp": 112,
+    "lcp": 112,
+    "bytes": 174163,
+    "requests": 11
+   }
+  },
+  {
+   "net": "slow-4g",
+   "route": "/ring",
+   "run": 3,
+   "first": {
+    "ok": true,
+    "ready": 3709.0999999046326,
+    "fcp": 668,
+    "lcp": 668,
+    "bytes": 1522370,
+    "requests": 13
+   },
+   "return": {
+    "ok": true,
+    "ready": 2233,
+    "fcp": 108,
+    "lcp": 108,
+    "bytes": 174163,
+    "requests": 11
+   }
+  },
+  {
+   "net": "slow-4g",
+   "route": "/ring",
+   "run": 4,
+   "first": {
+    "ok": true,
+    "ready": 3670.5,
+    "fcp": 684,
+    "lcp": 684,
+    "bytes": 1522370,
+    "requests": 13
+   },
+   "return": {
+    "ok": true,
+    "ready": 2308.4000000953674,
+    "fcp": 100,
+    "lcp": 100,
+    "bytes": 174163,
+    "requests": 11
+   }
+  },
+  {
+   "net": "slow-4g",
+   "route": "/clinic",
+   "run": 0,
+   "first": {
+    "ok": true,
+    "ready": 958.4000000953674,
+    "fcp": 688,
+    "lcp": 3272,
+    "bytes": 545296,
+    "requests": 9
+   },
+   "return": {
+    "ok": true,
+    "ready": 148.70000004768372,
+    "fcp": 112,
+    "lcp": 168,
+    "bytes": 0,
+    "requests": 9
+   }
+  },
+  {
+   "net": "slow-4g",
+   "route": "/clinic",
+   "run": 1,
+   "first": {
+    "ok": true,
+    "ready": 950,
+    "fcp": 676,
+    "lcp": 3264,
+    "bytes": 545296,
+    "requests": 9
+   },
+   "return": {
+    "ok": true,
+    "ready": 147.59999990463257,
+    "fcp": 112,
+    "lcp": 168,
+    "bytes": 0,
+    "requests": 9
+   }
+  },
+  {
+   "net": "slow-4g",
+   "route": "/clinic",
+   "run": 2,
+   "first": {
+    "ok": true,
+    "ready": 965.7999999523163,
+    "fcp": 684,
+    "lcp": 3272,
+    "bytes": 545296,
+    "requests": 9
+   },
+   "return": {
+    "ok": true,
+    "ready": 158.59999990463257,
+    "fcp": 120,
+    "lcp": 120,
+    "bytes": 0,
+    "requests": 9
+   }
+  },
+  {
+   "net": "slow-4g",
+   "route": "/clinic",
+   "run": 3,
+   "first": {
+    "ok": true,
+    "ready": 944.9000000953674,
+    "fcp": 668,
+    "lcp": 3264,
+    "bytes": 545296,
+    "requests": 9
+   },
+   "return": {
+    "ok": true,
+    "ready": 146.09999990463257,
+    "fcp": 112,
+    "lcp": 160,
+    "bytes": 0,
+    "requests": 9
+   }
+  },
+  {
+   "net": "slow-4g",
+   "route": "/clinic",
+   "run": 4,
+   "first": {
+    "ok": true,
+    "ready": 951.2000000476837,
+    "fcp": 676,
+    "lcp": 3264,
+    "bytes": 545296,
+    "requests": 9
+   },
+   "return": {
+    "ok": true,
+    "ready": 141.20000004768372,
+    "fcp": 108,
+    "lcp": 156,
+    "bytes": 0,
+    "requests": 9
+   }
+  },
+  {
+   "net": "slow-4g",
+   "route": "/trip",
+   "run": 0,
+   "first": {
+    "ok": true,
+    "ready": 912.9000000953674,
+    "fcp": 680,
+    "lcp": 1864,
+    "bytes": 301816,
+    "requests": 9
+   },
+   "return": {
+    "ok": true,
+    "ready": 167.20000004768372,
+    "fcp": 108,
+    "lcp": 108,
+    "bytes": 0,
+    "requests": 9
+   }
+  },
+  {
+   "net": "slow-4g",
+   "route": "/trip",
+   "run": 1,
+   "first": {
+    "ok": true,
+    "ready": 899.6000001430511,
+    "fcp": 676,
+    "lcp": 1860,
+    "bytes": 301816,
+    "requests": 9
+   },
+   "return": {
+    "ok": true,
+    "ready": 153.90000009536743,
+    "fcp": 100,
+    "lcp": 100,
+    "bytes": 0,
+    "requests": 9
+   }
+  },
+  {
+   "net": "slow-4g",
+   "route": "/trip",
+   "run": 2,
+   "first": {
+    "ok": true,
+    "ready": 902.4000000953674,
+    "fcp": 676,
+    "lcp": 1868,
+    "bytes": 301816,
+    "requests": 9
+   },
+   "return": {
+    "ok": true,
+    "ready": 178.29999995231628,
+    "fcp": 120,
+    "lcp": 120,
+    "bytes": 0,
+    "requests": 9
+   }
+  },
+  {
+   "net": "slow-4g",
+   "route": "/trip",
+   "run": 3,
+   "first": {
+    "ok": true,
+    "ready": 894.7000000476837,
+    "fcp": 668,
+    "lcp": 1856,
+    "bytes": 301816,
+    "requests": 9
+   },
+   "return": {
+    "ok": true,
+    "ready": 168,
+    "fcp": 112,
+    "lcp": 112,
+    "bytes": 0,
+    "requests": 9
+   }
+  },
+  {
+   "net": "slow-4g",
+   "route": "/trip",
+   "run": 4,
+   "first": {
+    "ok": true,
+    "ready": 907.5,
+    "fcp": 676,
+    "lcp": 1872,
+    "bytes": 301816,
+    "requests": 9
+   },
+   "return": {
+    "ok": true,
+    "ready": 184.30000019073486,
+    "fcp": 112,
+    "lcp": 112,
+    "bytes": 0,
+    "requests": 9
+   }
+  },
+  {
+   "net": "slow-4g",
+   "route": "/ask",
+   "run": 0,
+   "first": {
+    "ok": true,
+    "ready": 879.5999999046326,
+    "fcp": 668,
+    "lcp": 884,
+    "bytes": 302495,
+    "requests": 8
+   },
+   "return": {
+    "ok": true,
+    "ready": 136,
+    "fcp": 108,
+    "lcp": 140,
+    "bytes": 0,
+    "requests": 8
+   }
+  },
+  {
+   "net": "slow-4g",
+   "route": "/ask",
+   "run": 1,
+   "first": {
+    "ok": true,
+    "ready": 877.4000000953674,
+    "fcp": 668,
+    "lcp": 880,
+    "bytes": 302495,
+    "requests": 8
+   },
+   "return": {
+    "ok": true,
+    "ready": 142.69999980926514,
+    "fcp": 112,
+    "lcp": 148,
+    "bytes": 0,
+    "requests": 8
+   }
+  },
+  {
+   "net": "slow-4g",
+   "route": "/ask",
+   "run": 2,
+   "first": {
+    "ok": true,
+    "ready": 888.2999999523163,
+    "fcp": 680,
+    "lcp": 892,
+    "bytes": 302495,
+    "requests": 8
+   },
+   "return": {
+    "ok": true,
+    "ready": 128.59999990463257,
+    "fcp": 104,
+    "lcp": 132,
+    "bytes": 0,
+    "requests": 8
+   }
+  },
+  {
+   "net": "slow-4g",
+   "route": "/ask",
+   "run": 3,
+   "first": {
+    "ok": true,
+    "ready": 897.3999998569489,
+    "fcp": 680,
+    "lcp": 904,
+    "bytes": 302495,
+    "requests": 8
+   },
+   "return": {
+    "ok": true,
+    "ready": 143.89999985694885,
+    "fcp": 112,
+    "lcp": 148,
+    "bytes": 0,
+    "requests": 8
+   }
+  },
+  {
+   "net": "slow-4g",
+   "route": "/ask",
+   "run": 4,
+   "first": {
+    "ok": true,
+    "ready": 885.4000000953674,
+    "fcp": 676,
+    "lcp": 892,
+    "bytes": 302495,
+    "requests": 8
+   },
+   "return": {
+    "ok": true,
+    "ready": 131.60000014305115,
+    "fcp": 100,
+    "lcp": 136,
+    "bytes": 0,
+    "requests": 8
+   }
+  },
+  {
+   "net": "3g",
+   "route": "/",
+   "run": 0,
+   "first": {
+    "ok": true,
+    "ready": 2472.7999999523163,
+    "fcp": 1988,
+    "lcp": 4572,
+    "bytes": 356066,
+    "requests": 15
+   },
+   "return": {
+    "ok": true,
+    "ready": 155.70000004768372,
+    "fcp": 112,
+    "lcp": 168,
+    "bytes": 0,
+    "requests": 15
+   }
+  },
+  {
+   "net": "3g",
+   "route": "/",
+   "run": 1,
+   "first": {
+    "ok": true,
+    "ready": 2475.300000190735,
+    "fcp": 1988,
+    "lcp": 4596,
+    "bytes": 356066,
+    "requests": 15
+   },
+   "return": {
+    "ok": true,
+    "ready": 153.70000004768372,
+    "fcp": 108,
+    "lcp": 168,
+    "bytes": 0,
+    "requests": 15
+   }
+  },
+  {
+   "net": "3g",
+   "route": "/",
+   "run": 2,
+   "first": {
+    "ok": true,
+    "ready": 2475.7000000476837,
+    "fcp": 1996,
+    "lcp": 4564,
+    "bytes": 356066,
+    "requests": 15
+   },
+   "return": {
+    "ok": true,
+    "ready": 152.79999995231628,
+    "fcp": 108,
+    "lcp": 164,
+    "bytes": 0,
+    "requests": 15
+   }
+  },
+  {
+   "net": "3g",
+   "route": "/",
+   "run": 3,
+   "first": {
+    "ok": true,
+    "ready": 2473.0999999046326,
+    "fcp": 1996,
+    "lcp": 4572,
+    "bytes": 356066,
+    "requests": 15
+   },
+   "return": {
+    "ok": true,
+    "ready": 152,
+    "fcp": 108,
+    "lcp": 164,
+    "bytes": 0,
+    "requests": 15
+   }
+  },
+  {
+   "net": "3g",
+   "route": "/",
+   "run": 4,
+   "first": {
+    "ok": true,
+    "ready": 2507.7000000476837,
+    "fcp": 2024,
+    "lcp": 4604,
+    "bytes": 356066,
+    "requests": 15
+   },
+   "return": {
+    "ok": true,
+    "ready": 164.09999990463257,
+    "fcp": 120,
+    "lcp": 176,
+    "bytes": 0,
+    "requests": 15
+   }
+  },
+  {
+   "net": "3g",
+   "route": "/town",
+   "run": 0,
+   "first": {
+    "ok": true,
+    "ready": 2058.7999999523163,
+    "fcp": 2060,
+    "lcp": 7308,
+    "bytes": 296820,
+    "requests": 7
+   },
+   "return": {
+    "ok": true,
+    "ready": 214,
+    "fcp": 176,
+    "lcp": 176,
+    "bytes": 0,
+    "requests": 6
+   }
+  },
+  {
+   "net": "3g",
+   "route": "/town",
+   "run": 1,
+   "first": {
+    "ok": true,
+    "ready": 2056.7999999523163,
+    "fcp": 2060,
+    "lcp": 7304,
+    "bytes": 296820,
+    "requests": 7
+   },
+   "return": {
+    "ok": true,
+    "ready": 181.09999990463257,
+    "fcp": 156,
+    "lcp": 156,
+    "bytes": 0,
+    "requests": 6
+   }
+  },
+  {
+   "net": "3g",
+   "route": "/town",
+   "run": 2,
+   "first": {
+    "ok": true,
+    "ready": 2059,
+    "fcp": 2064,
+    "lcp": 7304,
+    "bytes": 296820,
+    "requests": 7
+   },
+   "return": {
+    "ok": true,
+    "ready": 197.20000004768372,
+    "fcp": 168,
+    "lcp": 168,
+    "bytes": 0,
+    "requests": 6
+   }
+  },
+  {
+   "net": "3g",
+   "route": "/town",
+   "run": 3,
+   "first": {
+    "ok": true,
+    "ready": 2088.5,
+    "fcp": 2092,
+    "lcp": 7332,
+    "bytes": 296820,
+    "requests": 7
+   },
+   "return": {
+    "ok": true,
+    "ready": 267.59999990463257,
+    "fcp": 236,
+    "lcp": 236,
+    "bytes": 0,
+    "requests": 6
+   }
+  },
+  {
+   "net": "3g",
+   "route": "/town",
+   "run": 4,
+   "first": {
+    "ok": true,
+    "ready": 2088,
+    "fcp": 2092,
+    "lcp": 7348,
+    "bytes": 296820,
+    "requests": 7
+   },
+   "return": {
+    "ok": true,
+    "ready": 205.5,
+    "fcp": 172,
+    "lcp": 172,
+    "bytes": 0,
+    "requests": 6
+   }
+  },
+  {
+   "net": "3g",
+   "route": "/map",
+   "run": 0,
+   "first": {
+    "ok": true,
+    "ready": 4596.400000095367,
+    "fcp": 1992,
+    "lcp": 4600,
+    "bytes": 360459,
+    "requests": 13
+   },
+   "return": {
+    "ok": true,
+    "ready": 807.4000000953674,
+    "fcp": 108,
+    "lcp": 804,
+    "bytes": 8291,
+    "requests": 13
+   }
+  },
+  {
+   "net": "3g",
+   "route": "/map",
+   "run": 1,
+   "first": {
+    "ok": true,
+    "ready": 4584.099999904633,
+    "fcp": 2004,
+    "lcp": 4588,
+    "bytes": 360459,
+    "requests": 13
+   },
+   "return": {
+    "ok": true,
+    "ready": 807.1000001430511,
+    "fcp": 104,
+    "lcp": 804,
+    "bytes": 8291,
+    "requests": 13
+   }
+  },
+  {
+   "net": "3g",
+   "route": "/map",
+   "run": 2,
+   "first": {
+    "ok": true,
+    "ready": 4548.400000095367,
+    "fcp": 1992,
+    "lcp": 4552,
+    "bytes": 360459,
+    "requests": 13
+   },
+   "return": {
+    "ok": true,
+    "ready": 811.8999998569489,
+    "fcp": 112,
+    "lcp": 812,
+    "bytes": 8291,
+    "requests": 13
+   }
+  },
+  {
+   "net": "3g",
+   "route": "/map",
+   "run": 3,
+   "first": {
+    "ok": true,
+    "ready": 4618.700000047684,
+    "fcp": 2028,
+    "lcp": 4624,
+    "bytes": 360459,
+    "requests": 13
+   },
+   "return": {
+    "ok": true,
+    "ready": 811.0999999046326,
+    "fcp": 120,
+    "lcp": 808,
+    "bytes": 8291,
+    "requests": 13
+   }
+  },
+  {
+   "net": "3g",
+   "route": "/map",
+   "run": 4,
+   "first": {
+    "ok": true,
+    "ready": 4555.299999952316,
+    "fcp": 1992,
+    "lcp": 4560,
+    "bytes": 360459,
+    "requests": 13
+   },
+   "return": {
+    "ok": true,
+    "ready": 805.4000000953674,
+    "fcp": 112,
+    "lcp": 804,
+    "bytes": 8291,
+    "requests": 13
+   }
+  },
+  {
+   "net": "3g",
+   "route": "/ring",
+   "run": 0,
+   "first": {
+    "ok": true,
+    "ready": 10632.399999856949,
+    "fcp": 1996,
+    "lcp": 1996,
+    "bytes": 1553796,
+    "requests": 14
+   },
+   "return": {
+    "ok": true,
+    "ready": 5123.400000095367,
+    "fcp": 112,
+    "lcp": 112,
+    "bytes": 174163,
+    "requests": 12
+   }
+  },
+  {
+   "net": "3g",
+   "route": "/ring",
+   "run": 1,
+   "first": {
+    "ok": true,
+    "ready": 10854.599999904633,
+    "fcp": 2020,
+    "lcp": 2020,
+    "bytes": 1553796,
+    "requests": 14
+   },
+   "return": {
+    "ok": true,
+    "ready": 5534.5,
+    "fcp": 108,
+    "lcp": 108,
+    "bytes": 174163,
+    "requests": 12
+   }
+  },
+  {
+   "net": "3g",
+   "route": "/ring",
+   "run": 2,
+   "first": {
+    "ok": true,
+    "ready": 10907,
+    "fcp": 2012,
+    "lcp": 2012,
+    "bytes": 1553796,
+    "requests": 14
+   },
+   "return": {
+    "ok": true,
+    "ready": 5086.5,
+    "fcp": 108,
+    "lcp": 108,
+    "bytes": 174163,
+    "requests": 12
+   }
+  },
+  {
+   "net": "3g",
+   "route": "/ring",
+   "run": 3,
+   "first": {
+    "ok": true,
+    "ready": 10501.799999952316,
+    "fcp": 1992,
+    "lcp": 1992,
+    "bytes": 1553796,
+    "requests": 14
+   },
+   "return": {
+    "ok": true,
+    "ready": 5225.400000095367,
+    "fcp": 112,
+    "lcp": 112,
+    "bytes": 174163,
+    "requests": 12
+   }
+  },
+  {
+   "net": "3g",
+   "route": "/ring",
+   "run": 4,
+   "first": {
+    "ok": true,
+    "ready": 10514.599999904633,
+    "fcp": 1996,
+    "lcp": 1996,
+    "bytes": 1553796,
+    "requests": 14
+   },
+   "return": {
+    "ok": true,
+    "ready": 5147.899999856949,
+    "fcp": 140,
+    "lcp": 140,
+    "bytes": 174163,
+    "requests": 12
+   }
+  },
+  {
+   "net": "3g",
+   "route": "/clinic",
+   "run": 0,
+   "first": {
+    "ok": true,
+    "ready": 2890.2999999523163,
+    "fcp": 1992,
+    "lcp": 12216,
+    "bytes": 545296,
+    "requests": 9
+   },
+   "return": {
+    "ok": true,
+    "ready": 150.70000004768372,
+    "fcp": 108,
+    "lcp": 164,
+    "bytes": 0,
+    "requests": 9
+   }
+  },
+  {
+   "net": "3g",
+   "route": "/clinic",
+   "run": 1,
+   "first": {
+    "ok": true,
+    "ready": 2911.5,
+    "fcp": 2004,
+    "lcp": 12248,
+    "bytes": 545296,
+    "requests": 9
+   },
+   "return": {
+    "ok": true,
+    "ready": 147.20000004768372,
+    "fcp": 112,
+    "lcp": 112,
+    "bytes": 0,
+    "requests": 9
+   }
+  },
+  {
+   "net": "3g",
+   "route": "/clinic",
+   "run": 2,
+   "first": {
+    "ok": true,
+    "ready": 2908.2000000476837,
+    "fcp": 1996,
+    "lcp": 12244,
+    "bytes": 545296,
+    "requests": 9
+   },
+   "return": {
+    "ok": true,
+    "ready": 152.5,
+    "fcp": 108,
+    "lcp": 164,
+    "bytes": 0,
+    "requests": 9
+   }
+  },
+  {
+   "net": "3g",
+   "route": "/clinic",
+   "run": 3,
+   "first": {
+    "ok": true,
+    "ready": 2881.7000000476837,
+    "fcp": 1992,
+    "lcp": 12212,
+    "bytes": 545296,
+    "requests": 9
+   },
+   "return": {
+    "ok": true,
+    "ready": 130.5,
+    "fcp": 96,
+    "lcp": 96,
+    "bytes": 0,
+    "requests": 9
+   }
+  },
+  {
+   "net": "3g",
+   "route": "/clinic",
+   "run": 4,
+   "first": {
+    "ok": true,
+    "ready": 2883.2999999523163,
+    "fcp": 1996,
+    "lcp": 12220,
+    "bytes": 545296,
+    "requests": 9
+   },
+   "return": {
+    "ok": true,
+    "ready": 139.09999990463257,
+    "fcp": 104,
+    "lcp": 104,
+    "bytes": 0,
+    "requests": 9
+   }
+  },
+  {
+   "net": "3g",
+   "route": "/trip",
+   "run": 0,
+   "first": {
+    "ok": true,
+    "ready": 2669,
+    "fcp": 1992,
+    "lcp": 3624,
+    "bytes": 301816,
+    "requests": 9
+   },
+   "return": {
+    "ok": true,
+    "ready": 197.5,
+    "fcp": 124,
+    "lcp": 124,
+    "bytes": 0,
+    "requests": 9
+   }
+  },
+  {
+   "net": "3g",
+   "route": "/trip",
+   "run": 1,
+   "first": {
+    "ok": true,
+    "ready": 2643.5,
+    "fcp": 2028,
+    "lcp": 3596,
+    "bytes": 301816,
+    "requests": 9
+   },
+   "return": {
+    "ok": true,
+    "ready": 182,
+    "fcp": 112,
+    "lcp": 112,
+    "bytes": 0,
+    "requests": 9
+   }
+  },
+  {
+   "net": "3g",
+   "route": "/trip",
+   "run": 2,
+   "first": {
+    "ok": true,
+    "ready": 2652.4000000953674,
+    "fcp": 2016,
+    "lcp": 3596,
+    "bytes": 301816,
+    "requests": 9
+   },
+   "return": {
+    "ok": true,
+    "ready": 187.89999985694885,
+    "fcp": 120,
+    "lcp": 120,
+    "bytes": 0,
+    "requests": 9
+   }
+  },
+  {
+   "net": "3g",
+   "route": "/trip",
+   "run": 3,
+   "first": {
+    "ok": true,
+    "ready": 2642.5,
+    "fcp": 2032,
+    "lcp": 3600,
+    "bytes": 301816,
+    "requests": 9
+   },
+   "return": {
+    "ok": true,
+    "ready": 172.20000004768372,
+    "fcp": 108,
+    "lcp": 108,
+    "bytes": 0,
+    "requests": 9
+   }
+  },
+  {
+   "net": "3g",
+   "route": "/trip",
+   "run": 4,
+   "first": {
+    "ok": true,
+    "ready": 2613.699999809265,
+    "fcp": 1996,
+    "lcp": 3572,
+    "bytes": 301816,
+    "requests": 9
+   },
+   "return": {
+    "ok": true,
+    "ready": 180.40000009536743,
+    "fcp": 112,
+    "lcp": 112,
+    "bytes": 0,
+    "requests": 9
+   }
+  },
+  {
+   "net": "3g",
+   "route": "/ask",
+   "run": 0,
+   "first": {
+    "ok": true,
+    "ready": 2668.7000000476837,
+    "fcp": 2028,
+    "lcp": 2676,
+    "bytes": 302495,
+    "requests": 8
+   },
+   "return": {
+    "ok": true,
+    "ready": 155.79999995231628,
+    "fcp": 120,
+    "lcp": 160,
+    "bytes": 0,
+    "requests": 8
+   }
+  },
+  {
+   "net": "3g",
+   "route": "/ask",
+   "run": 1,
+   "first": {
+    "ok": true,
+    "ready": 2697.600000143051,
+    "fcp": 2024,
+    "lcp": 2704,
+    "bytes": 302495,
+    "requests": 8
+   },
+   "return": {
+    "ok": true,
+    "ready": 148.79999995231628,
+    "fcp": 112,
+    "lcp": 152,
+    "bytes": 0,
+    "requests": 8
+   }
+  },
+  {
+   "net": "3g",
+   "route": "/ask",
+   "run": 2,
+   "first": {
+    "ok": true,
+    "ready": 2710.2999999523163,
+    "fcp": 2036,
+    "lcp": 2716,
+    "bytes": 302495,
+    "requests": 8
+   },
+   "return": {
+    "ok": true,
+    "ready": 156.20000004768372,
+    "fcp": 116,
+    "lcp": 160,
+    "bytes": 0,
+    "requests": 8
+   }
+  },
+  {
+   "net": "3g",
+   "route": "/ask",
+   "run": 3,
+   "first": {
+    "ok": true,
+    "ready": 2707.5999999046326,
+    "fcp": 2044,
+    "lcp": 2712,
+    "bytes": 302495,
+    "requests": 8
+   },
+   "return": {
+    "ok": true,
+    "ready": 165.59999990463257,
+    "fcp": 128,
+    "lcp": 172,
+    "bytes": 0,
+    "requests": 8
+   }
+  },
+  {
+   "net": "3g",
+   "route": "/ask",
+   "run": 4,
+   "first": {
+    "ok": true,
+    "ready": 2705.600000143051,
+    "fcp": 2032,
+    "lcp": 2712,
+    "bytes": 302495,
+    "requests": 8
+   },
+   "return": {
+    "ok": true,
+    "ready": 135.20000004768372,
+    "fcp": 104,
+    "lcp": 140,
+    "bytes": 0,
+    "requests": 8
+   }
+  }
+ ]
+}

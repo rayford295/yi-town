@@ -1,0 +1,1003 @@
+{
+ "n": 161,
+ "models": [
+  "qwen3:14b",
+  "mistral-small3.2:24b"
+ ],
+ "agreement": 0.727,
+ "kappa": 0.651,
+ "by_model": {
+  "qwen3:14b": {
+   "writing": 33,
+   "upkeep": 26,
+   "content": 14,
+   "new feature": 46,
+   "revision": 39,
+   "fix": 3
+  },
+  "mistral-small3.2:24b": {
+   "writing": 46,
+   "upkeep": 22,
+   "new feature": 53,
+   "content": 11,
+   "revision": 24,
+   "fix": 5
+  }
+ },
+ "agreed": {
+  "writing": 31,
+  "upkeep": 15,
+  "new feature": 40,
+  "content": 8,
+  "revision": 21,
+  "fix": 2
+ },
+ "codes": [
+  {
+   "hash": "08bc0e1",
+   "day": "2026-10-24",
+   "a": "writing",
+   "b": "writing"
+  },
+  {
+   "hash": "97f0bff",
+   "day": "2026-10-24",
+   "a": "writing",
+   "b": "writing"
+  },
+  {
+   "hash": "8efe349",
+   "day": "2026-10-24",
+   "a": "upkeep",
+   "b": "upkeep"
+  },
+  {
+   "hash": "5a56119",
+   "day": "2026-10-24",
+   "a": "upkeep",
+   "b": "upkeep"
+  },
+  {
+   "hash": "724081b",
+   "day": "2026-10-24",
+   "a": "content",
+   "b": "new feature"
+  },
+  {
+   "hash": "9941e2f",
+   "day": "2026-10-24",
+   "a": "new feature",
+   "b": "new feature"
+  },
+  {
+   "hash": "ccd7086",
+   "day": "2026-10-24",
+   "a": "new feature",
+   "b": "new feature"
+  },
+  {
+   "hash": "aab93e0",
+   "day": "2026-10-24",
+   "a": "upkeep",
+   "b": "upkeep"
+  },
+  {
+   "hash": "743ac57",
+   "day": "2026-10-24",
+   "a": "upkeep",
+   "b": "upkeep"
+  },
+  {
+   "hash": "daad5b0",
+   "day": "2026-10-24",
+   "a": "upkeep",
+   "b": "writing"
+  },
+  {
+   "hash": "4716ac1",
+   "day": "2026-10-24",
+   "a": "new feature",
+   "b": "new feature"
+  },
+  {
+   "hash": "0096ba7",
+   "day": "2026-10-24",
+   "a": "new feature",
+   "b": "new feature"
+  },
+  {
+   "hash": "707c0db",
+   "day": "2026-10-24",
+   "a": "new feature",
+   "b": "upkeep"
+  },
+  {
+   "hash": "71726f5",
+   "day": "2026-10-24",
+   "a": "writing",
+   "b": "writing"
+  },
+  {
+   "hash": "c7330b5",
+   "day": "2026-10-24",
+   "a": "upkeep",
+   "b": "writing"
+  },
+  {
+   "hash": "5903b92",
+   "day": "2026-10-24",
+   "a": "upkeep",
+   "b": "upkeep"
+  },
+  {
+   "hash": "7e5edb4",
+   "day": "2026-10-24",
+   "a": "upkeep",
+   "b": "writing"
+  },
+  {
+   "hash": "4e000c0",
+   "day": "2026-10-25",
+   "a": "new feature",
+   "b": "new feature"
+  },
+  {
+   "hash": "cd2414b",
+   "day": "2026-10-25",
+   "a": "upkeep",
+   "b": "upkeep"
+  },
+  {
+   "hash": "213a206",
+   "day": "2026-10-25",
+   "a": "writing",
+   "b": "writing"
+  },
+  {
+   "hash": "a76b827",
+   "day": "2026-10-25",
+   "a": "content",
+   "b": "new feature"
+  },
+  {
+   "hash": "61610b5",
+   "day": "2026-10-25",
+   "a": "new feature",
+   "b": "new feature"
+  },
+  {
+   "hash": "27958c2",
+   "day": "2026-10-25",
+   "a": "new feature",
+   "b": "new feature"
+  },
+  {
+   "hash": "d272335",
+   "day": "2026-10-25",
+   "a": "content",
+   "b": "content"
+  },
+  {
+   "hash": "9fb568d",
+   "day": "2026-10-25",
+   "a": "revision",
+   "b": "content"
+  },
+  {
+   "hash": "d71595b",
+   "day": "2026-10-25",
+   "a": "new feature",
+   "b": "new feature"
+  },
+  {
+   "hash": "3fd4900",
+   "day": "2026-10-25",
+   "a": "new feature",
+   "b": "new feature"
+  },
+  {
+   "hash": "244307f",
+   "day": "2026-10-25",
+   "a": "upkeep",
+   "b": "upkeep"
+  },
+  {
+   "hash": "34885bc",
+   "day": "2026-10-25",
+   "a": "new feature",
+   "b": "new feature"
+  },
+  {
+   "hash": "c6c6815",
+   "day": "2026-10-25",
+   "a": "revision",
+   "b": "revision"
+  },
+  {
+   "hash": "5d16e49",
+   "day": "2026-10-25",
+   "a": "new feature",
+   "b": "new feature"
+  },
+  {
+   "hash": "2771f1e",
+   "day": "2026-10-25",
+   "a": "new feature",
+   "b": "new feature"
+  },
+  {
+   "hash": "00d9214",
+   "day": "2026-10-25",
+   "a": "content",
+   "b": "new feature"
+  },
+  {
+   "hash": "a54f80c",
+   "day": "2026-10-25",
+   "a": "revision",
+   "b": "revision"
+  },
+  {
+   "hash": "aa94a20",
+   "day": "2026-10-25",
+   "a": "upkeep",
+   "b": "revision"
+  },
+  {
+   "hash": "1c84ba0",
+   "day": "2026-10-25",
+   "a": "upkeep",
+   "b": "upkeep"
+  },
+  {
+   "hash": "f0a3ac0",
+   "day": "2026-10-26",
+   "a": "new feature",
+   "b": "new feature"
+  },
+  {
+   "hash": "71a48dd",
+   "day": "2026-10-26",
+   "a": "new feature",
+   "b": "new feature"
+  },
+  {
+   "hash": "3ebe568",
+   "day": "2026-10-26",
+   "a": "revision",
+   "b": "revision"
+  },
+  {
+   "hash": "fe68827",
+   "day": "2026-10-26",
+   "a": "new feature",
+   "b": "new feature"
+  },
+  {
+   "hash": "8bf85e3",
+   "day": "2026-10-26",
+   "a": "revision",
+   "b": "revision"
+  },
+  {
+   "hash": "3b8e1d6",
+   "day": "2026-10-26",
+   "a": "revision",
+   "b": "revision"
+  },
+  {
+   "hash": "656bb9e",
+   "day": "2026-10-26",
+   "a": "writing",
+   "b": "writing"
+  },
+  {
+   "hash": "340d61c",
+   "day": "2026-10-26",
+   "a": "new feature",
+   "b": "new feature"
+  },
+  {
+   "hash": "e3c9762",
+   "day": "2026-10-26",
+   "a": "new feature",
+   "b": "new feature"
+  },
+  {
+   "hash": "523e665",
+   "day": "2026-10-26",
+   "a": "writing",
+   "b": "writing"
+  },
+  {
+   "hash": "3e736fa",
+   "day": "2026-10-26",
+   "a": "revision",
+   "b": "content"
+  },
+  {
+   "hash": "dc83adc",
+   "day": "2026-10-26",
+   "a": "writing",
+   "b": "writing"
+  },
+  {
+   "hash": "73f89ac",
+   "day": "2026-10-26",
+   "a": "writing",
+   "b": "writing"
+  },
+  {
+   "hash": "b321a6b",
+   "day": "2026-10-26",
+   "a": "writing",
+   "b": "writing"
+  },
+  {
+   "hash": "3fdda67",
+   "day": "2026-10-26",
+   "a": "new feature",
+   "b": "new feature"
+  },
+  {
+   "hash": "9719254",
+   "day": "2026-10-26",
+   "a": "new feature",
+   "b": "new feature"
+  },
+  {
+   "hash": "2aedba9",
+   "day": "2026-10-26",
+   "a": "revision",
+   "b": "new feature"
+  },
+  {
+   "hash": "405b6de",
+   "day": "2026-10-26",
+   "a": "revision",
+   "b": "fix"
+  },
+  {
+   "hash": "3195ce2",
+   "day": "2026-10-26",
+   "a": "upkeep",
+   "b": "writing"
+  },
+  {
+   "hash": "42194cd",
+   "day": "2026-10-26",
+   "a": "upkeep",
+   "b": "writing"
+  },
+  {
+   "hash": "a4eb7f6",
+   "day": "2026-10-26",
+   "a": "new feature",
+   "b": "new feature"
+  },
+  {
+   "hash": "45199e2",
+   "day": "2026-10-26",
+   "a": "upkeep",
+   "b": "writing"
+  },
+  {
+   "hash": "733d7a2",
+   "day": "2026-10-26",
+   "a": "upkeep",
+   "b": "writing"
+  },
+  {
+   "hash": "d48537b",
+   "day": "2026-10-26",
+   "a": "upkeep",
+   "b": "writing"
+  },
+  {
+   "hash": "aa65913",
+   "day": "2026-10-26",
+   "a": "new feature",
+   "b": "writing"
+  },
+  {
+   "hash": "3e4498b",
+   "day": "2026-10-26",
+   "a": "revision",
+   "b": "new feature"
+  },
+  {
+   "hash": "0ebbae2",
+   "day": "2026-10-26",
+   "a": "revision",
+   "b": "revision"
+  },
+  {
+   "hash": "ebce44e",
+   "day": "2026-10-26",
+   "a": "revision",
+   "b": "new feature"
+  },
+  {
+   "hash": "11bc577",
+   "day": "2026-10-26",
+   "a": "new feature",
+   "b": "new feature"
+  },
+  {
+   "hash": "89c53fb",
+   "day": "2026-10-26",
+   "a": "revision",
+   "b": "revision"
+  },
+  {
+   "hash": "c67a43e",
+   "day": "2026-10-26",
+   "a": "new feature",
+   "b": "new feature"
+  },
+  {
+   "hash": "cb1e0a2",
+   "day": "2026-10-26",
+   "a": "revision",
+   "b": "upkeep"
+  },
+  {
+   "hash": "18b5238",
+   "day": "2026-10-26",
+   "a": "revision",
+   "b": "revision"
+  },
+  {
+   "hash": "8c44fbe",
+   "day": "2026-10-26",
+   "a": "new feature",
+   "b": "new feature"
+  },
+  {
+   "hash": "8c7055e",
+   "day": "2026-10-26",
+   "a": "fix",
+   "b": "upkeep"
+  },
+  {
+   "hash": "27313e8",
+   "day": "2026-10-26",
+   "a": "content",
+   "b": "content"
+  },
+  {
+   "hash": "4cd7617",
+   "day": "2026-10-26",
+   "a": "new feature",
+   "b": "new feature"
+  },
+  {
+   "hash": "1960404",
+   "day": "2026-10-26",
+   "a": "revision",
+   "b": "fix"
+  },
+  {
+   "hash": "4921fa8",
+   "day": "2026-10-26",
+   "a": "revision",
+   "b": "writing"
+  },
+  {
+   "hash": "350b5ef",
+   "day": "2026-10-26",
+   "a": "upkeep",
+   "b": "upkeep"
+  },
+  {
+   "hash": "1c57002",
+   "day": "2026-10-26",
+   "a": "new feature",
+   "b": "new feature"
+  },
+  {
+   "hash": "7d2c659",
+   "day": "2026-10-26",
+   "a": "revision",
+   "b": "new feature"
+  },
+  {
+   "hash": "dbe8a5f",
+   "day": "2026-10-26",
+   "a": "content",
+   "b": "content"
+  },
+  {
+   "hash": "6e5a233",
+   "day": "2026-10-26",
+   "a": "new feature",
+   "b": "new feature"
+  },
+  {
+   "hash": "0b2181f",
+   "day": "2026-10-26",
+   "a": "revision",
+   "b": "new feature"
+  },
+  {
+   "hash": "5c92b9d",
+   "day": "2026-10-26",
+   "a": "revision",
+   "b": "revision"
+  },
+  {
+   "hash": "7bb9072",
+   "day": "2026-10-26",
+   "a": "new feature",
+   "b": "new feature"
+  },
+  {
+   "hash": "30c7afe",
+   "day": "2026-10-26",
+   "a": "new feature",
+   "b": "new feature"
+  },
+  {
+   "hash": "31c2b12",
+   "day": "2026-10-26",
+   "a": "new feature",
+   "b": "new feature"
+  },
+  {
+   "hash": "39bd816",
+   "day": "2026-10-26",
+   "a": "new feature",
+   "b": "new feature"
+  },
+  {
+   "hash": "c4c94c8",
+   "day": "2026-10-26",
+   "a": "new feature",
+   "b": "writing"
+  },
+  {
+   "hash": "48c643f",
+   "day": "2026-10-26",
+   "a": "upkeep",
+   "b": "upkeep"
+  },
+  {
+   "hash": "7be9dc5",
+   "day": "2026-10-27",
+   "a": "upkeep",
+   "b": "upkeep"
+  },
+  {
+   "hash": "4af0264",
+   "day": "2026-10-27",
+   "a": "content",
+   "b": "content"
+  },
+  {
+   "hash": "7208e49",
+   "day": "2026-10-27",
+   "a": "writing",
+   "b": "writing"
+  },
+  {
+   "hash": "fae0011",
+   "day": "2026-10-27",
+   "a": "new feature",
+   "b": "new feature"
+  },
+  {
+   "hash": "44bbefe",
+   "day": "2026-10-27",
+   "a": "upkeep",
+   "b": "revision"
+  },
+  {
+   "hash": "16c9c70",
+   "day": "2026-10-27",
+   "a": "revision",
+   "b": "new feature"
+  },
+  {
+   "hash": "40dd73d",
+   "day": "2026-10-27",
+   "a": "revision",
+   "b": "revision"
+  },
+  {
+   "hash": "4594103",
+   "day": "2026-10-27",
+   "a": "revision",
+   "b": "revision"
+  },
+  {
+   "hash": "8184e7b",
+   "day": "2026-10-27",
+   "a": "revision",
+   "b": "revision"
+  },
+  {
+   "hash": "46b2304",
+   "day": "2026-10-28",
+   "a": "new feature",
+   "b": "new feature"
+  },
+  {
+   "hash": "b78aa02",
+   "day": "2026-10-28",
+   "a": "content",
+   "b": "content"
+  },
+  {
+   "hash": "ccabd31",
+   "day": "2026-10-28",
+   "a": "revision",
+   "b": "upkeep"
+  },
+  {
+   "hash": "4b14601",
+   "day": "2026-10-28",
+   "a": "revision",
+   "b": "revision"
+  },
+  {
+   "hash": "4d68fe4",
+   "day": "2026-10-28",
+   "a": "upkeep",
+   "b": "upkeep"
+  },
+  {
+   "hash": "890fd52",
+   "day": "2026-10-28",
+   "a": "new feature",
+   "b": "upkeep"
+  },
+  {
+   "hash": "a989e80",
+   "day": "2026-10-28",
+   "a": "content",
+   "b": "new feature"
+  },
+  {
+   "hash": "2bc3d07",
+   "day": "2026-10-28",
+   "a": "revision",
+   "b": "revision"
+  },
+  {
+   "hash": "4086a16",
+   "day": "2026-10-28",
+   "a": "new feature",
+   "b": "new feature"
+  },
+  {
+   "hash": "982a9a7",
+   "day": "2026-10-28",
+   "a": "revision",
+   "b": "revision"
+  },
+  {
+   "hash": "c6a9b54",
+   "day": "2026-10-28",
+   "a": "writing",
+   "b": "writing"
+  },
+  {
+   "hash": "55440ae",
+   "day": "2026-10-28",
+   "a": "writing",
+   "b": "writing"
+  },
+  {
+   "hash": "17162fc",
+   "day": "2026-10-29",
+   "a": "writing",
+   "b": "writing"
+  },
+  {
+   "hash": "56b6654",
+   "day": "2026-10-29",
+   "a": "writing",
+   "b": "writing"
+  },
+  {
+   "hash": "5ae703d",
+   "day": "2026-10-29",
+   "a": "writing",
+   "b": "upkeep"
+  },
+  {
+   "hash": "18c2fba",
+   "day": "2026-10-29",
+   "a": "writing",
+   "b": "writing"
+  },
+  {
+   "hash": "110c38d",
+   "day": "2026-10-29",
+   "a": "writing",
+   "b": "writing"
+  },
+  {
+   "hash": "6c12577",
+   "day": "2026-10-29",
+   "a": "upkeep",
+   "b": "upkeep"
+  },
+  {
+   "hash": "75a66c2",
+   "day": "2026-10-29",
+   "a": "revision",
+   "b": "writing"
+  },
+  {
+   "hash": "94ce914",
+   "day": "2026-10-29",
+   "a": "writing",
+   "b": "writing"
+  },
+  {
+   "hash": "dd95a4b",
+   "day": "2026-10-29",
+   "a": "revision",
+   "b": "writing"
+  },
+  {
+   "hash": "a2ce547",
+   "day": "2026-10-29",
+   "a": "writing",
+   "b": "writing"
+  },
+  {
+   "hash": "53b4182",
+   "day": "2026-10-30",
+   "a": "content",
+   "b": "content"
+  },
+  {
+   "hash": "7ad8331",
+   "day": "2026-10-30",
+   "a": "new feature",
+   "b": "new feature"
+  },
+  {
+   "hash": "bb993b0",
+   "day": "2026-10-30",
+   "a": "writing",
+   "b": "writing"
+  },
+  {
+   "hash": "00453cc",
+   "day": "2026-10-30",
+   "a": "revision",
+   "b": "writing"
+  },
+  {
+   "hash": "923a22b",
+   "day": "2026-10-30",
+   "a": "writing",
+   "b": "writing"
+  },
+  {
+   "hash": "de60236",
+   "day": "2026-10-30",
+   "a": "writing",
+   "b": "writing"
+  },
+  {
+   "hash": "97b245b",
+   "day": "2026-10-30",
+   "a": "upkeep",
+   "b": "upkeep"
+  },
+  {
+   "hash": "8b77533",
+   "day": "2026-10-30",
+   "a": "writing",
+   "b": "writing"
+  },
+  {
+   "hash": "d007e17",
+   "day": "2026-11-01",
+   "a": "writing",
+   "b": "writing"
+  },
+  {
+   "hash": "397db28",
+   "day": "2026-11-04",
+   "a": "new feature",
+   "b": "new feature"
+  },
+  {
+   "hash": "73e54bc",
+   "day": "2026-11-04",
+   "a": "writing",
+   "b": "content"
+  },
+  {
+   "hash": "09b138b",
+   "day": "2026-11-04",
+   "a": "revision",
+   "b": "revision"
+  },
+  {
+   "hash": "6109c96",
+   "day": "2026-11-04",
+   "a": "new feature",
+   "b": "revision"
+  },
+  {
+   "hash": "d9de84b",
+   "day": "2026-11-08",
+   "a": "new feature",
+   "b": "new feature"
+  },
+  {
+   "hash": "dc62d23",
+   "day": "2026-11-21",
+   "a": "content",
+   "b": "new feature"
+  },
+  {
+   "hash": "5bea274",
+   "day": "2026-11-22",
+   "a": "new feature",
+   "b": "new feature"
+  },
+  {
+   "hash": "6ae9091",
+   "day": "2026-11-23",
+   "a": "writing",
+   "b": "writing"
+  },
+  {
+   "hash": "cd02088",
+   "day": "2026-11-24",
+   "a": "upkeep",
+   "b": "new feature"
+  },
+  {
+   "hash": "ea2c088",
+   "day": "2026-11-24",
+   "a": "new feature",
+   "b": "new feature"
+  },
+  {
+   "hash": "94a400a",
+   "day": "2026-11-24",
+   "a": "writing",
+   "b": "writing"
+  },
+  {
+   "hash": "0cadbaf",
+   "day": "2026-11-24",
+   "a": "writing",
+   "b": "writing"
+  },
+  {
+   "hash": "fc00f86",
+   "day": "2026-11-24",
+   "a": "revision",
+   "b": "revision"
+  },
+  {
+   "hash": "4db48e9",
+   "day": "2026-11-24",
+   "a": "content",
+   "b": "content"
+  },
+  {
+   "hash": "383c8f9",
+   "day": "2026-11-24",
+   "a": "revision",
+   "b": "revision"
+  },
+  {
+   "hash": "2f27a19",
+   "day": "2026-11-24",
+   "a": "writing",
+   "b": "writing"
+  },
+  {
+   "hash": "fc593ec",
+   "day": "2026-11-24",
+   "a": "new feature",
+   "b": "new feature"
+  },
+  {
+   "hash": "ec482bc",
+   "day": "2026-11-24",
+   "a": "writing",
+   "b": "writing"
+  },
+  {
+   "hash": "c1303f4",
+   "day": "2026-11-24",
+   "a": "revision",
+   "b": "revision"
+  },
+  {
+   "hash": "beee48a",
+   "day": "2026-11-24",
+   "a": "upkeep",
+   "b": "upkeep"
+  },
+  {
+   "hash": "b7bc559",
+   "day": "2026-11-24",
+   "a": "writing",
+   "b": "writing"
+  },
+  {
+   "hash": "db01ef0",
+   "day": "2026-11-24",
+   "a": "fix",
+   "b": "fix"
+  },
+  {
+   "hash": "a316e3b",
+   "day": "2026-11-24",
+   "a": "revision",
+   "b": "revision"
+  },
+  {
+   "hash": "fc11108",
+   "day": "2026-11-24",
+   "a": "fix",
+   "b": "fix"
+  },
+  {
+   "hash": "0f0ba8f",
+   "day": "2026-11-24",
+   "a": "writing",
+   "b": "writing"
+  },
+  {
+   "hash": "d73c696",
+   "day": "2026-11-24",
+   "a": "revision",
+   "b": "writing"
+  },
+  {
+   "hash": "1ebcbd9",
+   "day": "2026-11-24",
+   "a": "writing",
+   "b": "writing"
+  },
+  {
+   "hash": "c986714",
+   "day": "2026-11-25",
+   "a": "content",
+   "b": "content"
+  },
+  {
+   "hash": "d5af83e",
+   "day": "2026-11-25",
+   "a": "new feature",
+   "b": "new feature"
+  },
+  {
+   "hash": "8b20d9e",
+   "day": "2026-11-25",
+   "a": "revision",
+   "b": "upkeep"
+  },
+  {
+   "hash": "695bf62",
+   "day": "2026-11-25",
+   "a": "new feature",
+   "b": "fix"
+  },
+  {
+   "hash": "e5bd36f",
+   "day": "2026-11-25",
+   "a": "revision",
+   "b": "revision"
+  },
+  {
+   "hash": "9193c20",
+   "day": "2026-11-25",
+   "a": "content",
+   "b": "new feature"
+  }
+ ]
+}

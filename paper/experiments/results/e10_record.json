@@ -1,0 +1,1862 @@
+{
+ "head": "9193c20",
+ "commits": 161,
+ "hours": {
+  "texas": [
+   14,
+   9,
+   3,
+   0,
+   0,
+   0,
+   0,
+   0,
+   3,
+   15,
+   6,
+   4,
+   8,
+   12,
+   2,
+   0,
+   14,
+   4,
+   10,
+   7,
+   21,
+   13,
+   2,
+   14
+  ],
+  "shenzhen": [
+   5,
+   7,
+   11,
+   3,
+   1,
+   14,
+   4,
+   9,
+   8,
+   21,
+   13,
+   2,
+   1,
+   20,
+   10,
+   8,
+   1,
+   0,
+   0,
+   0,
+   0,
+   3,
+   14,
+   6
+  ]
+ },
+ "between_0_and_7": {
+  "shenzhen": 45,
+  "texas": 26
+ },
+ "by_area": {
+  "documentation": 33,
+  "levels": 30,
+  "later products": 23,
+  "town": 20,
+  "paper": 19,
+  "core": 13,
+  "build": 12,
+  "media": 6,
+  "ceremonies": 3,
+  "dictionary": 2
+ },
+ "churn": {
+  "paper": 15035,
+  "build": 10724,
+  "media": 10660,
+  "levels": 6542,
+  "town": 5746,
+  "later products": 5633,
+  "documentation": 4876,
+  "core": 2203,
+  "ceremonies": 1915,
+  "dictionary": 1630
+ },
+ "code_commits": 98,
+ "code_commits_with_test": 57,
+ "features": {
+  "world": {
+   "commits": 30,
+   "days": 5,
+   "level": null
+  },
+  "ring": {
+   "commits": 24,
+   "days": 4,
+   "level": "ring"
+  },
+  "gomoku": {
+   "commits": 17,
+   "days": 5,
+   "level": "gomoku"
+  },
+  "home": {
+   "commits": 15,
+   "days": 6,
+   "level": "met"
+  },
+  "birthday-map": {
+   "commits": 14,
+   "days": 6,
+   "level": "map"
+  },
+  "moments": {
+   "commits": 13,
+   "days": 5,
+   "level": "moments"
+  },
+  "pictionary": {
+   "commits": 10,
+   "days": 3,
+   "level": null
+  },
+  "journey": {
+   "commits": 10,
+   "days": 5,
+   "level": null
+  },
+  "letter": {
+   "commits": 10,
+   "days": 4,
+   "level": null
+  },
+  "start": {
+   "commits": 9,
+   "days": 3,
+   "level": null
+  },
+  "dashboard": {
+   "commits": 9,
+   "days": 7,
+   "level": null
+  },
+  "stars": {
+   "commits": 8,
+   "days": 2,
+   "level": "stars"
+  },
+  "songs": {
+   "commits": 7,
+   "days": 2,
+   "level": "songs"
+  },
+  "puzzle": {
+   "commits": 6,
+   "days": 1,
+   "level": "moments"
+  },
+  "music": {
+   "commits": 6,
+   "days": 2,
+   "level": "songs"
+  },
+  "guide": {
+   "commits": 6,
+   "days": 4,
+   "level": null
+  },
+  "gate": {
+   "commits": 4,
+   "days": 2,
+   "level": null
+  },
+  "sync": {
+   "commits": 4,
+   "days": 2,
+   "level": null
+  },
+  "days": {
+   "commits": 4,
+   "days": 2,
+   "level": null
+  },
+  "poems": {
+   "commits": 4,
+   "days": 2,
+   "level": "poems"
+  },
+  "clinic": {
+   "commits": 4,
+   "days": 2,
+   "level": null
+  },
+  "ask": {
+   "commits": 4,
+   "days": 2,
+   "level": null
+  },
+  "games": {
+   "commits": 3,
+   "days": 2,
+   "level": null
+  },
+  "cstation": {
+   "commits": 3,
+   "days": 1,
+   "level": null
+  },
+  "voice": {
+   "commits": 3,
+   "days": 2,
+   "level": "met"
+  },
+  "wedding": {
+   "commits": 3,
+   "days": 2,
+   "level": null
+  },
+  "birthday": {
+   "commits": 3,
+   "days": 1,
+   "level": null
+  },
+  "theatre": {
+   "commits": 3,
+   "days": 1,
+   "level": null
+  },
+  "photos": {
+   "commits": 3,
+   "days": 1,
+   "level": null
+  },
+  "tattoo": {
+   "commits": 2,
+   "days": 1,
+   "level": "tattoo"
+  },
+  "{cstation": {
+   "commits": 1,
+   "days": 1,
+   "level": null
+  },
+  "trip": {
+   "commits": 1,
+   "days": 1,
+   "level": null
+  }
+ },
+ "per_commit": [
+  {
+   "hash": "08bc0e1",
+   "day": "2026-10-24",
+   "tx_hour": 16,
+   "sz_hour": 5,
+   "area": "documentation",
+   "subject": "Add README and v1 design spec",
+   "files": 3,
+   "lines": 153
+  },
+  {
+   "hash": "97f0bff",
+   "day": "2026-10-24",
+   "tx_hour": 16,
+   "sz_hour": 5,
+   "area": "documentation",
+   "subject": "Add implementation plan for love site part 1 (home + map + i18n)",
+   "files": 1,
+   "lines": 1185
+  },
+  {
+   "hash": "8efe349",
+   "day": "2026-10-24",
+   "tx_hour": 16,
+   "sz_hour": 5,
+   "area": "build",
+   "subject": "Scaffold Vite + TS app and bilingual i18n module",
+   "files": 8,
+   "lines": 1730
+  },
+  {
+   "hash": "5a56119",
+   "day": "2026-10-24",
+   "tx_hour": 16,
+   "sz_hour": 5,
+   "area": "build",
+   "subject": "Add timezone-aware dates library and key-date config",
+   "files": 3,
+   "lines": 128
+  },
+  {
+   "hash": "724081b",
+   "day": "2026-10-24",
+   "tx_hour": 16,
+   "sz_hour": 5,
+   "area": "build",
+   "subject": "Add six memories, photos, birthday letter draft and great-circle arc",
+   "files": 14,
+   "lines": 205
+  },
+  {
+   "hash": "9941e2f",
+   "day": "2026-10-24",
+   "tx_hour": 16,
+   "sz_hour": 5,
+   "area": "core",
+   "subject": "Add app shell, router, romantic theme and home page; add first-games memory",
+   "files": 8,
+   "lines": 274
+  },
+  {
+   "hash": "ccd7086",
+   "day": "2026-10-24",
+   "tx_hour": 17,
+   "sz_hour": 6,
+   "area": "build",
+   "subject": "Add love map with Pacific arc, CYF925 route, memory cards and story mode",
+   "files": 4,
+   "lines": 225
+  },
+  {
+   "hash": "aab93e0",
+   "day": "2026-10-24",
+   "tx_hour": 17,
+   "sz_hour": 6,
+   "area": "core",
+   "subject": "Restructure into one folder per feature; add English README with Chinese backup",
+   "files": 38,
+   "lines": 690
+  },
+  {
+   "hash": "743ac57",
+   "day": "2026-10-24",
+   "tx_hour": 17,
+   "sz_hour": 6,
+   "area": "build",
+   "subject": "Check media files with exact case; add image/video load fallback",
+   "files": 6,
+   "lines": 161
+  },
+  {
+   "hash": "daad5b0",
+   "day": "2026-10-24",
+   "tx_hour": 19,
+   "sz_hour": 8,
+   "area": "documentation",
+   "subject": "Make games single-device and local; drop Supabase plan",
+   "files": 5,
+   "lines": 40
+  },
+  {
+   "hash": "4716ac1",
+   "day": "2026-10-24",
+   "tx_hour": 19,
+   "sz_hour": 8,
+   "area": "levels",
+   "subject": "Add single-device Gomoku with win tally, undo and saved games",
+   "files": 12,
+   "lines": 642
+  },
+  {
+   "hash": "0096ba7",
+   "day": "2026-10-24",
+   "tx_hour": 20,
+   "sz_hour": 9,
+   "area": "town",
+   "subject": "Add single-device Pictionary with peek, timer and shared in-sync score",
+   "files": 19,
+   "lines": 867
+  },
+  {
+   "hash": "707c0db",
+   "day": "2026-10-24",
+   "tx_hour": 20,
+   "sz_hour": 9,
+   "area": "levels",
+   "subject": "Add Moments timeline, fix deferred map/home issues, polish README, add CI and deploy guide",
+   "files": 23,
+   "lines": 317
+  },
+  {
+   "hash": "71726f5",
+   "day": "2026-10-24",
+   "tx_hour": 20,
+   "sz_hour": 9,
+   "area": "documentation",
+   "subject": "Rewrite README (en + zh-CN) with pages, status, screenshots and daily edits",
+   "files": 2,
+   "lines": 203
+  },
+  {
+   "hash": "c7330b5",
+   "day": "2026-10-24",
+   "tx_hour": 20,
+   "sz_hour": 9,
+   "area": "documentation",
+   "subject": "Deploy main to GitHub Pages; note the live link and public repo",
+   "files": 4,
+   "lines": 80
+  },
+  {
+   "hash": "5903b92",
+   "day": "2026-10-24",
+   "tx_hour": 20,
+   "sz_hour": 9,
+   "area": "build",
+   "subject": "Scope Pages deploy permissions to the deploy job",
+   "files": 1,
+   "lines": 12
+  },
+  {
+   "hash": "7e5edb4",
+   "day": "2026-10-24",
+   "tx_hour": 20,
+   "sz_hour": 9,
+   "area": "documentation",
+   "subject": "Back to private: remove the Pages deploy job, update docs",
+   "files": 4,
+   "lines": 96
+  },
+  {
+   "hash": "4e000c0",
+   "day": "2026-10-25",
+   "tx_hour": 9,
+   "sz_hour": 22,
+   "area": "levels",
+   "subject": "Add moment: heart on the Gomoku board and the X100VI birthday gift (2026-10-24)",
+   "files": 4,
+   "lines": 15
+  },
+  {
+   "hash": "cd2414b",
+   "day": "2026-10-25",
+   "tx_hour": 9,
+   "sz_hour": 22,
+   "area": "build",
+   "subject": "Restore the GitHub Pages deploy job; keep the site online",
+   "files": 2,
+   "lines": 32
+  },
+  {
+   "hash": "213a206",
+   "day": "2026-10-25",
+   "tx_hour": 9,
+   "sz_hour": 22,
+   "area": "documentation",
+   "subject": "README: note the live site link",
+   "files": 2,
+   "lines": 4
+  },
+  {
+   "hash": "a76b827",
+   "day": "2026-10-25",
+   "tx_hour": 18,
+   "sz_hour": 7,
+   "area": "media",
+   "subject": "Add Meridian ring: parametric Blender model, renders, README",
+   "files": 9,
+   "lines": 354
+  },
+  {
+   "hash": "61610b5",
+   "day": "2026-10-25",
+   "tx_hour": 18,
+   "sz_hour": 7,
+   "area": "levels",
+   "subject": "Add unlisted #/ring page: interactive 3D Meridian ring (three.js, GLB export from Blender)",
+   "files": 12,
+   "lines": 303
+  },
+  {
+   "hash": "27958c2",
+   "day": "2026-10-25",
+   "tx_hour": 18,
+   "sz_hour": 7,
+   "area": "media",
+   "subject": "Ring: make it a pair (hers + his) with gold meridian inlay and each other's names; page switches between them",
+   "files": 30,
+   "lines": 498
+  },
+  {
+   "hash": "d272335",
+   "day": "2026-10-25",
+   "tx_hour": 20,
+   "sz_hour": 9,
+   "area": "media",
+   "subject": "Ring: English engravings with birthdays (Dr. Yifan Yang, 25th Sept. / Jingyi, 31st Oct.), hers upgraded to 7 mm stone with halo and shoulder stones, open gallery, brighter studio",
+   "files": 20,
+   "lines": 84
+  },
+  {
+   "hash": "9fb568d",
+   "day": "2026-10-25",
+   "tx_hour": 20,
+   "sz_hour": 9,
+   "area": "media",
+   "subject": "Ring: tighter halo (18 × 0.9 mm, closer to the stone)",
+   "files": 11,
+   "lines": 12
+  },
+  {
+   "hash": "d71595b",
+   "day": "2026-10-25",
+   "tx_hour": 20,
+   "sz_hour": 9,
+   "area": "media",
+   "subject": "Ring: Try it on — webcam hand tracking (MediaPipe, on-device) places the ring on the ring finger; switch camera; privacy note",
+   "files": 11,
+   "lines": 9398
+  },
+  {
+   "hash": "3fd4900",
+   "day": "2026-10-25",
+   "tx_hour": 21,
+   "sz_hour": 10,
+   "area": "levels",
+   "subject": "Ring: face gate for try-on (face-api on-device; Jingyi unlocks hers, Yifan his), dev-only #/enroll, handedness fix, avatar slots, new ring favicon; his ring engraved 'Jingyi Chen'",
+   "files": 31,
+   "lines": 481
+  },
+  {
+   "hash": "244307f",
+   "day": "2026-10-25",
+   "tx_hour": 21,
+   "sz_hour": 10,
+   "area": "build",
+   "subject": "Keep enrolled face descriptors out of git: faces.json ignored, faces.example.json fallback, FACES_JSON secret in CI",
+   "files": 5,
+   "lines": 16
+  },
+  {
+   "hash": "34885bc",
+   "day": "2026-10-25",
+   "tx_hour": 21,
+   "sz_hour": 10,
+   "area": "levels",
+   "subject": "Nav: add The Ring (戒指) to the top bar; document that face descriptors ship in the client bundle",
+   "files": 4,
+   "lines": 24
+  },
+  {
+   "hash": "c6c6815",
+   "day": "2026-10-25",
+   "tx_hour": 21,
+   "sz_hour": 10,
+   "area": "levels",
+   "subject": "Ring: drop the face gate; try-on is open to anyone again (face-api, models, enrol page, CI secret removed)",
+   "files": 20,
+   "lines": 456
+  },
+  {
+   "hash": "5d16e49",
+   "day": "2026-10-25",
+   "tx_hour": 21,
+   "sz_hour": 10,
+   "area": "levels",
+   "subject": "Ring: shutter with countdown and captioned photo; 'Together, apart' joins two photos into one card by a gold meridian",
+   "files": 6,
+   "lines": 239
+  },
+  {
+   "hash": "2771f1e",
+   "day": "2026-10-25",
+   "tx_hour": 21,
+   "sz_hour": 10,
+   "area": "core",
+   "subject": "The site becomes a game: pick a player, clear six levels along a gold meridian, the ring is the reward",
+   "files": 27,
+   "lines": 742
+  },
+  {
+   "hash": "00d9214",
+   "day": "2026-10-25",
+   "tx_hour": 21,
+   "sz_hour": 10,
+   "area": "core",
+   "subject": "Add the cartoon avatars (Jingyi, Yifan): face-cropped, backdrop removed; warm avatar background",
+   "files": 4,
+   "lines": 8
+  },
+  {
+   "hash": "a54f80c",
+   "day": "2026-10-25",
+   "tx_hour": 21,
+   "sz_hour": 10,
+   "area": "levels",
+   "subject": "Avatars: keep the original dark backdrop (the graduation cap was being keyed out), dark circle background",
+   "files": 4,
+   "lines": 6
+  },
+  {
+   "hash": "aa94a20",
+   "day": "2026-10-25",
+   "tx_hour": 22,
+   "sz_hour": 11,
+   "area": "core",
+   "subject": "Optimise: lazy-load every level (first paint 1 MB -> 25 kB JS), MediaPipe only on try-on, meshopt-compressed GLBs (12.5 MB -> 1.5 MB), shared shuffle/storage/nameOf helpers, drop tracked .blend1, deploy job gated on PUBLISH variable so CI is green while private, Chinese README caught up",
+   "files": 19,
+   "lines": 142
+  },
+  {
+   "hash": "1c84ba0",
+   "day": "2026-10-25",
+   "tx_hour": 23,
+   "sz_hour": 12,
+   "area": "documentation",
+   "subject": "Rename repository to YI; English-only README (zh-CN copy removed); update links and package name",
+   "files": 5,
+   "lines": 143
+  },
+  {
+   "hash": "f0a3ac0",
+   "day": "2026-10-26",
+   "tx_hour": 0,
+   "sz_hour": 13,
+   "area": "build",
+   "subject": "Two new levels and an epilogue: Puzzle (3x3 photo swap) and That Night's Sky (astronomy-engine sky over Shenzhen and College Station on 2026-09-20, find Vega and Altair); the letter moves from the home page to #/letter, which opens once both players have cleared the ring; level numbers derive from the registry; shared eyebrow/cta/letter styles moved to base.css so lazy pages keep them; top bar scrolls horizontally on phones",
+   "files": 24,
+   "lines": 7847
+  },
+  {
+   "hash": "71a48dd",
+   "day": "2026-10-26",
+   "tx_hour": 0,
+   "sz_hour": 13,
+   "area": "core",
+   "subject": "Celebration, entry gate and PWA: confetti + chime on every cleared card with optional voice line (public/media/voice/<id>.m4a); one-question gate before any route (SHA-256 answers, npm run gate); web manifest + Workbox service worker (shell precached, media/model/fonts/tiles cached at runtime), new icons; README, quest spec and feature READMEs updated",
+   "files": 27,
+   "lines": 420
+  },
+  {
+   "hash": "3ebe568",
+   "day": "2026-10-26",
+   "tx_hour": 0,
+   "sz_hour": 13,
+   "area": "town",
+   "subject": "Start page: render the journey even when the address is already #/ (choosing a player did nothing when the site was opened at #/)",
+   "files": 1,
+   "lines": 5
+  },
+  {
+   "hash": "fe68827",
+   "day": "2026-10-26",
+   "tx_hour": 0,
+   "sz_hour": 13,
+   "area": "levels",
+   "subject": "Ring reveal: on first arrival a black veil, a line-art rose that draws itself and blooms, then the real 3D ring surfacing out of the dark before the page and the cleared card; skippable, replayable from the foot of the page, off under reduced motion",
+   "files": 6,
+   "lines": 132
+  },
+  {
+   "hash": "8bf85e3",
+   "day": "2026-10-26",
+   "tx_hour": 0,
+   "sz_hour": 13,
+   "area": "levels",
+   "subject": "Ring: the 'watch the opening again' button sits under the subtitle, not at the foot of the page",
+   "files": 1,
+   "lines": 2
+  },
+  {
+   "hash": "3b8e1d6",
+   "day": "2026-10-26",
+   "tx_hour": 0,
+   "sz_hour": 13,
+   "area": "media",
+   "subject": "Her ring, version 2: his flat brushed band with the diamond set into it (polished-gold seat, gold rim, two flush stones per side on the meridian); version 1 kept as hers_v1 (model, renders, blend) and shown with v2 in a Design history section on the ring page, each viewable in 3D; Blender script gains flush setting, one-piece seat cutters applied in order, emissive strips so stones refract; npm run ring:pack now packs all three, ring:thumbs makes card thumbnails",
+   "files": 35,
+   "lines": 205
+  },
+  {
+   "hash": "656bb9e",
+   "day": "2026-10-26",
+   "tx_hour": 8,
+   "sz_hour": 21,
+   "area": "documentation",
+   "subject": "Spec: the journey as a walkable pixel town (option A, a small town)",
+   "files": 1,
+   "lines": 55
+  },
+  {
+   "hash": "340d61c",
+   "day": "2026-10-26",
+   "tx_hour": 8,
+   "sz_hour": 21,
+   "area": "town",
+   "subject": "The town: the home page is now a walkable pixel world (option A, one small town)",
+   "files": 17,
+   "lines": 1069
+  },
+  {
+   "hash": "e3c9762",
+   "day": "2026-10-26",
+   "tx_hour": 8,
+   "sz_hour": 21,
+   "area": "town",
+   "subject": "Town: tap a tile to walk there (breadth-first path over free tiles; tapping the cat, the partner or a locked door walks up to it and acts like a bump), and a house's name floats over its roof while you are near its door",
+   "files": 5,
+   "lines": 111
+  },
+  {
+   "hash": "523e665",
+   "day": "2026-10-26",
+   "tx_hour": 11,
+   "sz_hour": 0,
+   "area": "documentation",
+   "subject": "README rewritten around the game: how it plays (gate, player, town, doors, ring, letter), the levels table with the task per level, the town section with controls, fresh screenshots (town, talk box, stars, ring, start, phone), status and layout brought up to date",
+   "files": 9,
+   "lines": 161
+  },
+  {
+   "hash": "3e736fa",
+   "day": "2026-10-26",
+   "tx_hour": 11,
+   "sz_hour": 0,
+   "area": "town",
+   "subject": "The two cats: Coffee (seal-point Ragdoll) and Duoduo (bicolour Ragdoll) replace the generic orange cat, drawn as pixel sprites after their photos; Coffee guards the next locked door and Duoduo the one after, each with its own line; a cat with nothing to guard rests by the pond or in the square; the talk box shows the cat's photo; photos in public/media/cats; test for the cat homes; docs updated",
+   "files": 11,
+   "lines": 251
+  },
+  {
+   "hash": "dc83adc",
+   "day": "2026-10-26",
+   "tx_hour": 11,
+   "sz_hour": 0,
+   "area": "documentation",
+   "subject": "README made short: a gameplay GIF (partner, Coffee at a locked door, a house opening) and three stills up top, how it plays, the levels table, develop; layout, everyday edits, status and key dates move to docs/GUIDE.md with the full gallery",
+   "files": 4,
+   "lines": 336
+  },
+  {
+   "hash": "73f89ac",
+   "day": "2026-10-26",
+   "tx_hour": 11,
+   "sz_hour": 0,
+   "area": "documentation",
+   "subject": "README: drop the row of stills under the demo; the ring screenshot leaves the repo",
+   "files": 3,
+   "lines": 7
+  },
+  {
+   "hash": "b321a6b",
+   "day": "2026-10-26",
+   "tx_hour": 12,
+   "sz_hour": 1,
+   "area": "documentation",
+   "subject": "README with a look: a banner SVG drawn from the sprite data (scripts/banner.ts, npm run banner), navy-and-gold badges, roof-colour markers on the houses table, the ring kept unwritten; GUIDE notes the banner script",
+   "files": 5,
+   "lines": 209
+  },
+  {
+   "hash": "3fdda67",
+   "day": "2026-10-26",
+   "tx_hour": 12,
+   "sz_hour": 1,
+   "area": "town",
+   "subject": "Every roof carries its level number on a small sign (3×5 pixel digits drawn in code), and the floating name plate reads '4 · Puzzle'; town screenshot and demo GIF re-recorded; docs updated",
+   "files": 7,
+   "lines": 47
+  },
+  {
+   "hash": "9719254",
+   "day": "2026-10-26",
+   "tx_hour": 12,
+   "sz_hour": 1,
+   "area": "town",
+   "subject": "Town sounds and a living pond: footfall per step, thud when blocked, a blip when the talk box opens, two notes when a door opens, all synthesised with the Web Audio API (sound.ts) and switched off with a footer button remembered as yi.sound; the pond's highlights drift over three frames and the fountain glints (still under reduced motion); engine gains onStep, onBlocked and water frames; docs and spec updated",
+   "files": 8,
+   "lines": 132
+  },
+  {
+   "hash": "2aedba9",
+   "day": "2026-10-26",
+   "tx_hour": 12,
+   "sz_hour": 1,
+   "area": "town",
+   "subject": "Cats walk and houses open with an iris: each cat's last post is remembered per player, so after a door opens the cat starts where it was and walks the shortest free path to its new post (waiting if a tile is taken); going into a house closes a circle on the player and coming back opens it, skipped under reduced motion; findPath factored out of walkTo and tested; docs updated",
+   "files": 7,
+   "lines": 211
+  },
+  {
+   "hash": "405b6de",
+   "day": "2026-10-26",
+   "tx_hour": 12,
+   "sz_hour": 1,
+   "area": "town",
+   "subject": "Cat walks made robust: the cats' spots are saved when the page goes away (teardown or pagehide) with their actual positions, not at render, so a re-render never makes a cat jump; a walking NPC blocked by another NPC re-routes round it instead of waiting forever (Coffee used to stall behind Duoduo on the bottom path)",
+   "files": 2,
+   "lines": 21
+  },
+  {
+   "hash": "3195ce2",
+   "day": "2026-10-26",
+   "tx_hour": 12,
+   "sz_hour": 1,
+   "area": "documentation",
+   "subject": "Domain: chenjingyi.love. public/CNAME carries it; DEPLOY.md gains the DNS records (GitHub Pages A/AAAA on the apex, www CNAME), the GitHub Pages steps and the Cloudflare variant, and its status reflects the site being offline; README and GUIDE point at the domain",
+   "files": 4,
+   "lines": 75
+  },
+  {
+   "hash": "42194cd",
+   "day": "2026-10-26",
+   "tx_hour": 12,
+   "sz_hour": 1,
+   "area": "documentation",
+   "subject": "The domain is jingyifan.love, bought at Cloudflare Registrar: CNAME, DEPLOY.md (DNS now lives in the Cloudflare dashboard, records DNS-only until the certificate is issued), README and GUIDE updated",
+   "files": 4,
+   "lines": 41
+  },
+  {
+   "hash": "a4eb7f6",
+   "day": "2026-10-26",
+   "tx_hour": 13,
+   "sz_hour": 2,
+   "area": "town",
+   "subject": "Day and night in the town, following the player's own city (dawn and dusk warm, night navy, windows lit after five), and resting cats that now and then hop to a neighbouring tile and come back; daylight.ts with tests; docs and spec updated",
+   "files": 9,
+   "lines": 122
+  },
+  {
+   "hash": "45199e2",
+   "day": "2026-10-26",
+   "tx_hour": 13,
+   "sz_hour": 2,
+   "area": "documentation",
+   "subject": "DEPLOY.md: going live on jingyifan.love (repository public, custom domain set on Pages, HTTPS pending)",
+   "files": 1,
+   "lines": 14
+  },
+  {
+   "hash": "733d7a2",
+   "day": "2026-10-26",
+   "tx_hour": 13,
+   "sz_hour": 2,
+   "area": "documentation",
+   "subject": "Live at https://jingyifan.love/: HTTPS enforced, docs say so",
+   "files": 3,
+   "lines": 10
+  },
+  {
+   "hash": "d48537b",
+   "day": "2026-10-26",
+   "tx_hour": 13,
+   "sz_hour": 2,
+   "area": "documentation",
+   "subject": "DEPLOY.md: the repository is private again and Pages keeps serving jingyifan.love; workflow comment no longer claims Pages needs a public repository",
+   "files": 2,
+   "lines": 11
+  },
+  {
+   "hash": "aa65913",
+   "day": "2026-10-26",
+   "tx_hour": 13,
+   "sz_hour": 2,
+   "area": "documentation",
+   "subject": "Town: a one-time welcome line with the controls on the first visit (keyboard or touch wording, remembered as yi.world.intro); DEPLOY.md gets a real-phone checklist for before the link is sent; docs updated",
+   "files": 6,
+   "lines": 51
+  },
+  {
+   "hash": "3e4498b",
+   "day": "2026-10-26",
+   "tx_hour": 13,
+   "sz_hour": 2,
+   "area": "town",
+   "subject": "The page behind the town is the town's own meadow: grass tiled from the game's pixels on the town and the player picker (meadow.ts, body.world-sky), darkened with the same evening wash; the heading sits on a cream sign with a navy-and-gold border, hints and footer on talk-box-coloured pills; level pages keep the paper look",
+   "files": 10,
+   "lines": 85
+  },
+  {
+   "hash": "0ebbae2",
+   "day": "2026-10-26",
+   "tx_hour": 13,
+   "sz_hour": 2,
+   "area": "town",
+   "subject": "The player picker's heading sits on the same cream sign as the town's (.sign in base.css), readable on the meadow at every width",
+   "files": 5,
+   "lines": 22
+  },
+  {
+   "hash": "ebce44e",
+   "day": "2026-10-26",
+   "tx_hour": 13,
+   "sz_hour": 2,
+   "area": "town",
+   "subject": "The whole site stands on the town's meadow: startMeadow() from main.ts puts the pixel grass and the time-of-day wash under every page; every page heading is a cream sign (.sign), the card/line/shadow/radius tokens turn cream, navy and gold, the map's header and the gate's heading get signs, and words with no panel of their own (time difference, captions, status lines, scores, footers) sit on talk-box strips; ghost buttons go cream",
+   "files": 21,
+   "lines": 138
+  },
+  {
+   "hash": "11bc577",
+   "day": "2026-10-26",
+   "tx_hour": 13,
+   "sz_hour": 2,
+   "area": "town",
+   "subject": "v1.1.0: progress codes. #/sync shows this phone's code for the current player (player letter + cleared bitmask in base 36 + check character, e.g. J7A) with copy-link, copy-code and share, and takes the other's code or link; a link #/sync?c=... imports on open, surviving the gate and the player picker; merging is a union (mergeProgress). The town's footer links there and the partner offers 'Bring their progress'. Router accepts a query in the hash; the picker keeps the requested address. Tests for codes; CHANGELOG started; docs updated",
+   "files": 15,
+   "lines": 303
+  },
+  {
+   "hash": "89c53fb",
+   "day": "2026-10-26",
+   "tx_hour": 13,
+   "sz_hour": 2,
+   "area": "core",
+   "subject": "Sync page: the footer link sits on a strip like the others",
+   "files": 1,
+   "lines": 3
+  },
+  {
+   "hash": "c67a43e",
+   "day": "2026-10-26",
+   "tx_hour": 14,
+   "sz_hour": 3,
+   "area": "town",
+   "subject": "v1.2.0: A Day in College Station. A second walkable map (#/cs) of Yifan's day: seven stops in order (home at 2250 Dartmouth St, bus stop, office, lunch, library, the basketball court, grocery) with hours and stories; the sign says where he is right now by the College Station clock, the strip lights the current stop, and for Jingyi his sprite stands at that stop and walks on when the hour changes. The engine, tile painters and town helpers now take any TownMap (Yi Town stays the default); road and court tiles; a building may carry its own sign number; keyboard/tap/d-pad controls shared in controls.ts. A signpost in the town square and a footer link lead there. Tests for the map and the schedule; spec and docs",
+   "files": 21,
+   "lines": 716
+  },
+  {
+   "hash": "cb1e0a2",
+   "day": "2026-10-26",
+   "tx_hour": 16,
+   "sz_hour": 5,
+   "area": "core",
+   "subject": "Clean paths instead of #/ routes",
+   "files": 35,
+   "lines": 227
+  },
+  {
+   "hash": "18b5238",
+   "day": "2026-10-26",
+   "tx_hour": 16,
+   "sz_hour": 5,
+   "area": "core",
+   "subject": "Levels open only through their doors",
+   "files": 22,
+   "lines": 141
+  },
+  {
+   "hash": "8c44fbe",
+   "day": "2026-10-26",
+   "tx_hour": 16,
+   "sz_hour": 5,
+   "area": "levels",
+   "subject": "Puzzle: portraits of the other one",
+   "files": 20,
+   "lines": 107
+  },
+  {
+   "hash": "8c7055e",
+   "day": "2026-10-26",
+   "tx_hour": 16,
+   "sz_hour": 5,
+   "area": "build",
+   "subject": "Pixel icon drawn from the sprites",
+   "files": 10,
+   "lines": 82
+  },
+  {
+   "hash": "27313e8",
+   "day": "2026-10-26",
+   "tx_hour": 16,
+   "sz_hour": 5,
+   "area": "town",
+   "subject": "A day of Jingyi's in Shenzhen",
+   "files": 20,
+   "lines": 439
+  },
+  {
+   "hash": "4cd7617",
+   "day": "2026-10-26",
+   "tx_hour": 16,
+   "sz_hour": 5,
+   "area": "levels",
+   "subject": "Jukebox and a mailbox of voice notes",
+   "files": 21,
+   "lines": 236
+  },
+  {
+   "hash": "1960404",
+   "day": "2026-10-26",
+   "tx_hour": 16,
+   "sz_hour": 5,
+   "area": "dictionary",
+   "subject": "Days corrected: both drive; Dr. Zou's office, gyms, pool, golf; the Shenzhen Bay line",
+   "files": 6,
+   "lines": 111
+  },
+  {
+   "hash": "4921fa8",
+   "day": "2026-10-26",
+   "tx_hour": 16,
+   "sz_hour": 5,
+   "area": "documentation",
+   "subject": "Ring reveal: the stage's rise animation no longer lifts it above the veil",
+   "files": 2,
+   "lines": 6
+  },
+  {
+   "hash": "350b5ef",
+   "day": "2026-10-26",
+   "tx_hour": 17,
+   "sz_hour": 6,
+   "area": "documentation",
+   "subject": "Check-up: review fixes across router, town, cleared card, ring, days, PWA and docs",
+   "files": 34,
+   "lines": 167
+  },
+  {
+   "hash": "1c57002",
+   "day": "2026-10-26",
+   "tx_hour": 19,
+   "sz_hour": 8,
+   "area": "levels",
+   "subject": "Level 8, Us in Old Verse: five love poems to put back character by character; the ring is the ninth house",
+   "files": 16,
+   "lines": 345
+  },
+  {
+   "hash": "7d2c659",
+   "day": "2026-10-26",
+   "tx_hour": 20,
+   "sz_hour": 9,
+   "area": "levels",
+   "subject": "Gomoku is three win-in-one endgames; Pictionary becomes Our Songs (listen, pick the title); jukebox plays the same six files",
+   "files": 39,
+   "lines": 1777
+  },
+  {
+   "hash": "dbe8a5f",
+   "day": "2026-10-26",
+   "tx_hour": 20,
+   "sz_hour": 9,
+   "area": "levels",
+   "subject": "Songs: singers for 天下第一好 (李小眼) and 直到你降临 (阿肆)",
+   "files": 1,
+   "lines": 4
+  },
+  {
+   "hash": "6e5a233",
+   "day": "2026-10-26",
+   "tx_hour": 20,
+   "sz_hour": 9,
+   "area": "levels",
+   "subject": "Our Songs: the official QQ Music player under masks that hide the title; jukebox hidden on that page",
+   "files": 7,
+   "lines": 74
+  },
+  {
+   "hash": "0b2181f",
+   "day": "2026-10-26",
+   "tx_hour": 20,
+   "sz_hour": 9,
+   "area": "levels",
+   "subject": "Our Songs: YouTube as a second official source with a masked player; per-player default and a switch",
+   "files": 7,
+   "lines": 91
+  },
+  {
+   "hash": "5c92b9d",
+   "day": "2026-10-26",
+   "tx_hour": 20,
+   "sz_hour": 9,
+   "area": "levels",
+   "subject": "Level 7 is Libra and Scorpius: join the stars of both our signs at their real places; astronomy library dropped",
+   "files": 15,
+   "lines": 508
+  },
+  {
+   "hash": "7bb9072",
+   "day": "2026-10-26",
+   "tx_hour": 21,
+   "sz_hour": 10,
+   "area": "levels",
+   "subject": "Love Map: six places with street views to name before each heart appears; Commons photos with credits",
+   "files": 16,
+   "lines": 207
+  },
+  {
+   "hash": "30c7afe",
+   "day": "2026-10-26",
+   "tx_hour": 21,
+   "sz_hour": 10,
+   "area": "levels",
+   "subject": "Level 1: the vow of being each other's again, then the line said out loud (speech recognition, typed fallback)",
+   "files": 11,
+   "lines": 229
+  },
+  {
+   "hash": "31c2b12",
+   "day": "2026-10-26",
+   "tx_hour": 21,
+   "sz_hour": 10,
+   "area": "levels",
+   "subject": "Gomoku: ten positions whose gold stones build a heart",
+   "files": 10,
+   "lines": 200
+  },
+  {
+   "hash": "39bd816",
+   "day": "2026-10-26",
+   "tx_hour": 21,
+   "sz_hour": 10,
+   "area": "levels",
+   "subject": "Levels 3 and 4: Tattoo (handwrite and ink a tattoo for the other one) and Moments with the portrait puzzle inside it",
+   "files": 23,
+   "lines": 438
+  },
+  {
+   "hash": "c4c94c8",
+   "day": "2026-10-26",
+   "tx_hour": 21,
+   "sz_hour": 10,
+   "area": "documentation",
+   "subject": "Level 1: typing the line offered beside the microphone",
+   "files": 5,
+   "lines": 11
+  },
+  {
+   "hash": "48c643f",
+   "day": "2026-10-26",
+   "tx_hour": 22,
+   "sz_hour": 11,
+   "area": "levels",
+   "subject": "Check-up: per-player map hearts, songs answered set, gomoku stray stone, jukebox pause, late speech result, 320px players, tattoo export",
+   "files": 16,
+   "lines": 170
+  },
+  {
+   "hash": "7be9dc5",
+   "day": "2026-10-27",
+   "tx_hour": 0,
+   "sz_hour": 13,
+   "area": "documentation",
+   "subject": "Rename repository to yi-town; app title Yi Town; test badge 113",
+   "files": 7,
+   "lines": 24
+  },
+  {
+   "hash": "4af0264",
+   "day": "2026-10-27",
+   "tx_hour": 10,
+   "sz_hour": 23,
+   "area": "levels",
+   "subject": "Gomoku heart readable and shown before the card; Wedding March under the ring reveal",
+   "files": 6,
+   "lines": 72
+  },
+  {
+   "hash": "7208e49",
+   "day": "2026-10-27",
+   "tx_hour": 10,
+   "sz_hour": 23,
+   "area": "documentation",
+   "subject": "Changelog 1.12.4",
+   "files": 1,
+   "lines": 7
+  },
+  {
+   "hash": "fae0011",
+   "day": "2026-10-27",
+   "tx_hour": 10,
+   "sz_hour": 23,
+   "area": "town",
+   "subject": "Rayford, the town's guide",
+   "files": 13,
+   "lines": 326
+  },
+  {
+   "hash": "44bbefe",
+   "day": "2026-10-27",
+   "tx_hour": 18,
+   "sz_hour": 7,
+   "area": "core",
+   "subject": "Town moves to town.jingyifan.love; saves hand off from the old address",
+   "files": 8,
+   "lines": 117
+  },
+  {
+   "hash": "16c9c70",
+   "day": "2026-10-27",
+   "tx_hour": 18,
+   "sz_hour": 7,
+   "area": "core",
+   "subject": "Handoff only from the front page, with a size cap",
+   "files": 5,
+   "lines": 37
+  },
+  {
+   "hash": "40dd73d",
+   "day": "2026-10-27",
+   "tx_hour": 18,
+   "sz_hour": 7,
+   "area": "core",
+   "subject": "Revert \"Handoff only from the front page, with a size cap\"",
+   "files": 5,
+   "lines": 37
+  },
+  {
+   "hash": "4594103",
+   "day": "2026-10-27",
+   "tx_hour": 18,
+   "sz_hour": 7,
+   "area": "core",
+   "subject": "Revert \"Town moves to town.jingyifan.love; saves hand off from the old address\"",
+   "files": 8,
+   "lines": 117
+  },
+  {
+   "hash": "8184e7b",
+   "day": "2026-10-27",
+   "tx_hour": 18,
+   "sz_hour": 7,
+   "area": "later products",
+   "subject": "Dashboard at the site root; the town moves to /town",
+   "files": 19,
+   "lines": 174
+  },
+  {
+   "hash": "46b2304",
+   "day": "2026-10-28",
+   "tx_hour": 18,
+   "sz_hour": 7,
+   "area": "ceremonies",
+   "subject": "Birthday prologue, wedding finale, and Rayford keeps the ring a secret",
+   "files": 22,
+   "lines": 1740
+  },
+  {
+   "hash": "b78aa02",
+   "day": "2026-10-28",
+   "tx_hour": 19,
+   "sz_hour": 8,
+   "area": "town",
+   "subject": "The baker is Yifan, not 小日; a hole in time by house 9 leads to the wedding",
+   "files": 8,
+   "lines": 88
+  },
+  {
+   "hash": "ccabd31",
+   "day": "2026-10-28",
+   "tx_hour": 19,
+   "sz_hour": 8,
+   "area": "ceremonies",
+   "subject": "Review pass: secrecy, sync check digit, phones, cutscene edges, docs",
+   "files": 37,
+   "lines": 425
+  },
+  {
+   "hash": "4b14601",
+   "day": "2026-10-28",
+   "tx_hour": 19,
+   "sz_hour": 8,
+   "area": "town",
+   "subject": "Town choices in a row under the portrait on phones; ring view buttons never wrap",
+   "files": 2,
+   "lines": 8
+  },
+  {
+   "hash": "4d68fe4",
+   "day": "2026-10-28",
+   "tx_hour": 19,
+   "sz_hour": 8,
+   "area": "build",
+   "subject": "npm run notes: the mailbox list is generated from the files in voice/notes",
+   "files": 5,
+   "lines": 61
+  },
+  {
+   "hash": "890fd52",
+   "day": "2026-10-28",
+   "tx_hour": 20,
+   "sz_hour": 9,
+   "area": "build",
+   "subject": "scripts/record-note.py: record a mailbox note from the Mac's microphone",
+   "files": 2,
+   "lines": 42
+  },
+  {
+   "hash": "a989e80",
+   "day": "2026-10-28",
+   "tx_hour": 20,
+   "sz_hour": 9,
+   "area": "levels",
+   "subject": "First voice note in the mailbox: Yifan, 2026-10-28",
+   "files": 2,
+   "lines": 2
+  },
+  {
+   "hash": "2bc3d07",
+   "day": "2026-10-28",
+   "tx_hour": 20,
+   "sz_hour": 9,
+   "area": "levels",
+   "subject": "Ring level is cleared by the try-on photo, not by the reveal",
+   "files": 4,
+   "lines": 33
+  },
+  {
+   "hash": "4086a16",
+   "day": "2026-10-28",
+   "tx_hour": 20,
+   "sz_hour": 9,
+   "area": "levels",
+   "subject": "Jukebox plays our songs through the YouTube player (no hosted files)",
+   "files": 12,
+   "lines": 259
+  },
+  {
+   "hash": "982a9a7",
+   "day": "2026-10-28",
+   "tx_hour": 20,
+   "sz_hour": 9,
+   "area": "levels",
+   "subject": "Epilogue gets its own letter; dashboard shows only this player; taller town on phones; small fixes",
+   "files": 22,
+   "lines": 351
+  },
+  {
+   "hash": "c6a9b54",
+   "day": "2026-10-28",
+   "tx_hour": 20,
+   "sz_hour": 9,
+   "area": "documentation",
+   "subject": "Changelog 1.17.0",
+   "files": 3,
+   "lines": 21
+  },
+  {
+   "hash": "55440ae",
+   "day": "2026-10-28",
+   "tx_hour": 20,
+   "sz_hour": 9,
+   "area": "documentation",
+   "subject": "GUIDE status: where we stopped on 2026-10-28 and what is next",
+   "files": 1,
+   "lines": 24
+  },
+  {
+   "hash": "17162fc",
+   "day": "2026-10-29",
+   "tx_hour": 9,
+   "sz_hour": 22,
+   "area": "paper",
+   "subject": "Paper: A Town for Two (two-column LaTeX, figures from the game)",
+   "files": 47,
+   "lines": 1289
+  },
+  {
+   "hash": "56b6654",
+   "day": "2026-10-29",
+   "tx_hour": 9,
+   "sz_hour": 22,
+   "area": "paper",
+   "subject": "Paper: title Love at First Sprite; affiliations reduced to Yi Town",
+   "files": 2,
+   "lines": 19
+  },
+  {
+   "hash": "5ae703d",
+   "day": "2026-10-29",
+   "tx_hour": 9,
+   "sz_hour": 22,
+   "area": "paper",
+   "subject": "paper/: the paper and the Chinese report in their own top-level folder",
+   "files": 53,
+   "lines": 638
+  },
+  {
+   "hash": "18c2fba",
+   "day": "2026-10-29",
+   "tx_hour": 9,
+   "sz_hour": 22,
+   "area": "paper",
+   "subject": "paper: corresponding email; references re-verified",
+   "files": 5,
+   "lines": 55
+  },
+  {
+   "hash": "110c38d",
+   "day": "2026-10-29",
+   "tx_hour": 9,
+   "sz_hour": 22,
+   "area": "paper",
+   "subject": "paper: retitled MERIDIAN (acronym title); corresponding email at jingyifan.love",
+   "files": 6,
+   "lines": 31
+  },
+  {
+   "hash": "6c12577",
+   "day": "2026-10-29",
+   "tx_hour": 9,
+   "sz_hour": 22,
+   "area": "paper",
+   "subject": "paper/arxiv: privacy-trimmed arXiv version, upload tarball and checklist",
+   "files": 43,
+   "lines": 1678
+  },
+  {
+   "hash": "75a66c2",
+   "day": "2026-10-29",
+   "tx_hour": 9,
+   "sz_hour": 22,
+   "area": "paper",
+   "subject": "paper: red MERIDIAN title with a heart; full revision; GeoLocator; AI-use declaration",
+   "files": 14,
+   "lines": 344
+  },
+  {
+   "hash": "94ce914",
+   "day": "2026-10-29",
+   "tx_hour": 9,
+   "sz_hour": 22,
+   "area": "paper",
+   "subject": "paper: jingyi@jingyifan.love; source link in the abstract; code and data availability",
+   "files": 8,
+   "lines": 55
+  },
+  {
+   "hash": "dd95a4b",
+   "day": "2026-10-29",
+   "tx_hour": 10,
+   "sz_hour": 23,
+   "area": "paper",
+   "subject": "paper: revise MERIDIAN claims, methods and arXiv draft after academic review",
+   "files": 57,
+   "lines": 4821
+  },
+  {
+   "hash": "a2ce547",
+   "day": "2026-10-29",
+   "tx_hour": 10,
+   "sz_hour": 23,
+   "area": "paper",
+   "subject": "paper: final figure and equation pass on the reviewed manuscript",
+   "files": 53,
+   "lines": 722
+  },
+  {
+   "hash": "53b4182",
+   "day": "2026-10-30",
+   "tx_hour": 1,
+   "sz_hour": 14,
+   "area": "levels",
+   "subject": "birthday letter: the handwritten card and its words; LICENSE for going public",
+   "files": 10,
+   "lines": 122
+  },
+  {
+   "hash": "7ad8331",
+   "day": "2026-10-30",
+   "tx_hour": 1,
+   "sz_hour": 14,
+   "area": "ceremonies",
+   "subject": "last letter: to be continued",
+   "files": 4,
+   "lines": 27
+  },
+  {
+   "hash": "bb993b0",
+   "day": "2026-10-30",
+   "tx_hour": 1,
+   "sz_hour": 14,
+   "area": "documentation",
+   "subject": "docs: the repository is public since 2026-10-30",
+   "files": 1,
+   "lines": 7
+  },
+  {
+   "hash": "00453cc",
+   "day": "2026-10-30",
+   "tx_hour": 2,
+   "sz_hour": 15,
+   "area": "town",
+   "subject": "after the ring, one player is enough; README keeps the prologue and finale quiet",
+   "files": 11,
+   "lines": 77
+  },
+  {
+   "hash": "923a22b",
+   "day": "2026-10-30",
+   "tx_hour": 2,
+   "sz_hour": 15,
+   "area": "documentation",
+   "subject": "docs: link the YouTube rehearsal run (youtu.be/C0-oPjvNzZk)",
+   "files": 3,
+   "lines": 8
+  },
+  {
+   "hash": "de60236",
+   "day": "2026-10-30",
+   "tx_hour": 9,
+   "sz_hour": 22,
+   "area": "paper",
+   "subject": "paper: final manuscript; repository public, both authors approved; plain prose",
+   "files": 10,
+   "lines": 531
+  },
+  {
+   "hash": "97b245b",
+   "day": "2026-10-30",
+   "tx_hour": 9,
+   "sz_hour": 22,
+   "area": "paper",
+   "subject": "paper/arxiv: zip of the upload archive alongside the tarball",
+   "files": 1,
+   "lines": 0
+  },
+  {
+   "hash": "8b77533",
+   "day": "2026-10-30",
+   "tx_hour": 9,
+   "sz_hour": 22,
+   "area": "paper",
+   "subject": "paper: submitted to arXiv (submit/8305865, cs.HC cs.CY, CC BY 4.0)",
+   "files": 3,
+   "lines": 6
+  },
+  {
+   "hash": "d007e17",
+   "day": "2026-11-01",
+   "tx_hour": 23,
+   "sz_hour": 13,
+   "area": "paper",
+   "subject": "Record MERIDIAN arXiv identifier 2610.41776 and add BibTeX",
+   "files": 3,
+   "lines": 18
+  },
+  {
+   "hash": "397db28",
+   "day": "2026-11-04",
+   "tx_hour": 12,
+   "sz_hour": 2,
+   "area": "later products",
+   "subject": "Add the infirmary: a house in the town and a card on the dashboard for the bad days",
+   "files": 20,
+   "lines": 738
+  },
+  {
+   "hash": "73e54bc",
+   "day": "2026-11-04",
+   "tx_hour": 13,
+   "sz_hour": 3,
+   "area": "later products",
+   "subject": "Write Jingyi's side of the infirmary: four letters and eighteen notes for Yifan",
+   "files": 5,
+   "lines": 133
+  },
+  {
+   "hash": "09b138b",
+   "day": "2026-11-04",
+   "tx_hour": 13,
+   "sz_hour": 3,
+   "area": "later products",
+   "subject": "Dashboard: mark the infirmary card as always open, no level needed",
+   "files": 3,
+   "lines": 7
+  },
+  {
+   "hash": "6109c96",
+   "day": "2026-11-04",
+   "tx_hour": 14,
+   "sz_hour": 4,
+   "area": "later products",
+   "subject": "Infirmary round two: the doctor's clock, a line to send on leaving, Rayford leads there, a recorder; offered updates; deploy retries",
+   "files": 18,
+   "lines": 210
+  },
+  {
+   "hash": "d9de84b",
+   "day": "2026-11-08",
+   "tx_hour": 10,
+   "sz_hour": 0,
+   "area": "later products",
+   "subject": "See You in New York: her real ticket (CX830 / CX831), a third dashboard card, boarding passes, the day-by-day itinerary to fill with words and photos",
+   "files": 22,
+   "lines": 606
+  },
+  {
+   "hash": "dc62d23",
+   "day": "2026-11-21",
+   "tx_hour": 9,
+   "sz_hour": 23,
+   "area": "later products",
+   "subject": "Infirmary: Yifan's own letter for missing (the Gwen letter)",
+   "files": 1,
+   "lines": 20
+  },
+  {
+   "hash": "5bea274",
+   "day": "2026-11-22",
+   "tx_hour": 18,
+   "sz_hour": 8,
+   "area": "later products",
+   "subject": "Dashboard: a MotionMirror card, Rayford's jump shot and Jingyi's badminton, leading out to its site",
+   "files": 5,
+   "lines": 25
+  },
+  {
+   "hash": "6ae9091",
+   "day": "2026-11-23",
+   "tx_hour": 23,
+   "sz_hour": 13,
+   "area": "documentation",
+   "subject": "Ask: page logic, size budget and history",
+   "files": 5,
+   "lines": 550
+  },
+  {
+   "hash": "cd02088",
+   "day": "2026-11-24",
+   "tx_hour": 0,
+   "sz_hour": 14,
+   "area": "later products",
+   "subject": "Ask: the Worker that sends the email",
+   "files": 7,
+   "lines": 330
+  },
+  {
+   "hash": "ea2c088",
+   "day": "2026-11-24",
+   "tx_hour": 0,
+   "sz_hour": 14,
+   "area": "later products",
+   "subject": "Ask: the page, the composer and the dashboard card",
+   "files": 10,
+   "lines": 443
+  },
+  {
+   "hash": "94a400a",
+   "day": "2026-11-24",
+   "tx_hour": 0,
+   "sz_hour": 14,
+   "area": "documentation",
+   "subject": "Ask Yifan (1.22.0): docs and release",
+   "files": 5,
+   "lines": 50
+  },
+  {
+   "hash": "0cadbaf",
+   "day": "2026-11-24",
+   "tx_hour": 0,
+   "sz_hour": 14,
+   "area": "documentation",
+   "subject": "Ask: where it stands and what is left (review findings, Worker deploy)",
+   "files": 2,
+   "lines": 40
+  },
+  {
+   "hash": "fc00f86",
+   "day": "2026-11-24",
+   "tx_hour": 1,
+   "sz_hour": 15,
+   "area": "later products",
+   "subject": "Ask (1.22.1): the review findings; the page's state moves to session.ts",
+   "files": 16,
+   "lines": 680
+  },
+  {
+   "hash": "4db48e9",
+   "day": "2026-11-24",
+   "tx_hour": 1,
+   "sz_hour": 15,
+   "area": "dictionary",
+   "subject": "Ask: the card and the page are 找小杨 in Chinese",
+   "files": 2,
+   "lines": 5
+  },
+  {
+   "hash": "383c8f9",
+   "day": "2026-11-24",
+   "tx_hour": 1,
+   "sz_hour": 15,
+   "area": "later products",
+   "subject": "Ask Worker: a send with no player picked is named 静仪 (M7)",
+   "files": 4,
+   "lines": 26
+  },
+  {
+   "hash": "2f27a19",
+   "day": "2026-11-24",
+   "tx_hour": 2,
+   "sz_hour": 16,
+   "area": "documentation",
+   "subject": "Ask: the Worker is deployed and sends; what was verified and what is left",
+   "files": 3,
+   "lines": 11
+  },
+  {
+   "hash": "fc593ec",
+   "day": "2026-11-24",
+   "tx_hour": 23,
+   "sz_hour": 13,
+   "area": "later products",
+   "subject": "Mail flow: fetch Ask requests, sort them with a local model, answer with Claude, send back",
+   "files": 12,
+   "lines": 592
+  },
+  {
+   "hash": "ec482bc",
+   "day": "2026-11-24",
+   "tx_hour": 23,
+   "sz_hour": 13,
+   "area": "documentation",
+   "subject": "README and docs for 1.23.0: the dashboard's five products, the path from her message to his answer",
+   "files": 8,
+   "lines": 218
+  },
+  {
+   "hash": "c1303f4",
+   "day": "2026-11-24",
+   "tx_hour": 23,
+   "sz_hour": 13,
+   "area": "later products",
+   "subject": "The front door takes one password; the mail flow's model gets fewer tools (1.24.0)",
+   "files": 15,
+   "lines": 180
+  },
+  {
+   "hash": "beee48a",
+   "day": "2026-11-24",
+   "tx_hour": 23,
+   "sz_hour": 13,
+   "area": "later products",
+   "subject": "Mail flow: the model works in the request's folder; rule files and the build script must be locked",
+   "files": 4,
+   "lines": 91
+  },
+  {
+   "hash": "b7bc559",
+   "day": "2026-11-24",
+   "tx_hour": 23,
+   "sz_hour": 13,
+   "area": "paper",
+   "subject": "paper: version 2 of MERIDIAN (24 November 2026)",
+   "files": 24,
+   "lines": 2006
+  },
+  {
+   "hash": "db01ef0",
+   "day": "2026-11-24",
+   "tx_hour": 23,
+   "sz_hour": 13,
+   "area": "later products",
+   "subject": "Mail flow: the model sees one folder and nothing else; fail closed without locked rules",
+   "files": 3,
+   "lines": 63
+  },
+  {
+   "hash": "a316e3b",
+   "day": "2026-11-24",
+   "tx_hour": 23,
+   "sz_hour": 13,
+   "area": "later products",
+   "subject": "Mail flow: folder names are safe for permission rules; copied rules are locked during a run",
+   "files": 2,
+   "lines": 30
+  },
+  {
+   "hash": "fc11108",
+   "day": "2026-11-24",
+   "tx_hour": 23,
+   "sz_hour": 13,
+   "area": "later products",
+   "subject": "Mail flow: unlocking the rule copies does not follow links",
+   "files": 1,
+   "lines": 16
+  },
+  {
+   "hash": "0f0ba8f",
+   "day": "2026-11-24",
+   "tx_hour": 23,
+   "sz_hour": 13,
+   "area": "paper",
+   "subject": "paper: a versions folder, with v1 and v2 fixed as PDF and arXiv source",
+   "files": 8,
+   "lines": 71
+  },
+  {
+   "hash": "d73c696",
+   "day": "2026-11-24",
+   "tx_hour": 23,
+   "sz_hour": 13,
+   "area": "paper",
+   "subject": "paper v2: the dashboard and everything on it, and how the site changes while in use",
+   "files": 14,
+   "lines": 321
+  },
+  {
+   "hash": "1ebcbd9",
+   "day": "2026-11-24",
+   "tx_hour": 23,
+   "sz_hour": 13,
+   "area": "paper",
+   "subject": "paper v2: a technical section for every system on the site",
+   "files": 16,
+   "lines": 1845
+  },
+  {
+   "hash": "c986714",
+   "day": "2026-11-25",
+   "tx_hour": 0,
+   "sz_hour": 14,
+   "area": "paper",
+   "subject": "paper v2: eleven new figures; every reference checked against a primary record",
+   "files": 26,
+   "lines": 599
+  },
+  {
+   "hash": "d5af83e",
+   "day": "2026-11-25",
+   "tx_hour": 0,
+   "sz_hour": 14,
+   "area": "later products",
+   "subject": "Our Album: photos read by a vision model, found by words and days, and a travel map",
+   "files": 23,
+   "lines": 1705
+  },
+  {
+   "hash": "8b20d9e",
+   "day": "2026-11-25",
+   "tx_hour": 0,
+   "sz_hour": 14,
+   "area": "later products",
+   "subject": "Album: keep the pictures in D1 shelves instead of R2",
+   "files": 14,
+   "lines": 306
+  },
+  {
+   "hash": "695bf62",
+   "day": "2026-11-25",
+   "tx_hour": 1,
+   "sz_hour": 15,
+   "area": "later products",
+   "subject": "Album: the site's password opens it, with a lock after ten wrong tries",
+   "files": 13,
+   "lines": 228
+  },
+  {
+   "hash": "e5bd36f",
+   "day": "2026-11-25",
+   "tx_hour": 1,
+   "sz_hour": 15,
+   "area": "later products",
+   "subject": "Album lock: count each try atomically before the password is checked",
+   "files": 4,
+   "lines": 54
+  },
+  {
+   "hash": "9193c20",
+   "day": "2026-11-25",
+   "tx_hour": 1,
+   "sz_hour": 15,
+   "area": "later products",
+   "subject": "Album: tags in Chinese characters, never pinyin",
+   "files": 1,
+   "lines": 5
+  }
+ ]
+}
