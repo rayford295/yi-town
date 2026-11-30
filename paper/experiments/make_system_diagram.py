@@ -117,7 +117,7 @@ T(430,446,420,20,'answer by email, <b>while he sleeps</b>',12.5,VIO,'center')
 E('her','his','endArrow=block;startArrow=block;endFill=1;startFill=1;endSize=6;startSize=6;html=1;dashed=1;dashPattern=7 5;strokeColor=%s;strokeWidth=2.2;rounded=0;edgeStyle=none;exitX=1;exitY=%.3f;entryX=0;entryY=%.3f;'%(NAVY,(530-196)/392,(530-196)/392))
 V(560,508,280,44,'','rounded=1;arcSize=30;fillColor=#FFFFFF;strokeColor=%s;strokeWidth=1.6;shadow=1;'%NAVY)
 IMG(570,512,36,36,ICON['hand']); T(610,510,150,40,'<b>progress code</b><br><font style="font-size:11.5px" color="%s">carried by hand</font>'%SOFT,13,INK,'left')
-V(764,516,66,28,'J7K','rounded=1;arcSize=20;fillColor=#1F2A37;strokeColor=none;fontColor=#FFDC64;fontStyle=1;fontSize=15;fontFamily=Courier New;')
+V(764,516,66,28,'J7L','rounded=1;arcSize=20;fillColor=#1F2A37;strokeColor=none;fontColor=#FFDC64;fontStyle=1;fontSize=15;fontFamily=Courier New;')
 badge(560,508,'E7')
 T(362,556,676,22,'3  Hand-carried progress: no account, no server, a union of two sets',12,NAVY,'center',True)
 # ---------- panel 4: whole artefact

@@ -436,7 +436,7 @@ def system():
     # hand-carried progress
     arrow([(L - 0.1, 0.72), (L + 0.12, 0.72), (Rr - 0.12, 0.72), (Rr + 0.1, 0.72)][1:3], color=GOLD, ls=(0, (4, 2.5)), both=True)
     ax.plot([L - 0.1, L + 0.12], [0.72, 0.72], color=GOLD, lw=0.9, ls=(0, (4, 2.5)), zorder=2)
-    ax.text((L + Rr) / 2 + 0.2, 0.72 + 0.075, "progress code, carried by hand:  J7K", fontsize=5.6, color=INK, ha="center")
+    ax.text((L + Rr) / 2 + 0.2, 0.72 + 0.075, "progress code, carried by hand:  J7L", fontsize=5.6, color=INK, ha="center")
     badge((L + Rr) / 2 - 0.92, 0.72 + 0.075, "E7")
 
     # what is checked against the whole
