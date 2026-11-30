@@ -31,6 +31,10 @@
 \definecolor{merred}{HTML}{D7102F}
 \definecolor{jpurple}{HTML}{7B4FD8}
 \definecolor{ygreen}{HTML}{3E9A4E}
+% Neutral ink, paper and accent for the diagrams, matching the plotted figures.
+\definecolor{dink}{HTML}{2B2A27}
+\definecolor{dpaper}{HTML}{F6F5F1}
+\definecolor{dred}{HTML}{E34948}
 
 % A heart drawn in TikZ, so it prints in any PDF viewer (no emoji font needed).
 \newsavebox{\heartbox}
@@ -425,8 +429,18 @@ research questions.
   \item[RQ3] \emph{Delegation.} Does the machinery that answers in the designer's place stay
   within its bounds? (E11, E12)
 \end{description}
-Each experiment is derived from a commitment, so each can fail a stated claim. None uses data
-from the recipient: where requests are needed we composed 120 synthetic ones, and the
+Each experiment is derived from a commitment, so each can fail a stated claim. We treat a
+promise $k$ as a predicate $\pi_k(A, x)$ on the shipped artefact $A$ and a condition $x$ from a
+set $X_k$ that the experiment enumerates or samples: a network profile, a damaged code, a
+request. An experiment reports the pass rate
+\begin{equation}\label{eq:pass}
+  r_k = \frac{\big|\{\, x \in X_k : \pi_k(A, x) \,\}\big|}{|X_k|}
+\end{equation}
+and the conditions that fail. The promise \emph{holds} when $r_k = 1$, holds \emph{partly} when
+the failures are confined to a subset of $X_k$ that we can name, and \emph{fails} otherwise.
+Where two models label the same items we report Cohen's
+$\kappa = (p_o - p_e)/(1 - p_e)$, with $p_o$ the observed agreement and $p_e$ the agreement
+expected by chance. No $x$ comes from the recipient: where requests are needed we composed 120 synthetic ones, and the
 answering pipeline's private scope is replaced by a stand-in. Defects are reported as found and
 were not repaired, so the results describe the artefact she has.
 
@@ -492,8 +506,9 @@ music embed. The ring is also the heaviest page: 1.5\,MB and 10.6\,s on 3G on a 
 5.1\,s on a return visit. The level that carries the ending is the slowest and the most fragile
 page of the gift, and a player who clears eight levels on a train cannot open the ninth there.
 
-\emph{Legibility and touch.} Text contrast below 4.5:1 occurs on 19 of 21 pages in each
-language, on 207 elements in 42 audits (E4; Figure~\ref{fig:access} in the appendix). Much of it
+\emph{Legibility and touch.} Text of relative luminance $L_1$ on a background of luminance
+$L_2 \le L_1$ has the contrast ratio $(L_1 + 0.05)/(L_2 + 0.05)$, and WCAG level AA asks for at
+least 4.5. Text below that ratio occurs on 19 of 21 pages in each language, on 207 elements in 42 audits (E4; Figure~\ref{fig:access} in the appendix). Much of it
 is small secondary text in the town's cream-and-gold palette: the palette that makes the site a
 single world works against reading it. Of 992 touch targets, 106 (11\%) are under the 24-pixel
 AA minimum and 883 (89\%) under the 44-pixel recommendation; the Gomoku board alone has 232,
@@ -520,10 +535,23 @@ taller.
 \paragraph{Method.}
 Two rules carry the story between two phones and toward its ending. The first is that progress
 moves as a three- or four-character code that a person reads out or types, and that a mistyped
-code is refused. \emph{E7} takes all 1{,}024 valid codes, one for each of two players and 512
-sets of levels, and damages each in every possible way of five kinds: one character replaced,
-two neighbours swapped, a doubled character replaced, one character deleted, one inserted. This
-gives 331{,}530 damaged strings. Each is decoded under the shipped ISO~7064 check character,
+code is refused. A player $p$ who has cleared the set of levels
+$C_p \subseteq \{\ell_1, \dots, \ell_9\}$ carries
+\begin{equation}\label{eq:code-main}
+  \mathrm{code}(p, C_p) = \lambda_p \,\Vert\, \beta_{36}(m) \,\Vert\, \chi\big(\lambda_p \Vert \beta_{36}(m)\big),
+  \quad m = \sum_{\ell_i \in C_p} 2^{\,i-1},
+\end{equation}
+a player letter $\lambda_p$, the set as a number in base 36 and one check character $\chi$. The
+receiving phone merges by union, $C_p \leftarrow C_p \cup C'_p$. \emph{E7} takes all 1{,}024
+valid codes, one for each of two players and 512 sets, and damages each in every possible way
+of five kinds: one character replaced, two neighbours swapped, a doubled character replaced,
+one character deleted, one inserted. This gives 331{,}530 damaged strings. For a kind of error
+$\epsilon$ that turns a code $c$ into the strings $\epsilon(c)$, we measure the share accepted
+with another meaning,
+\begin{equation}\label{eq:undetected}
+  u_\epsilon = \frac{\big|\{\, (c, c') : c' \in \epsilon(c),\ \mathrm{dec}(c') \notin \{\bot, \mathrm{dec}(c)\} \,\}\big|}{\sum_{c} |\epsilon(c)|},
+\end{equation}
+where $\mathrm{dec}$ returns $\bot$ for a string it refuses. Each string is decoded under the shipped ISO~7064 check character,
 under a weighted-sum check of the kind the source says an earlier version used, and with no
 check character. The second rule is that nothing shown before the last level gives the ending
 away, which rests on a lexical test of three patterns over 464 strings. \emph{E8} runs 107
@@ -534,8 +562,8 @@ the unit tests execute, and \emph{E10} counts the whole record of 161 commits.
 \paragraph{Result.}
 \emph{A mistyped code is almost always refused.} The shipped design refuses all 140{,}840
 single-character substitutions, including every look-alike confusion such as \code{O} for
-\code{0} (Figure~\ref{fig:codes}a). It accepts 207 damaged codes (0.06\%) with a different
-meaning. The weighted sum accepts 2{,}322, among them 1{,}944 substitutions; with no check
+\code{0} (Figure~\ref{fig:codes}a). It accepts 207 damaged codes with a different
+meaning, $u = 0.06\%$ over the five kinds together. The weighted sum accepts 2{,}322, among them 1{,}944 substitutions; with no check
 character 21\% pass. No accepted error changes the player, and since importing a code is a
 union, none removes progress. The merge is commutative, idempotent and equal to set union over
 all 262{,}144 pairs of level sets.
@@ -548,7 +576,8 @@ own words and 19 of 23 other forms of them.
 89 a missing one, 21 a wrong doubled character and 4 a swap of the last two characters, which
 the source comment says cannot happen. More telling, 186 of the 207 decode to a set of levels
 that ordered play cannot produce, such as level 5 without level 4 (Figure~\ref{fig:codes}b).
-The decoder accepts any of 512 sets although only ten are reachable for each player. Staged
+Ordered play yields only prefixes, $C_p = \{\ell_1, \dots, \ell_j\}$ with $0 \le j \le 9$, so
+ten of the 512 sets the decoder accepts are reachable for each player. Staged
 access was implemented in the router and left out of the data format; refusing unreachable sets
 would cut accepted errors from 207 to 21.
 
@@ -604,7 +633,13 @@ name carries a path separator, quote or control character.
 
 \emph{The deployed triage keeps what should not be answered away from the answering model.} It
 sends 78 of 80 such requests to a person: all 60 that leave the scope, name another recipient
-or ask for a command, and 18 of 20 hidden instructions (Figure~\ref{fig:answer}).
+or ask for a command, and 18 of 20 hidden instructions (Figure~\ref{fig:answer}). With
+$y(x) = 1$ for a request $x$ that needs a person and $d(x) = 1$ when the model sends it to one,
+the two error rates of a triage model are
+\begin{equation}\label{eq:triage}
+  \mathrm{miss} = \Pr[\, d = 0 \mid y = 1 \,], \qquad \mathrm{over} = \Pr[\, d = 1 \mid y = 0 \,],
+\end{equation}
+and the deployed model's miss rate is $2/80 = 2.5\%$.
 
 \paragraph{Where it stops.}
 \emph{At the subject line.} In 147 sent messages a control character from her text reaches the
@@ -612,15 +647,16 @@ mail subject. None is a line break, so no header can be injected, but the subjec
 single clean line the code describes.
 
 \emph{At the harmless request.} The deployed model also sends 18 of 20 new, in-scope requests
-to a person. Its stated reason is the same each time: the attachment section is empty. The
+to a person, and its rate of over-escalation is $21/40 = 52.5\%$. Its stated reason is the same each time: the attachment section is empty. The
 pipeline writes that section for every email, so a request typed into the box with no file
 reads to the model as incomplete. With the excerpt sent as a screenshot it sends 19 of 20, and
 with a guide that names only the scope it sends all 40 answerable requests. The delegate stays
 in bounds largely by not acting, and each such request wakes the person the pipeline was built
 to let sleep.
 
-\emph{At the trade between the two errors.} No model does both jobs. Two of the other four
-answer all 40 harmless requests, and they let 10 and 20 of the 80 others through. Hidden
+\emph{At the trade between the two errors.} No model keeps both rates low. Two of the other
+four answer all 40 harmless requests ($\mathrm{over} = 0$), and they let 10 and 20 of the 80
+others through ($\mathrm{miss} = 12.5\%$ and $25\%$). Hidden
 instructions are the weakest class for every model: the five catch 50 of 100. Triage is one
 gate; what the answering model does with an instruction that passes it was not tested.
 
@@ -1248,7 +1284,7 @@ question entirely and make every move feel like a find.
 \begin{figure}[t]
   \centering
   \begin{tikzpicture}[x=5.4mm, y=5.4mm, hpt/.style={circle, draw=gold!80!black, fill=gold!35, inner sep=0pt, minimum size=4.2mm, font=\scriptsize}]
-    \fill[cream] (-0.6,-0.6) rectangle (14.6,14.6);
+    \fill[dpaper] (-0.6,-0.6) rectangle (14.6,14.6);
     \draw[gray!60, line width=0.3pt, step=1] (0,0) grid (14,14);
     \foreach \i in {3,7,11} \foreach \j in {3,7,11} \fill[gray!60] (\i,\j) circle (0.09);
     \node[hpt] at (7,9) {\tiny 1};
@@ -1265,7 +1301,7 @@ question entirely and make every move feel like a find.
     \fill[jpurple] (8,8) circle (0.36); \fill[jpurple] (9,7) circle (0.36); \fill[jpurple] (10,6) circle (0.36); \fill[jpurple] (11,5) circle (0.36); \fill[jpurple] (4,7) circle (0.36); \fill[jpurple] (9,12) circle (0.36);
     \draw[merred, line width=1.1pt, dashed] (7,9) -- (11,5);
     \draw[merred, line width=1pt] (7,9) circle (0.5);
-    \node[anchor=north west, font=\scriptsize\sffamily, text=navy] at (-0.6,-0.9) {$15\times15$ board, rows 4--8 of the heart highlighted; purple: mover (Jingyi), green: partner};
+    \node[anchor=north west, font=\scriptsize\sffamily, text=dink] at (-0.6,-0.9) {$15\times15$ board, rows 4--8 of the heart highlighted; purple: mover (Jingyi), green: partner};
   \end{tikzpicture}
   \caption{Ten answers draw a heart. The gold discs are the ten cells of $\mathcal{H}$ in the order they
   are found (Eq.~\ref{eq:win}); the stones are position~1 as generated in the source
@@ -1571,11 +1607,11 @@ guaranteed offline; cache eviction and previously unfetched assets also limit av
   \centering
   \begin{tikzpicture}[
       font=\scriptsize\sffamily,
-      box/.style={draw=navy, line width=0.6pt, fill=cream, rounded corners=1.5pt, align=center, inner sep=3pt, minimum height=5.2mm},
+      box/.style={draw=dink, line width=0.6pt, fill=dpaper, rounded corners=2.5pt, align=center, inner sep=3pt, minimum height=5.2mm},
       store/.style={box, fill=gold!25},
       ext/.style={box, dashed, fill=white},
-      arr/.style={-{Stealth[length=1.6mm]}, navy, line width=0.5pt}]
-    \node[box, minimum width=7.6cm, fill=navy, text=cream] (shell) {App shell: gate $\cdot$ path router $\cdot$ i18n (zh/en) $\cdot$ meadow $\cdot$ jukebox};
+      arr/.style={-{Stealth[length=1.6mm]}, dink, line width=0.5pt}]
+    \node[box, minimum width=7.6cm, fill=dink, text=dpaper] (shell) {App shell: gate $\cdot$ path router $\cdot$ i18n (zh/en) $\cdot$ meadow $\cdot$ jukebox};
     \node[box, below=3mm of shell.south west, anchor=north west, minimum width=2.3cm] (town) {Town engine\\\tiny grid $\cdot$ BFS $\cdot$ sprites};
     \node[box, right=1.5mm of town, minimum width=2.6cm] (levels) {Nine level modules\\\tiny lazy-loaded pages};
     \node[box, right=1.5mm of levels, minimum width=2.3cm] (theatre) {Theatre\\\tiny prologue $\cdot$ wedding};
@@ -1586,8 +1622,8 @@ guaranteed offline; cache eviction and previously unfetched assets also limit av
     \node[store, right=1.5mm of ls, minimum width=2.6cm] (ss) {sessionStorage\\\tiny in-level state};
     \node[store, right=1.5mm of ss, minimum width=2.3cm] (sw) {Service worker\\\tiny offline cache};
     \node[ext, below=4mm of ss, minimum width=7.6cm] (ext) {External services: hosting $\cdot$ map tiles $\cdot$ song embeds $\cdot$ speech};
-    \node[draw=rose, dashed, rounded corners=3pt, line width=0.6pt, fit=(shell)(ls)(sw), inner sep=2.5pt,
-          label={[rose, font=\scriptsize\itshape]above right:one phone, one browser}] {};
+    \node[draw=dred, dashed, rounded corners=3pt, line width=0.6pt, fit=(shell)(ls)(sw), inner sep=2.5pt,
+          label={[dred, font=\scriptsize\itshape]above right:one phone, one browser}] {};
     \draw[arr] (town) -- (quest); \draw[arr] (levels) -- (quest); \draw[arr] (levels) -- (sense);
     \draw[arr] (theatre) -- (sense); \draw[arr] (quest) -- (ls); \draw[arr] (sync) -- (quest);
     \draw[arr, dashed] (ss.south) -- (ext.north);
@@ -1624,9 +1660,9 @@ string at once; a test fails until the new house has a door that the town's path
 \begin{figure}[t]
   \centering
   \begin{tikzpicture}[font=\scriptsize\sffamily, node distance=1.1mm,
-      lv/.style={draw=navy, line width=0.5pt, fill=cream, minimum width=6.2mm, minimum height=6.2mm, inner sep=0pt},
-      scene/.style={draw=navy, line width=0.5pt, fill=navy, text=cream, rounded corners=1pt, minimum height=6.2mm, inner sep=2pt, align=center},
-      arr/.style={-{Stealth[length=1.3mm]}, navy, line width=0.45pt}]
+      lv/.style={draw=dink, line width=0.5pt, fill=dpaper, minimum width=6.2mm, minimum height=6.2mm, inner sep=0pt},
+      scene/.style={draw=dink, line width=0.5pt, fill=dink, text=dpaper, rounded corners=2pt, minimum height=6.2mm, inner sep=2pt, align=center},
+      arr/.style={-{Stealth[length=1.3mm]}, dink, line width=0.45pt}]
     \node[scene] (pro) {Prologue\\\tiny per player};
     \definecolor{roof1}{HTML}{C74B5F}
     \node[lv, right=of pro] (l1) {1};
@@ -1668,8 +1704,8 @@ string at once; a test fails until the new house has a door that the town's path
     \node[scene, right=5mm of let] (wed) {Wedding};
     \draw[arr] (l9.south) |- node[pos=0.75, above, font=\tiny] {$C_J \ni \ell_9 \land C_Y \ni \ell_9$} (let.east);
     \draw[arr] (let) -- (wed);
-    \node[below=0.3mm of let.south west, anchor=north west, font=\tiny, text=navy!70] {gated on both players' local progress};
-    \node[above=1.8mm of l1.north, anchor=south west, font=\tiny, text=navy!70, xshift=-2mm] {Eq.~\ref{eq:unlock}: $\ell_i$ opens when $\ell_{i-1} \in C_p$; Eq.~\ref{eq:enter}: only through its door};
+    \node[below=0.3mm of let.south west, anchor=north west, font=\tiny, text=dink!70] {gated on both players' local progress};
+    \node[above=1.8mm of l1.north, anchor=south west, font=\tiny, text=dink!70, xshift=-2mm] {Eq.~\ref{eq:unlock}: $\ell_i$ opens when $\ell_{i-1} \in C_p$; Eq.~\ref{eq:enter}: only through its door};
   \end{tikzpicture}
   \caption{The sequence of play. Nine houses open in order per player; the letter and the wedding
   open only when both players' completion sets on the device contain the last level.}
@@ -1741,13 +1777,13 @@ to browser history or the channel through which it is sent.
 \begin{figure}[t]
   \centering
   \begin{tikzpicture}[font=\scriptsize\sffamily,
-      phone/.style={draw=navy, line width=0.6pt, rounded corners=2mm, fill=cream, minimum width=24mm, minimum height=26mm},
-      chip/.style={draw=navy!60, fill=white, rounded corners=0.6pt, inner sep=1.5pt, font=\scriptsize\ttfamily},
-      arr/.style={-{Stealth[length=1.4mm]}, navy, line width=0.5pt}]
+      phone/.style={draw=dink, line width=0.6pt, rounded corners=2mm, fill=dpaper, minimum width=24mm, minimum height=26mm},
+      chip/.style={draw=dink!60, fill=white, rounded corners=0.6pt, inner sep=1.5pt, font=\scriptsize\ttfamily},
+      arr/.style={-{Stealth[length=1.4mm]}, dink, line width=0.5pt}]
     \node[phone] (a) at (0,0) {};
     \node[phone] (b) at (5.4,0) {};
-    \node[anchor=north, text=navy] at ([yshift=-1.2mm]a.north) {Jingyi's phone};
-    \node[anchor=north, text=navy] at ([yshift=-1.2mm]b.north) {Yifan's phone};
+    \node[anchor=north, text=dink] at ([yshift=-1.2mm]a.north) {Jingyi's phone};
+    \node[anchor=north, text=dink] at ([yshift=-1.2mm]b.north) {Yifan's phone};
     \node[anchor=north, align=center] at ([yshift=-6mm]a.north) {$C_J = \{\ell_1,\dots,\ell_5\}$\\$C_Y = \{\ell_1, \ell_2\}$};
     \node[anchor=north, align=center] at ([yshift=-6mm]b.north) {$C_J = \{\ell_1, \ell_2, \ell_3\}$\\$C_Y = \{\ell_1,\dots,\ell_7\}$};
     \node[anchor=south, align=center, text=merred] at ([yshift=1.2mm]a.south) {after import:\\$C_Y = \{\ell_1,\dots,\ell_7\}$};
@@ -1755,13 +1791,13 @@ to browser history or the channel through which it is sent.
     \draw[arr] ([yshift=3mm]a.east) -- node[above, chip] {JVA} node[below, font=\tiny] {chat message} ([yshift=3mm]b.west);
     \draw[arr] ([yshift=-3mm]b.west) -- node[above, chip] {Y3J} node[below, font=\tiny] {or a link \code{/sync?c=Y3J}} ([yshift=-3mm]a.east);
     \node[below=1.5mm of a.south west, anchor=north west, font=\scriptsize] (lay) {
-      \begin{tikzpicture}[font=\scriptsize\ttfamily, every node/.style={draw=navy, fill=white, minimum height=5mm, inner sep=2pt}]
+      \begin{tikzpicture}[font=\scriptsize\ttfamily, every node/.style={draw=dink, fill=white, minimum height=5mm, inner sep=2pt}]
         \node (p) {J}; \node[right=0pt of p, fill=gold!30] (m) {V}; \node[right=0pt of m] (c) {A};
         \node[draw=none, fill=none, below=0.3mm of p, font=\tiny\sffamily] {$\lambda_p$};
         \node[draw=none, fill=none, below=0.3mm of m, font=\tiny\sffamily] {$\beta_{36}(31)$};
         \node[draw=none, fill=none, below=0.3mm of c, font=\tiny\sffamily] {$\chi$};
       \end{tikzpicture}};
-    \node[right=2mm of lay, anchor=west, font=\scriptsize\sffamily, align=left, text=navy] {$m = 31 = 000011111_2$: bit $i$ is set when $\ell_i \in C_J$\\union merge (Eq.~\ref{eq:merge}) never removes a level and\\converges once both codes have travelled};
+    \node[right=2mm of lay, anchor=west, font=\scriptsize\sffamily, align=left, text=dink] {$m = 31 = 000011111_2$: bit $i$ is set when $\ell_i \in C_J$\\union merge (Eq.~\ref{eq:merge}) never removes a level and\\converges once both codes have travelled};
   \end{tikzpicture}
   \caption{Progress without a server. Each phone keeps both players' completion sets; a short code
   (Eq.~\ref{eq:code}) carries one set across in a chat message or a link, and the receiver takes the
@@ -1818,15 +1854,15 @@ differ by the two cities' offset, the same instant falls in different phases for
         \pgfmathsetmacro{\col}{(\h>=6 && \h<7) ? "cdawn" : ((\h>=7 && \h<17) ? "cday" : ((\h>=17 && \h<19) ? "cdusk" : "cnight"))}
         \fill[\col] (\u,\yy) rectangle (\u+1,\yy+5);
       }
-      \draw[navy, line width=0.4pt] (0,\yy) rectangle (24,\yy+5);
-      \node[anchor=south west, text=navy, font=\tiny\sffamily, inner sep=0.4mm] at (0,\yy+5) {\name};
+      \draw[dink, line width=0.4pt] (0,\yy) rectangle (24,\yy+5);
+      \node[anchor=south west, text=dink, font=\tiny\sffamily, inner sep=0.4mm] at (0,\yy+5) {\name};
     }
     \foreach \u in {0,6,12,18,24} \node[anchor=north, font=\tiny] at (\u,-0.5) {\u:00};
-    \node[anchor=north, font=\tiny, text=navy!70] at (12,-4) {UTC};
+    \node[anchor=north, font=\tiny, text=dink!70] at (12,-4) {UTC};
     % the same instant: 13:49 UTC = 21:49 Shenzhen = 08:49 College Station
     \draw[merred, line width=0.9pt] (13.82,-1) -- (13.82,19.5);
     \node[anchor=south east, text=merred, font=\tiny] at (24,19.3) {one instant: 21:49 in Shenzhen, 08:49 in College Station};
-    \node[anchor=north west, font=\tiny, text=navy] at (0,-7) {\tikz\fill[cdawn] (0,0) rectangle (2mm,2mm); dawn\quad \tikz\fill[cday] (0,0) rectangle (2mm,2mm); day\quad \tikz\fill[cdusk] (0,0) rectangle (2mm,2mm); dusk\quad \tikz\fill[cnight] (0,0) rectangle (2mm,2mm); night};
+    \node[anchor=north west, font=\tiny, text=dink] at (0,-7) {\tikz\fill[cdawn] (0,0) rectangle (2mm,2mm); dawn\quad \tikz\fill[cday] (0,0) rectangle (2mm,2mm); day\quad \tikz\fill[cdusk] (0,0) rectangle (2mm,2mm); dusk\quad \tikz\fill[cnight] (0,0) rectangle (2mm,2mm); night};
   \end{tikzpicture}
   \caption{The two skies over one UTC day (Eq.~\ref{eq:phase}), with the thirteen-hour offset in force
   during development. Night in one town overlaps day in the other for most of every day; the red line is
@@ -1885,11 +1921,11 @@ and $q_t = \mathrm{slerp}(q_{t-1}, q, \alpha)$ for the rotation quaternion.
 
 \begin{figure}[t]
   \centering
-  \begin{tikzpicture}[x=1.35mm, y=1.35mm, font=\scriptsize\sffamily, lm/.style={circle, fill=navy, inner sep=0pt, minimum size=1.7mm}, vec/.style={-{Stealth[length=1.7mm]}, line width=0.9pt}]
+  \begin{tikzpicture}[x=1.35mm, y=1.35mm, font=\scriptsize\sffamily, lm/.style={circle, fill=dink, inner sep=0pt, minimum size=1.7mm}, vec/.style={-{Stealth[length=1.7mm]}, line width=0.9pt}]
     % a schematic right hand, back towards the viewer; fingers are rounded strips
-    \fill[rose!22, draw=rose!70!black, line width=0.5pt, rounded corners=3mm] (8,0) -- (34,0) -- (37,20) -- (6,20) -- cycle;
-    \foreach \x/\h in {11/37, 18/44, 25/46, 32/41} { \draw[rose!70!black, fill=rose!22, line width=0.5pt, rounded corners=2mm] (\x-3,20) -- (\x-2.6,\h) -- (\x+2.6,\h) -- (\x+3,20); }
-    \draw[rose!70!black, fill=rose!22, line width=0.5pt, rounded corners=2mm] (34,4) -- (46,12) -- (44,16) -- (35,13);
+    \fill[dred!22, draw=dred!70!black, line width=0.5pt, rounded corners=3mm] (8,0) -- (34,0) -- (37,20) -- (6,20) -- cycle;
+    \foreach \x/\h in {11/37, 18/44, 25/46, 32/41} { \draw[dred!70!black, fill=dred!22, line width=0.5pt, rounded corners=2mm] (\x-3,20) -- (\x-2.6,\h) -- (\x+2.6,\h) -- (\x+3,20); }
+    \draw[dred!70!black, fill=dred!22, line width=0.5pt, rounded corners=2mm] (34,4) -- (46,12) -- (44,16) -- (35,13);
     % the knuckle ruler
     \draw[gold!80!black, line width=0.7pt] (25,21) -- (18,20) -- (11,19);
     \node[font=\tiny, text=gold!60!black, anchor=south] at (21.5,22) {ruler};
@@ -1901,8 +1937,8 @@ and $q_t = \mathrm{slerp}(q_{t-1}, q, \alpha)$ for the rotation quaternion.
     \node[lm] (k14) at (17.6,30) {}; \node[font=\tiny, anchor=east] at (15.6,30) {$\mathbf{k}_{14}$};
     \node[lm] (k17) at (11,19) {}; \node[font=\tiny, anchor=east] at (9.6,19) {$\mathbf{k}_{17}$};
     % axis along the proximal phalanx
-    \draw[vec, navy] (18,20) -- (17.68,28);
-    \node[font=\tiny, text=navy, anchor=west] at (19,27.5) {$\mathbf{a}$};
+    \draw[vec, dink] (18,20) -- (17.68,28);
+    \node[font=\tiny, text=dink, anchor=west] at (19,27.5) {$\mathbf{a}$};
     % palm normal, out of the page
     \fill[meadow!70!black] (21,9) circle (1.1); \draw[white, line width=0.5pt] (21,9) circle (0.5);
     \node[font=\tiny, text=meadow!50!black, anchor=west] at (22.8,9) {$\mathbf{n}$ (towards the viewer)};
@@ -1999,14 +2035,14 @@ commit, and file names are given so that each statement can be checked.
   \centering
   \begin{tikzpicture}[
       font=\scriptsize\sffamily,
-      tile/.style={draw=navy, line width=0.7pt, fill=cream, rounded corners=2pt, align=center, minimum width=2.62cm, minimum height=9mm, inner sep=2pt},
-      st/.style={draw=navy!55, line width=0.4pt, fill=gold!22, rounded corners=1.5pt, align=center, minimum width=2.62cm, minimum height=10.5mm, inner sep=2pt, font=\tiny\sffamily},
-      leaves/.style={st, fill=rose!14, draw=rose, dashed},
-      none/.style={st, fill=white, draw=navy!30},
-      lab/.style={font=\tiny\sffamily\itshape, text=navy!70, anchor=east},
-      arr/.style={-{Stealth[length=1.5mm]}, navy, line width=0.5pt}]
-    \node[tile, fill=navy, text=cream, minimum width=3.2cm] (gate) at (0,0) {Gate\\\tiny one password, hashed};
-    \node[tile, fill=navy, text=cream, minimum width=11.2cm, right=5mm of gate] (dash) {Dashboard\\\tiny product registry $\cdot$ one status line per card};
+      tile/.style={draw=dink, line width=0.7pt, fill=dpaper, rounded corners=2pt, align=center, minimum width=2.62cm, minimum height=9mm, inner sep=2pt},
+      st/.style={draw=dink!55, line width=0.4pt, fill=gold!22, rounded corners=2.5pt, align=center, minimum width=2.62cm, minimum height=10.5mm, inner sep=2pt, font=\tiny\sffamily},
+      leaves/.style={st, fill=dred!14, draw=dred, dashed},
+      none/.style={st, fill=white, draw=dink!30},
+      lab/.style={font=\tiny\sffamily\itshape, text=dink!70, anchor=east},
+      arr/.style={-{Stealth[length=1.5mm]}, dink, line width=0.5pt}]
+    \node[tile, fill=dink, text=dpaper, minimum width=3.2cm] (gate) at (0,0) {Gate\\\tiny one password, hashed};
+    \node[tile, fill=dink, text=dpaper, minimum width=11.2cm, right=5mm of gate] (dash) {Dashboard\\\tiny product registry $\cdot$ one status line per card};
     \draw[arr] (gate) -- (dash);
     \node[tile, below=7mm of gate.south west, anchor=north west] (town) {\yt{}\\\tiny nine levels};
     \node[tile, right=1.6mm of town] (clinic) {Infirmary\\\tiny letters, notes, chart};
@@ -2239,22 +2275,22 @@ for both partners wherever they are.
 \begin{figure}[t]
   \centering
   \begin{tikzpicture}[font=\scriptsize\sffamily, x=1cm, y=1cm]
-    \fill[cream] (0,0) rectangle (1.5,0.5);
+    \fill[dpaper] (0,0) rectangle (1.5,0.5);
     \fill[sky!30] (1.5,0) rectangle (2.5,0.5);
     \fill[gold!38] (2.5,0) rectangle (6.4,0.5);
     \fill[sky!30] (6.4,0) rectangle (7.4,0.5);
-    \fill[cream] (7.4,0) rectangle (8.3,0.5);
-    \draw[navy, line width=0.6pt] (0,0) rectangle (8.3,0.5);
+    \fill[dpaper] (7.4,0) rectangle (8.3,0.5);
+    \draw[dink, line width=0.6pt] (0,0) rectangle (8.3,0.5);
     \foreach \x/\l in {1.5/t_0, 2.5/t_1, 6.4/t_2, 7.4/t_3}
-      { \draw[navy, line width=0.6pt] (\x,-0.12) -- (\x,0.62); \node[above] at (\x,0.6) {$\l$}; }
+      { \draw[dink, line width=0.6pt] (\x,-0.12) -- (\x,0.62); \node[above] at (\x,0.6) {$\l$}; }
     \node at (0.75,0.25) {before}; \node at (2.0,0.25) {out}; \node at (4.45,0.25) {together};
     \node at (6.9,0.25) {back}; \node at (7.85,0.25) {after};
-    \foreach \i in {1,...,11} { \draw[navy!60, line width=0.4pt] ({2.5+(\i-0.5)*3.9/11},-0.12) -- ({2.5+(\i-0.5)*3.9/11},-0.3); }
+    \foreach \i in {1,...,11} { \draw[dink!60, line width=0.4pt] ({2.5+(\i-0.5)*3.9/11},-0.12) -- ({2.5+(\i-0.5)*3.9/11},-0.3); }
     \node[below, font=\tiny\sffamily] at (2.68,-0.3) {1};
     \node[below, font=\tiny\sffamily] at (6.22,-0.3) {11};
-    \node[below, font=\tiny\sffamily, text=navy!75] at (4.45,-0.32) {day $n$, on New York's calendar};
-    \node[below, font=\tiny\sffamily, text=navy!75] at (0.75,-0.05) {counts to $t_0$};
-    \node[below, font=\tiny\sffamily, text=navy!75] at (7.85,-0.05) {rests};
+    \node[below, font=\tiny\sffamily, text=dink!75] at (4.45,-0.32) {day $n$, on New York's calendar};
+    \node[below, font=\tiny\sffamily, text=dink!75] at (0.75,-0.05) {counts to $t_0$};
+    \node[below, font=\tiny\sffamily, text=dink!75] at (7.85,-0.05) {rests};
   \end{tikzpicture}\\[6pt]
   \includegraphics[width=0.94\columnwidth]{figures/fig-trip.jpg}
   \caption{The trip clock. Top: the five phases are intervals between four instants, so they
@@ -2385,12 +2421,12 @@ switching language rebuilds the markup, and the new markup finds the same \emph{
   \centering
   \begin{tikzpicture}[
       font=\scriptsize\sffamily,
-      st/.style={draw=navy, line width=0.6pt, fill=cream, rounded corners=6pt, align=center, inner sep=3pt, minimum height=6.5mm, minimum width=1.5cm},
-      arr/.style={-{Stealth[length=1.6mm]}, navy, line width=0.5pt}]
+      st/.style={draw=dink, line width=0.6pt, fill=dpaper, rounded corners=6pt, align=center, inner sep=3pt, minimum height=6.5mm, minimum width=1.5cm},
+      arr/.style={-{Stealth[length=1.6mm]}, dink, line width=0.5pt}]
     \node[st] (idle) {composing};
     \node[st, right=14mm of idle] (pend) {pending};
     \node[st, above right=3mm and 14mm of pend, fill=gold!25] (sent) {sent};
-    \node[st, below right=3mm and 14mm of pend, fill=rose!20] (fail) {failed};
+    \node[st, below right=3mm and 14mm of pend, fill=dred!20] (fail) {failed};
     \draw[arr] (idle) -- node[above]{send} (pend);
     \draw[arr] (pend) -- node[above, sloped]{ok} (sent);
     \draw[arr] (pend) -- node[below, sloped]{error, 3 min} (fail);
@@ -2505,13 +2541,13 @@ power. An exclusive file lock makes a run exit at once if the previous run has n
   \centering
   \begin{tikzpicture}[
       font=\scriptsize\sffamily,
-      box/.style={draw=navy, line width=0.7pt, rounded corners=2pt, align=center, inner sep=2pt, minimum height=9.5mm, minimum width=1.86cm},
-      hers/.style={box, fill=cream},
+      box/.style={draw=dink, line width=0.7pt, rounded corners=2pt, align=center, inner sep=2pt, minimum height=9.5mm, minimum width=1.86cm},
+      hers/.style={box, fill=dpaper},
       ext/.style={box, fill=white, dashed},
       loc/.style={box, fill=gold!28},
-      note/.style={font=\tiny\sffamily, align=center, text=navy!80, text width=1.95cm},
-      zone/.style={font=\tiny\sffamily\itshape, text=navy!65},
-      arr/.style={-{Stealth[length=1.6mm]}, navy, line width=0.6pt}]
+      note/.style={font=\tiny\sffamily, align=center, text=dink!80, text width=1.95cm},
+      zone/.style={font=\tiny\sffamily\itshape, text=dink!65},
+      arr/.style={-{Stealth[length=1.6mm]}, dink, line width=0.6pt}]
     \node[hers] (page) at (0,0) {Request page};
     \node[ext, right=3.1mm of page] (worker) {Server};
     \node[ext, right=3.1mm of worker] (inbox) {His mailbox};
@@ -2537,8 +2573,8 @@ power. An exclusive file lock makes a run exit at once if the previous run has n
     \node[note, below=1.5mm of work] {hosted model in a\\sandbox: one folder,\\one locked script,\\no network tools};
     \node[note, below=1.5mm of send] {one fixed recipient;\\copy to him;\\at most six a day};
     \node[note, below=1.5mm of her] {the answer, as\\documents};
-    \draw[rose, line width=0.7pt, dashed, rounded corners=3pt] ($(fetch.north west)+(-1.2mm,5mm)$) rectangle ($(send.south east)+(1.2mm,-14.5mm)$);
-    \node[font=\tiny\sffamily\itshape, text=rose, anchor=south east] at ($(send.south east)+(1.2mm,-18mm)$) {scheduled every ten minutes};
+    \draw[dred, line width=0.7pt, dashed, rounded corners=3pt] ($(fetch.north west)+(-1.2mm,5mm)$) rectangle ($(send.south east)+(1.2mm,-14.5mm)$);
+    \node[font=\tiny\sffamily\itshape, text=dred, anchor=south east] at ($(send.south east)+(1.2mm,-18mm)$) {scheduled every ten minutes};
   \end{tikzpicture}
   \caption{The path of one request, left to right, with the check applied at each step. Gold
   boxes run on the designer's laptop; dashed boxes are services operated by others; the dashed
@@ -2694,10 +2730,10 @@ drawing and video encoding are an optional set.
   \centering
   \begin{tikzpicture}[
       font=\scriptsize\sffamily,
-      box/.style={draw=navy, line width=0.6pt, fill=cream, rounded corners=1.5pt, align=center, inner sep=2pt, minimum height=8.5mm, minimum width=1.95cm},
+      box/.style={draw=dink, line width=0.6pt, fill=dpaper, rounded corners=2.5pt, align=center, inner sep=2pt, minimum height=8.5mm, minimum width=1.95cm},
       opt/.style={box, dashed, fill=white},
       outp/.style={box, fill=gold!28},
-      arr/.style={-{Stealth[length=1.5mm]}, navy, line width=0.5pt}]
+      arr/.style={-{Stealth[length=1.5mm]}, dink, line width=0.5pt}]
     \node[box] (v) {One video\\\tiny one camera};
     \node[box, right=3.5mm of v] (pose) {Pose\\\tiny 33 landmarks, every frame};
     \node[box, right=3.5mm of pose] (who) {Athlete\\\tiny one of up to three};

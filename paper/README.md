@@ -20,7 +20,7 @@ Version 3 adds an evaluation around one question: before the recipient is asked 
 
 | File | Contents |
 |---|---|
-| [meridian.pdf](meridian.pdf) | Version 3: 10 pages of main text, then references and appendices; 40 pages in all. |
+| [meridian.pdf](meridian.pdf) | Version 3: about 10 pages of main text, then references and appendices; 40 pages in all. |
 | [experiments/](experiments/) | The twelve experiments of Section 5: scripts, synthetic requests, raw results, and the code that draws the evaluation figures and table rows. |
 | [meridian.tex](meridian.tex), [references.bib](references.bib) | Canonical manuscript and bibliography. Edit these files for subsequent revisions. |
 | [review/2026-10-29/](review/2026-10-29/) | The 29 October review report, its evidence and change record, and the figures the manuscript uses. |
