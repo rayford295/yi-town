@@ -1,6 +1,6 @@
 # Version 2: What to Give arXiv
 
-Status: built, not yet submitted. Both authors approve the text before it is replaced.
+Status: submitted and announced as [arXiv:2610.41776v2](https://arxiv.org/abs/2610.41776v2) on 25 November 2026 (06:14 UTC). The steps below are kept as the record of what was done.
 
 ## Steps
 

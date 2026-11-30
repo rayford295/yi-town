@@ -7,8 +7,8 @@ after its version is fixed. Each version also has a git tag. A draft that is not
 | Version | Date | Software inspected | Tag | arXiv | Pages |
 |---|---|---|---|---|---|
 | [v1](v1-2026-10-30/) | 30 October 2026 | 1.17.0, commit `55440ae` | `paper-v1` | [2610.41776v1](https://arxiv.org/abs/2610.41776v1), announced | 13 |
-| [v2](v2-2026-11-24/) | 24 November 2026 | 1.24.0, commit `fc11108`; MotionMirror 0.2.0 | `paper-v2` | never submitted; superseded by v3 | 27 |
-| [v3](v3-2026-11-30/) | 30 November 2026 | design record as v2; checks on 1.25.0, commit `9193c20` | `paper-v3` | submitted 30 November 2026 as a replacement of 2610.41776 (submit/8451462), in processing; arXiv will number it v2, since the paper's v2 was not submitted | 41 |
+| [v2](v2-2026-11-24/) | 24 November 2026 | 1.24.0, commit `fc11108`; MotionMirror 0.2.0 | `paper-v2` | [2610.41776v2](https://arxiv.org/abs/2610.41776v2), announced 25 November 2026 | 27 |
+| [v3](v3-2026-11-30/) | 30 November 2026 | design record as v2; checks on 1.25.0, commit `9193c20` | `paper-v3` | submitted 30 November 2026 as a replacement of 2610.41776 (submit/8451462), in processing; it will be 2610.41776v3 | 41 |
 
 ## Files
 
