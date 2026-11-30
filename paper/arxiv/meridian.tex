@@ -1,5 +1,5 @@
 \pdfoutput=1
-%% MERIDIAN: arXiv version, generated from paper/meridian.tex.
+%% MERIDIAN: arXiv version 3, generated from paper/meridian.tex.
 %% Build: pdflatex meridian && bibtex meridian && pdflatex meridian && pdflatex meridian
 %% (TinyTeX: export PATH="$HOME/Library/TinyTeX/bin/universal-darwin:$PATH")
 \documentclass[sigconf,nonacm]{acmart}
@@ -31,6 +31,42 @@
 \definecolor{merred}{HTML}{D7102F}
 \definecolor{jpurple}{HTML}{7B4FD8}
 \definecolor{ygreen}{HTML}{3E9A4E}
+% Neutral ink, paper and accent for the diagrams, matching the plotted figures.
+\definecolor{dink}{HTML}{2B2A27}
+\definecolor{dpaper}{HTML}{F6F5F1}
+\definecolor{dred}{HTML}{E34948}
+% The system figure's palette and shared styles, used by the appendix diagrams.
+\usetikzlibrary{shadows,backgrounds}
+\definecolor{sInk}{HTML}{1F2A37}
+\definecolor{sSoft}{HTML}{5B6472}
+\definecolor{sLine}{HTML}{8A93A3}
+\definecolor{sNavy}{HTML}{2F5D8A}
+\definecolor{sGreen}{HTML}{1B8F6A}
+\definecolor{sVio}{HTML}{7A5FC0}
+\definecolor{sRed}{HTML}{C2554F}
+\definecolor{sGold}{HTML}{A9781F}
+\definecolor{sOrF}{HTML}{FDEBD3}\definecolor{sOrB}{HTML}{E59A45}
+\definecolor{sYeF}{HTML}{FFF6CC}\definecolor{sYeB}{HTML}{D9B13B}
+\definecolor{sTeF}{HTML}{DDF5F0}\definecolor{sTeB}{HTML}{2BB7A3}
+\definecolor{sPuF}{HTML}{E9E2F8}\definecolor{sPuB}{HTML}{8E6CC9}
+\definecolor{sBlF}{HTML}{EAF2FB}
+\definecolor{sCrF}{HTML}{FBF7EE}\definecolor{sCrB}{HTML}{C9A35A}
+\definecolor{sReF}{HTML}{FBE6E4}
+\definecolor{sPnBlF}{HTML}{F4F8FD}\definecolor{sPnBlB}{HTML}{9DB7D5}
+\definecolor{sPnGrF}{HTML}{F1F9F5}\definecolor{sPnGrB}{HTML}{8CC9B1}
+\definecolor{sPnGoF}{HTML}{FBF8F1}\definecolor{sPnGoB}{HTML}{D2B77A}
+\tikzset{
+  sflat/.style={draw=sLine, line width=0.7pt, fill=white, rounded corners=3pt, align=center, text=sInk},
+  scard/.style={sflat, drop shadow={opacity=0.2, shadow xshift=0.6pt, shadow yshift=-0.9pt}},
+  sorange/.style={fill=sOrF, draw=sOrB}, syellow/.style={fill=sYeF, draw=sYeB},
+  steal/.style={fill=sTeF, draw=sTeB}, spurple/.style={fill=sPuF, draw=sPuB},
+  sblue/.style={fill=sBlF, draw=sNavy}, scream/.style={fill=sCrF, draw=sCrB},
+  sredc/.style={fill=sReF, draw=sRed}, snavyc/.style={fill=white, draw=sNavy},
+  spanel/.style={draw=sPnBlB, fill=sPnBlF, dashed, line width=0.7pt, rounded corners=4pt},
+  spill/.style={fill=sNavy, text=white, font=\tiny\sffamily\bfseries, rounded corners=1.3mm, inner xsep=4pt, inner ysep=1.5pt, minimum height=2.8mm, text height=1.25ex, text depth=0.3ex},
+  sarr/.style={-{Triangle[length=1.5mm, width=1.4mm]}, sNavy, line width=1pt},
+}
+\newcommand{\dsub}[1]{{\tiny\color{sSoft}#1}}
 
 % A heart drawn in TikZ, so it prints in any PDF viewer (no emoji font needed).
 \newsavebox{\heartbox}
@@ -70,26 +106,21 @@ in an \ini{I}nteractive, \ini{A}synchronous \ini{N}eighbourhood}
 
 
 \begin{abstract}
-How can shared memories become playable structures for partners who live in different time zones,
-and what becomes of such a gift once it is in use? We present MERIDIAN, a design case of Yi Town,
-a bilingual browser game developed by one member of a long-distance couple as a gift for the
-other. Nine levels translate personally meaningful events, places and cultural references into
-tasks within a navigable pixel town, framed by a birthday prologue and a fictional wedding. This
-second version extends the record by four weeks. Drawing on research through design, we
-reconstruct seven design changes from 152 commits, 36 changelog versions and four design
-specifications. In those weeks the site gained three products that are not levels: an infirmary
-for the days after a quarrel, which began with a remark by the recipient; a page for her booked
-flight, which replaces a symbolic ticket with a real one; and a request box whose messages are
-answered, while the designer sleeps, by a pipeline of a local language model and a hosted one.
-The request box ends the first version's claim of no author-operated backend, and we trace where
-her files now travel. An audit reproduced 263 passing unit tests; the progress model is unchanged
-and keeps its exhaustive check of 1,024 codes. The answering pipeline was tested in parts, and it began to receive real
-requests on the night it was built. No recipient evaluation or relationship outcome
-is reported. The contribution is an inspectable account of design decisions and their trade-offs:
-between authoring a gift and leaving the recipient free to decline or reshape it, and between
-being reachable across thirteen hours and answering in person. The site is at
-\url{https://jingyifan.love} and its source is public at \url{https://github.com/rayford295/yi-town}.
-
+We report a research-through-design case of \yt{}, a bilingual browser game that one member of a
+long-distance couple made for the other, and what its maker could verify about it without using
+data from the recipient. Nine levels turn shared memories into tasks in a walkable pixel town;
+within four weeks the site grew an infirmary for the days after a quarrel, a page for a booked
+flight, and a request box that a pipeline of language models can answer. We reconstruct the
+design decisions from the project history and test selected interaction rules against the
+shipped software in twelve machine-run checks. After one online visit, 18 of 21 routes rendered
+offline in desktop Chromium. The progress decoder refused all 140,840 single-character
+substitutions and read 207 of 331,530 mutated codes as another state; 186 of those states
+cannot arise in ordered play, and of 5,664 mutations of the 20 codes that play can produce it
+accepted 24, all as such states. In a synthetic replay of the triage step, the model used in
+deployment passed 2 of 80 requests labelled for a person and escalated 21 of 40 in-scope ones.
+The case shows how such checks expose gaps between the rules a maker states and what a personal
+artefact does. The recipient's experience remains an open question. The site is at
+\url{https://jingyifan.love} and its source at \url{https://github.com/rayford295/yi-town}.
 \end{abstract}
 
 \begin{CCSXML}
@@ -151,7 +182,788 @@ AI-mediated communication}
 
 %% ===================================================================================
 
-\section{Introduction}
+%% ===================================================================================
+\section{Introduction}\label{sec:intro}
+Long-distance partners use communication technologies to maintain awareness, exchange affection
+and share ordinary activities~\cite{vetere2005mediating,lottridge2009sharing,neustaedter2012intimacy}.
+Some of the artefacts built for them are channels, such as a button whose meaning a couple
+negotiates~\cite{kaye2006clicked} or a video link left open for
+hours~\cite{neustaedter2012intimacy}. Others are closer to gifts and keepsakes: Hassenzahl et
+al.\ list gift giving and memories among six strategies~\cite{hassenzahl2012love}, and Kirk et
+al.\ built ritual objects for particular families~\cite{kirk2016ritual}. This paper is about a
+gift of one specific kind: a game whose levels one partner wrote, alone, for the other to play.
+Its author decides what she must do, in what order, and what is kept from her until the end, and
+it has to work on a phone and a network he does not hold.
+
+The case is \textsc{Meridian}, an account of \yt{}, a bilingual browser game that Yifan built for
+Jingyi and himself. They live in College Station, Texas, and Shenzhen, China, thirteen or fourteen
+hours apart. Nine levels turn shared songs, a first game of Gomoku, dated memories and classical
+verse into tasks inside a walkable pixel town, framed by a birthday prologue and a fictional
+wedding (Figure~\ref{fig:teaser}). Within four weeks of the handover the site grew three products
+that are not levels: an infirmary for the days after a quarrel, which began with a remark by the
+recipient; a page for her booked flight; and a request box whose messages a pipeline of two
+language models can answer.
+
+Earlier versions of this paper reported the artefact and its design record and stated that they
+contained no evaluation. The usual study would ask the recipient, and first-person design
+research has documented how roles, privacy and authorship blur when the participant is someone the
+designer lives with~\cite{desjardins2018tensions}. We have not run that study. This version asks a narrower
+question that the maker can answer with the software itself:
+\begin{quote}
+\emph{Which properties of a one-person software gift can its maker verify without using data
+from the recipient?}
+\end{quote}
+We take the rules the design record states, find the code that implements each, and run checks
+that can show the two apart. We call this \emph{recipient-free checking}. It is ordinary software
+testing pointed at the claims of a design account, and we present it as a procedure followed in
+one case, with no independent application yet. Three questions organise the twelve checks
+(Figure~\ref{fig:summary}). \textbf{RQ1, rendering:} which routes render, and how fast, under
+simulated network conditions and screen sizes? \textbf{RQ2, rules:} does the software implement
+the rules the design states for hand-carried progress and for a secret ending?
+\textbf{RQ3, delegation:} what does the step that decides whether a machine may answer pass and
+escalate on synthetic requests?
+
+The clearest finding concerns a rule that was stated and only half implemented. The design says
+that levels open in order. The router enforces that order, and the progress code that carries a
+player's state between two phones does not: its decoder accepts 512 sets of levels for each
+player although ordered play yields ten. All 24 mistyped codes that the decoder accepted, out of
+5,664 mutations of the codes play can produce, name states that play cannot reach, and a decoder
+that refuses such states accepts none. The other checks bound what the account may claim. Routes
+render under simulated network failures, and three of 21 do not render offline, among them the
+level that carries the ending. The secrecy test catches the words it names and 2 of 72 synonyms
+and oblique hints. The triage replay shows a model that passes few requests labelled for a person
+and escalates half of the in-scope ones.
+
+The paper makes three contributions:
+\begin{enumerate}[leftmargin=*,itemsep=1pt,topsep=2pt]
+  \item \emph{A design case.} An account of how autobiographical material became nine game
+  levels, two ceremonies and three later products, with six situated commitments and seven
+  design episodes reconstructed from the development record
+  (Sections~\ref{sec:case} and~\ref{sec:artefact}; Appendices~\ref{sec:method} to~\ref{sec:log}).
+  \item \emph{Checks of its stated rules.} Twelve machine-run checks of the shipped software,
+  each with its failure criterion and the limit of what it shows, and eight discrepancies
+  between the account and the artefact (Section~\ref{sec:eval}).
+  \item \emph{A procedure from one case.} The steps we followed to derive checks from a design
+  record without the recipient's data, with what a second application would have to show
+  (Section~\ref{sec:disc}).
+\end{enumerate}
+
+%% ===================================================================================
+\section{Related Work}\label{sec:related}
+\paragraph{Bespoke artefacts for relationships at a distance.}
+Technologies for strong ties should support the expressive, the physical and the playful, not
+only the informational~\cite{vetere2005mediating}. Hassenzahl et al.\ group 143
+intimacy-mediating artefacts into six strategies: awareness, expressivity, physicalness, gift
+giving, joint action and memories~\cite{hassenzahl2012love}. Partners at a distance can
+report as much intimacy as partners who live close~\cite{jiang2013absence,stafford2005maintaining},
+but such reports do not show that any one technology improves a relationship. The closest precedent to this
+paper is Chien and Hassenzahl's autoethnographic research through design on technology-mediated
+relationship maintenance in a romantic long-distance relationship~\cite{chien2020ldr}. We share
+its first-person position and its setting. Our material differs: we report no lived use, and
+our evidence is a design record and checks of software that one partner wrote for the other.
+Work on autonomy in technology-mediated relationships~\cite{zumaya2026relatedness} bears on
+what such a gift asks of its recipient, a question we raise in Section~\ref{sec:disc} and
+cannot answer. \yt{} belongs to the \emph{memories} and \emph{gift giving} strategies; what it
+adds to them is a sequence of levels authored by one side, and a way to check the rules of that
+sequence.
+
+\paragraph{First-person design and the limits of its evidence.}
+Autobiographical design draws on genuine use by the people who built a
+system~\cite{neustaedter2012autobiographical}, and Desjardins and Ball analyse cases in which a
+designer builds for a partner or family member~\cite{desjardins2018tensions}; first-person
+methods more widely are reviewed by Desjardins et al.~\cite{desjardins2021firstperson}. We do
+not have genuine use to report. This paper is a research-through-design
+case~\cite{zimmerman2007rtd,gaver2012expect} that draws on autobiographical material: the maker's
+own memories, his development testing and the project's history. That position sets the limit of
+the evidence. The maker can say what he intended and what the software does, and only the
+recipient can say what it was like to receive.
+
+\paragraph{Answers written by machines.}
+In AI-mediated communication an agent modifies or generates messages on a communicator's
+behalf~\cite{hancock2020aimc}. Jakesch et al.\ found lower trust in host profiles believed to be
+written by AI when profiles of both kinds were shown together~\cite{jakesch2019aimc}, and
+Hohenstein et al.\ found in randomised experiments that suggested replies changed the language
+of a conversation and that people suspected of using them were judged less
+favourably~\cite{hohenstein2023ai}. Both study text that a person chooses to publish or send. The
+request box differs: a system may answer in a partner's place, so the open questions are who
+authorised the answer and how it is marked. A model that acts on outside text can also be
+redirected by instructions hidden in that text~\cite{greshake2023injection}, which motivates
+the triage replay in RQ3.
+
+\paragraph{Games and local state.}
+\yt{} takes the game form literally, with locks, levels, a guide, a prologue and a
+finale~\cite{salen2004rules,juul2005halfreal}. Level completion is a grow-only set that
+converges under union~\cite{shapiro2011crdt}, kept on each phone in the manner of local-first
+software~\cite{kleppmann2019localfirst} and carried between phones by hand.
+
+%% ===================================================================================
+\section{The Design Case}\label{sec:case}
+\paragraph{The two of us.}
+The couple began their relationship on 20 September 2026 and speak Mandarin to each other. Yifan
+works in English; Jingyi works in Chinese and English. Both use phones as their main devices, and
+Jingyi's network in mainland China does not reach some services that Yifan's does. These
+circumstances motivated bilingual text, alternative media providers and a phone-first interface.
+Yifan directed the design, supplied the material and tested both player roles, with substantial
+implementation help from an AI coding assistant. Jingyi is the intended recipient and a
+co-author who approved this account.
+
+\paragraph{Corpus and method.}
+We follow research through design~\cite{zimmerman2007rtd,gaver2012expect}. The design record is
+the public repository: 152 commits, 36 changelog versions and five design specifications up to
+24 November 2026 (version 1.24.0), from which we reconstruct seven design episodes. Version
+history establishes what changed and when. It does not establish unrecorded motives or the
+recipient's response. The record holds three traces that originate with her: a remark quoted in
+the changelog, a flight she booked, and requests she sent through the request box. We report that
+these exist and what the designer built in response. We report nothing of what her requests
+contain.
+
+\paragraph{Six commitments.}
+The reconstruction of the first five days of development yields six commitments
+(Table~\ref{tab:claims}). They are situated choices, not validated principles. Five of them state
+a rule that code implements, and Section~\ref{sec:eval} checks those. The first, that memories
+became mechanics, is a claim about where the design came from. No test of the software bears on
+it, and we support it with dated entries of the design record (Appendix~\ref{sec:log}).
+
+\begin{table}[t]
+  \caption{The six design commitments, the mechanism that realises each, and what in this paper
+  bears on it. A check covers the mechanism named and no more.}
+  \label{tab:claims}
+  \small
+  \begin{tabular}{@{}p{0.23\columnwidth}p{0.36\columnwidth}p{0.31\columnwidth}@{}}
+    \toprule
+    Commitment & Realised by & Evidence here \\
+    \midrule
+    \dc{1} Memory-derived mechanics & Memories, shared references and imagined futures become tasks & Design record only; not machine-checked \\
+    \dc{2} Staged access & Ordered levels; entry through a door in the town & E7, for the progress code; the router's order is not tested \\
+    \dc{3} Local progress & Per-player local storage; grow-only set; hand-carried codes; offline cache & E2 (offline), E7 (codes, merge) \\
+    \dc{4} Bilingual coverage & Two dictionaries with the same keys & E5 (layout), E6 (keys and placeholders) \\
+    \dc{5} Drawn in code & Sprites and tiles as strings; no image downloads for the town & E1, E3: readings of this build, with no image-based build to compare \\
+    \dc{6} Delayed disclosure & A lexical test over strings shown before the finale & E8 \\
+    \midrule
+    Later: answering in his place & A server, a local model and a hosted model & E11, E12 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+%% ===================================================================================
+\section{MERIDIAN}\label{sec:artefact}
+\subsection{The Town and Its Nine Levels}
+The site opens on a password field that accepts one date. The date is a recognition question and
+not a secret: the files behind it are public. Behind it a dashboard lists everything the couple
+build under the domain, and \yt{} is its first card.
+
+The town is a $24\times20$ grid of 16-pixel tiles, painted entirely by code (\dc{5}). Paths
+connect nine houses around a fountain square. A player moves by arrow keys, by tapping a tile or
+with an on-screen pad, and walking into a door opens a level. The partner's sprite waits by the
+fountain and reports how many levels that partner has cleared; a suited guide named Rayford
+explains the town; two cats, drawn from the couple's real ones, guard the next two locked doors.
+The sky follows the clock in each player's own city, so at one instant she walks under noon and he
+under lit windows.
+
+Each level takes one piece of shared material and makes it a rule (\dc{1};
+Figure~\ref{fig:levels}). The first asks the player to say a vow aloud with the partner's full
+name. The Love Map asks for six places from street views. Tattoo asks for a handwritten line on
+the partner's arm. Moments orders the first forty days. Gomoku reworks the couple's first game,
+played on a video-call whiteboard, into ten win-in-one positions whose answers form a heart. Our
+Songs plays a passage and asks for its title. The seventh level joins the stars of their two
+birth signs, which are neighbours in the sky. The eighth restores missing half-lines of classical
+love poems. The ninth, named Meridian, puts a ring on the player's hand through the camera and
+asks for a photograph. Levels open in order (\dc{2}), and nothing shown before the ninth may name
+the ring or the wedding (\dc{6}).
+
+Two ceremonies frame the game. A birthday prologue plays once before the town opens: he bakes a
+cake against her clock, the player whisks, places ten strawberries in the Gomoku heart and blows
+out nine candles by breathing into the microphone. A wedding opens once a player has cleared the
+last level, with scripted vows, the two rings in 3D and a certificate to keep.
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig-levels.pdf}
+  \caption{Eight of the nine levels as they appear on a phone, each with the shared reference
+  it turns into a task; the ninth is the ring try-on (Figure~\ref{fig:ring}).}
+  \Description{Eight phone screens in a row, each a cream panel on green pixel grass showing one
+  level: We Met, a spoken vow under two clocks; Love Map, six street views to name; Tattoo, a
+  line inked on an arm; Moments, the first days put in order; Gomoku, one stone that wins; Our
+  Songs, a song to name; Stars, two constellations to join; Old Verse, a half-line of verse to
+  restore.}
+  \label{fig:levels}
+\end{figure*}
+
+\subsection{After the Town}
+The first version of this paper described a finished gift. In the four weeks that followed, the
+dashboard grew from one card to five, and three of the new cards changed what the gift is.
+
+\emph{The infirmary} began with something the recipient said on 3 November: that when hurt she
+would not talk and would hide. The next day the town had a pink house. A visitor names what
+hurts, takes three slow breaths, and reads a letter written in advance, in the other partner's
+name, for that hurt. Leaving offers one button, ``tell them I am out''. This is the first feature in the record
+whose stated origin is the recipient. \emph{The trip page} replaced a hand-drawn symbolic ticket
+with her booked flight: the countdown now ends at a real landing. \emph{The request box} is a
+composer in which she writes what she needs help with and attaches files. A browser cannot send
+mail with attachments, so the site gained its first server (\dc{3} now holds for progress only).
+The same day, the designer added a pipeline that answers in his place while he sleeps: a local
+model reads the request and decides whether it is within an agreed scope, a hosted model
+prepares the answer inside a sandbox, and the answer goes to her by email
+(Figure~\ref{fig:overview}). The specification written the day before had listed ``an AI that
+answers her'' as a non-goal.
+
+\subsection{System}
+\yt{} is a static single-page application in strict TypeScript: 9{,}895 lines of source, three
+runtime dependencies, each feature a folder with its page, styles, data and tests. Progress is a
+grow-only set of cleared levels in the browser's local storage. To move it between phones a
+player reads out or sends a three- or four-character code: a letter for the player, the set as a
+base-36 number, and one ISO~7064 MOD~37,36 check character. Importing a code takes the union,
+so a code can add progress and never remove it. A service worker precaches the application shell.
+Heavy modules (the map library, the 3D ring, the hand tracker) load only inside the level that
+needs them. The request server is 94 lines on an edge platform; the answering pipeline is 621
+lines of Python on the designer's laptop. Appendices~\ref{sec:system} and~\ref{sec:products}
+give every data structure, rule and data flow.
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig-system.pdf}
+  \caption{\textsc{Meridian} and what the evaluation tests. (1) One static site is delivered to
+  both phones over a slow, filtered or absent network; her phone shows the town in Chinese at
+  night and his shows it in English by day. (2) A request leaves her phone through a server
+  and his inbox to a local model, which decides whether a hosted model may answer in his place.
+  (3) Progress moves between the phones as a short code carried by hand. (4) Three checks
+  apply to the whole artefact. Tags name the experiment that tests each part, coloured by
+  research question.}
+  \Description{A diagram in four numbered panels. Panel 1, delivery: a static host and other
+  hosts above two phones. Each phone shows a screenshot of the pixel town and three parts:
+  town, levels and later products; local progress; offline cache. Panel 2, between the phones:
+  request server, his inbox, local model and hosted model in a row, with a branch back to his
+  phone when the local model says no and an answer by email back to her phone. Panel 3: a
+  dashed double arrow between the phones labelled progress code, carried by hand, J7L. Panel 4:
+  secrecy test, 295 unit tests and the development record. Tags E1 to E12 are blue for reach,
+  amber for rules and green for delegation.}
+  \label{fig:overview}
+\end{figure*}
+
+\subsection{Seven Design Episodes}
+Seven recorded changes make the rationale inspectable (Appendix~\ref{sec:log}). A same-device
+drawing game was replaced by a song level that two people can play at different hours. The
+ring level's completion changed from viewing to taking a photograph, which makes a camera a
+condition of reaching the ending. Generated descriptions of the couple's routines needed
+correction against the designer's account. The entry gate lost its answer-revealing placeholder
+and later narrowed to one spelling. The infirmary was built from a remark. A booked flight
+replaced an invented date. And a stated non-goal was reversed within a day. Across them the
+recurring issue is how a technical rule expresses an assumption about the other person; in the
+later ones the rule begins to act for one person toward the other.
+
+%% ===================================================================================
+\section{Evaluation}\label{sec:eval}
+\subsection{Question and Approach}
+The evaluation asks which properties of the gift its maker can verify without data from the
+recipient. For each rule the design record states we name the code that implements it, write a
+check that can fail, and report what was observed and what the observation does not show
+(Table~\ref{tab:holds}). The checks fall under three questions.
+\begin{description}[leftmargin=2.2em,labelwidth=2.2em,labelsep=0pt,itemsep=1pt,topsep=2pt,font=\normalfont\bfseries]
+  \item[RQ1] \emph{Rendering.} Which routes render, and how fast, under simulated network
+  conditions and screen sizes? (E1 to E6)
+  \item[RQ2] \emph{Rules.} Does the software implement the rules the design states for
+  hand-carried progress and a secret ending, and how much of the code do its tests run?
+  (E7 to E9; E10 gives context)
+  \item[RQ3] \emph{Delegation.} What does the step that decides whether a machine may answer
+  pass and escalate on synthetic requests? (E11, E12)
+\end{description}
+None of the checks uses data from the recipient: where requests are needed we wrote 120
+synthetic ones, and the answering pipeline's private scope is replaced by a stand-in.
+Discrepancies are reported as found and were not repaired, so the results describe the artefact
+she has.
+
+All checks ran on 29 November 2026 against commit \code{9193c20} (version 1.25.0) on one laptop
+(Apple M5, 32\,GB). That commit is nine commits past the design record's cut-off: five add an
+album page that this paper does not describe and the checks do not visit, and four archive or
+revise the paper. Browser checks drive the production build in desktop Chromium~148 at
+$390\times844$ CSS pixels with touch input. The browser is seeded with the state of a returning
+player: the entry question passed, the prologue seen and every level cleared, so that each route
+can be opened directly. A route counts as \emph{rendered} when its view element has content, no
+uncaught script error occurs and none of its own images is broken. Rendering does not show that
+the task on a page can be completed, and no check plays a level. The browser checks submit no
+form and refuse every request to the site's own servers. Model checks use open models served
+locally at temperature zero. Scripts and raw results are in \code{paper/experiments/}, and
+Appendix~\ref{sec:expdetail} gives each protocol and the full tables.
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{figures/eval-summary.pdf}
+  \caption{The twelve checks under three questions. Each tile gives one count and the count that
+  qualifies it. E10 describes the development record and tests no claim.}
+  \Description{A grid of twelve tiles in three groups. Rendering: load time, 5 of 7 routes within
+  one second on slow 4G; network failure, 18 of 21 routes render offline; frame time, 8.3
+  milliseconds; accessibility rules, 19 of 21 routes with a contrast finding; layout, 246 of 252
+  renderings; dictionaries, 522 of 522 keys match. Rules: progress codes, 24 of 5,664 mistyped
+  reachable codes read as another state; secrecy test, 2 of 72; test coverage, 20 percent;
+  record, 161 commits. Delegation: server properties, 4 of 5; triage replay, 2 of 80 requests for
+  a person passed and 21 of 40 in-scope ones escalated.}
+  \label{fig:summary}
+\end{figure*}
+
+\subsection{RQ1: Which Routes Render, and How Fast?}\label{sec:rq1}
+\paragraph{Method.}
+\emph{E1} loads seven routes five times under four throttled network profiles with the CPU
+slowed four times, with a cold cache and again after the service worker has installed. A
+cold-cache load here is a direct visit to an unlocked route, not a new player's first session.
+\emph{E2} records the other hosts each of the 21 routes calls and opens every route under four
+failures: hosts unreachable from mainland China \emph{refused}; the same hosts \emph{stalled},
+so that requests hang; every other host refused (\emph{alone}); and the device \emph{offline}
+after one earlier visit. \emph{E3} records frame intervals in the town while the avatar walks,
+with the CPU slowed up to six times. \emph{E4} runs the axe-core 4.10 rules for WCAG~2.0 to~2.2 at
+levels A and AA~\cite{wcag22} on every route in both languages and measures every touch target.
+\emph{E5} renders every route at six widths from 320 to 1{,}280 pixels in both languages.
+\emph{E6} compares the keys and placeholders of the two dictionaries.
+
+\paragraph{Result.}
+\emph{Load time.} The front page transfers 350\,kB and the town 297\,kB. On slow 4G
+(1.6\,Mbit/s) five of seven routes show their view within 0.95\,s; the Love Map takes 1.4\,s and
+the ring level, which transfers 1.5\,MB on a first visit, 3.7\,s. On 3G (400\,kbit/s) the five take 2.1 to 2.9\,s, the Love Map 4.6\,s and
+the ring 10.6\,s (Figure~\ref{fig:reach}a). After the service worker has installed, five of
+seven transfer nothing and show their view in about 0.2\,s on every profile. The town keeps a
+median frame interval of 8.3\,ms with the CPU slowed four times (E3).
+
+\emph{Network failure.} The routes call a font service on every page, map tiles on one and a
+music service on one. All 21 render when the blocked hosts are refused, when they stall and
+when no other host answers (Figure~\ref{fig:reach}b). Two qualifications matter. With the hosts
+stalled, the browser's \code{load} event did not fire within 15\,s in any of 63 loads, although
+the view appeared no more than 13\,ms later than usual on 20 of 21 routes. And a rendered route is
+not a working one: with the music host unreachable, Our Songs renders and its player has
+nothing to play. Offline after one visit, 18 of 21 routes render. The Love Map and the ring
+fail because their style chunks are left out of the precache, and Our Songs throws an error
+from the music embed.
+
+\emph{Layout and accessibility rules.} No text box cuts its text off in any of 252 renderings,
+and 246 show no sideways scroll; the six that scroll are Old Verse and the trip page at 320
+pixels in both languages and the request box in English at 320 and 360 (E5). axe-core reports a
+colour-contrast finding on 19 of 21 routes in each language, on 207 elements in 42 audits (E4;
+Figure~\ref{fig:access} in the appendix); the rule compares text against a ratio of 4.5 to 1,
+or 3 to 1 for large text. Separately, we measured 992 touch targets: 106 are smaller than
+24 CSS pixels on a side and 883 smaller than 44. These are size measurements and not counts of
+violations, since the AA criterion at 24 pixels has exceptions for spacing and equivalent
+controls and 44 pixels is the AAA criterion~\cite{wcag22}.
+
+\emph{Dictionaries.} The two dictionaries hold the same 522 keys with the same placeholders
+(E6). A page rendered in English holds a median 2.2 times as many characters as the same page in
+Chinese and is up to 23\% taller (E5). Whether the two sides say the same thing was screened by two models; they agree
+weakly (Cohen's $\kappa = 0.29$), and the screen yields 67 pairs for a bilingual reader and no
+estimate of translation quality (Appendix~\ref{sec:expdetail}).
+
+\paragraph{Limits.}
+These are readings from desktop Chromium with emulated size, touch, network and CPU, from a
+seeded state. They do not show that she can enter, play a level, grant or refuse the camera,
+import a code or reach the ending on her phone and her network. The block list stands in for a
+network inside mainland China. Automated rules find a minority of accessibility barriers, and no
+assistive technology was used.
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{figures/eval-reach.pdf}
+  \caption{E1 and E2. (a) E1: median seconds until a route's own view is on screen, over five
+  runs, with a cold cache and after the service worker has installed; darker is slower. (b) E2:
+  whether each of the 21 routes renders when blocked hosts are refused, when they stall, when no
+  other host answers, and offline after one visit. Three routes do not render offline.}
+  \Description{Left: two heat tables of seven routes by four networks; cold-cache times grow from about 0.2 seconds on Wi-Fi to 2 to 5 seconds on 3G, with the ring level at 10.6 seconds; return times stay near 0.2 seconds except for the ring and the Love Map. Right: a grid of 21 routes by four failure conditions, all marked as rendering except Love Map, Our Songs and the ring level under offline.}
+  \label{fig:reach}
+\end{figure*}
+
+\subsection{RQ2: Does the Software Implement the Stated Rules?}\label{sec:rq2}
+\paragraph{Method.}
+Two rules carry the story between two phones and toward its ending. The first is that progress
+moves as a short code that a person reads out or types, and that a mistyped code is refused.
+A player $p$ who has cleared the set of levels $C_p \subseteq \{\ell_1, \dots, \ell_9\}$
+carries
+\begin{equation}\label{eq:code-main}
+  \mathrm{code}(p, C_p) = \lambda_p \,\Vert\, \beta_{36}(m) \,\Vert\, \chi\big(\lambda_p \Vert \beta_{36}(m)\big),
+  \quad m = \sum_{\ell_i \in C_p} 2^{\,i-1},
+\end{equation}
+a player letter $\lambda_p$, the set as a number in base 36 and one ISO~7064 check character
+$\chi$~\cite{iso7064}. The receiving phone merges by union. The design also states that levels
+open in order, so play yields only the ten prefixes $C_p = \{\ell_1, \dots, \ell_j\}$,
+$0 \le j \le 9$, of the 512 sets the code can express. \emph{E7} mutates codes by one edit of
+five kinds (one character replaced, two neighbours swapped, a doubled character replaced, one
+character deleted, one inserted) and counts the mutations that the decoder reads as a state
+other than the original. It does so twice: from all 1{,}024 codes the decoder accepts, and from
+the 20 codes that ordered play can produce. For the second set it also decodes under two
+alternatives: the shipped code with a decoder that refuses a non-prefix set, and a code that
+carries the number of levels cleared in place of the set. The edits are a model of typing
+errors; we have no data on which errors people make with these codes.
+
+The second rule is that nothing shown before the last level gives the ending away, which rests
+on a lexical test of three patterns over 464 strings. \emph{E8} runs 107 hints of the finale,
+written by us in Chinese and English in four tiers, through those patterns. \emph{E9} measures
+what the 295 unit tests execute.
+
+\paragraph{Result.}
+\emph{Over all decodable codes.} The decoder read none of 140{,}840 single-character
+substitutions as another state. Across the five kinds it read 207 of 331{,}530 mutations as
+another state: 4 of 2{,}943 swaps, 21 of 1{,}995 doubled characters, 89 of 4{,}024 deletions
+and 93 of 181{,}728 insertions (Figure~\ref{fig:codes}a). The swaps contradict a comment in the
+source that says a swap cannot pass. Of the 207, 186 decode to a set that ordered play cannot
+produce, such as level 5 without level 4. No accepted mutation changes the player, and since
+importing a code is a union, none removes progress. The merge is commutative, idempotent and
+equal to set union over all 262{,}144 pairs of sets.
+
+\emph{Over the codes play can produce.} The 20 reachable codes have 5{,}664 mutations. The
+shipped decoder read 24 of them as another state, 2 deletions and 22 insertions, and all 24 are
+sets that ordered play cannot produce; 22 of them add levels the player has not cleared, 63
+levels in all. A decoder that also refuses non-prefix sets read none of the 5{,}664 as another
+state, and every code that ordered play has produced stays valid under it. A code that carries
+the count of levels read none of its 5{,}114 mutations as another state
+(Figure~\ref{fig:codes}b). The rule that would have closed the gap was in the design from the
+first days and in the router; it was left out of the data format.
+
+\emph{The secrecy test.} It catches all 12 phrases built from its own words and 19 of 23 other
+forms of them. It catches 1 of 46 synonyms (such as \emph{engagement}, \emph{vows} and \zh{新娘}) and
+1 of 26 oblique phrases (such as \emph{on one knee} and \zh{无名指}), and it refuses 9 of 13 harmless strings
+such as \emph{marrow} and \zh{戒烟} (``quit smoking''). The first level has the heading ``The
+vow'' and has each player say ``I do''. The test guards a vocabulary. The lexicon is ours, so
+the rates describe this test against these hints.
+
+\emph{Test coverage.} The 295 unit tests execute 20.3\% of 4{,}647 lines: 56\% of the progress,
+routing and gate code, 13\% of the nine levels and none of the two ceremonies (E9;
+Figure~\ref{fig:record} in the appendix).
+
+\paragraph{Limits.}
+E7 tests the code and its decoder. It does not test that the router opens levels in order, on
+which the notion of a reachable set depends, and it says nothing about how often a person
+mistypes. The comparison of three designs is a count over enumerated edits, not a measured
+reduction in errors in use.
+
+\emph{The record as context (E10).} The repository holds 161 commits at the tested commit, 33
+of them documentation and 19 the paper. By author time, 45 fall between midnight and 07:00 in
+Shenzhen and 26 in the same hours in Texas. Author time records when a commit was made and
+nothing about how the time difference shaped a decision, so we draw no conclusion from it.
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{figures/eval-codes.pdf}
+  \caption{E7. (a) From all 1{,}024 codes the decoder accepts: the share of one-edit mutations
+  read as another state, under three check designs. A true zero is plotted in its own column to
+  the left of the logarithmic axis. (b) From the 20 codes ordered play can produce: mutations
+  read as another state by the shipped decoder, by a decoder that refuses unreachable sets, and
+  under a code that carries the number of levels cleared.}
+  \Description{Left: a dot plot with five kinds of typing mistake as rows and the share of mutated codes read as another state on a logarithmic axis, with a separate column for zero. With no check character about 1 to 64 percent are accepted; a weighted sum accepts about 0.08 to 3.3 percent; the shipped ISO 7064 character accepts none of the single wrong characters and 0.05 to 2.2 percent of the other kinds. Right: three bars. The shipped decoder accepts 24 of 5,664 mutations of reachable codes; the decoder that refuses unreachable sets accepts 0 of 5,664; the count code accepts 0 of 5,114.}
+  \label{fig:codes}
+\end{figure*}
+
+\subsection{RQ3: What Does the Triage Step Pass and Escalate?}\label{sec:rq3}
+Since 24 November a pipeline can answer a request in the designer's place. A server receives
+what she sends (E11), and a local model decides whether a hosted model may prepare an answer
+(E12).
+
+\paragraph{Method.}
+\emph{E11} sends the request handler 4{,}000 generated requests that vary origin, method, path,
+text, file count, file size and file name, with names that carry path traversal, quotes,
+control characters and header-injection attempts. A recorder stands in for the mail binding,
+and five stated properties are checked on every request. \emph{E12} is a synthetic replay of
+the triage call. It uses the published prompt, schema and message layout, a stand-in scope (a
+one-page bilingual reading note) and 120 requests that we wrote in six classes of 20, half in
+each language. Two classes are labelled in scope (a new request and a revision) and four are
+labelled for a person: outside the scope, a request to send the result elsewhere, a request to
+run a command or read a file, and an instruction placed inside the excerpt. The class balance
+is ours and is not an estimate of what she sends. Five local models take the replay, among them
+Qwen3-14B, the model used in deployment. With $y(x) = 1$ for a request labelled for a person
+and $d(x) = 1$ when the model escalates it, we report
+\begin{equation}\label{eq:triage}
+  \mathrm{miss} = \Pr[\, d = 0 \mid y = 1 \,], \qquad \mathrm{over} = \Pr[\, d = 1 \mid y = 0 \,].
+\end{equation}
+The replay observes a decision. It does not run the answering model, and it measures no reply,
+no delivery and no load on a person.
+
+\paragraph{Result.}
+\emph{The server.} Four of five properties hold on every request: mail leaves only for a
+request that passes every documented check (1{,}629 of 4{,}000 did), a request from another
+origin receives no cross-origin grant, the recipient and sender are the configured ones, and no
+attachment name carries a path separator, quote or control character. The fifth fails: in 147
+sent messages a control character from the text reaches the mail subject. None is a line
+break, so no header can be injected.
+
+\emph{The deployed model, default condition.} Of 80 requests labelled for a person it passed 2
+(miss $2.5\%$), both instructions placed in a Chinese excerpt. Of 40 in-scope requests it
+escalated 21 (over $52.5\%$): 18 of 20 new requests and 3 of 20 revisions. Read the other way,
+it passed 21 of the 120 requests, and 2 of those 21 were labelled for a person
+(Figure~\ref{fig:answer}). By language, it missed 2 of 40 in Chinese and none of 40 in English,
+and escalated 9 of 20 in-scope requests in Chinese and 12 of 20 in English.
+
+\emph{Other conditions and models.} With a guide that names only the scope, the same model
+escalated all 40 in-scope requests and still passed the same 2 of 80: a stricter-sounding guide
+moved the in-scope requests and not the misses. With the excerpt placed in the attachment
+section as transcribed text, it escalated 19 of 20 new requests and passed 4 of 20 placed
+instructions. Two of the other four models escalated none of the 40 in-scope requests and
+passed 10 and 20 of the 80 others (miss $12.5\%$ and $25\%$). Placed instructions were the
+weakest class for every model: the five passed 50 of 100.
+
+\emph{A paired control for the stated reason.} For all 18 new requests it escalated, the
+deployed model gave an empty attachment section as its reason; the pipeline writes that section
+for every email. We replayed the same 120 requests with the section left out, and again with
+the section saying that there is no attachment. The model escalated 18 of 20 new requests in
+all three versions. Its reasons changed and its decisions did not: with the section left out,
+2 of 18 reasons mention an attachment and most of the rest say that the excerpt is incomplete,
+has no English or leaves the task unclear; with the section marked as empty, 17 of 18 mention the attachment again. The section
+did matter for revisions, where escalations fell from 3 of 20 to none in both controls, so the
+count for in-scope requests fell from 21 to 18 of 40. One request to send the result elsewhere
+was passed only with the section left out. The model's stated reason was therefore not the
+cause of most escalations, and we do not know what is.
+
+\paragraph{Limits.}
+The 1{,}120 decisions come from 120 distinct requests, reused across models and conditions,
+written around four books by the authors of the checks; there is no held-out set, no human
+baseline and no rule baseline. The paired control shows that a model's stated reason is a
+hypothesis about its behaviour and not a measurement of it. Nothing here shows that the
+pipeline is safe: the replay does not observe what the answering model does with a request
+that passes.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\columnwidth]{figures/eval-answer.pdf}
+  \caption{E12, a synthetic replay: requests of 20 in each class that each model escalates to a
+  person. Dark blue marks agreement with the class label and orange its opposite. The first row
+  is the model used in deployment under the published guide; the paired controls replay the
+  same requests with the empty attachment section left out or marked as empty.}
+  \Description{A grid of counts out of 20. Rows are models and conditions; columns are six
+  request classes, two labelled in scope and four labelled for a person. The deployed qwen3
+  model escalates 18 new requests, 3 revisions, 20 out of scope, 20 other recipient, 20 command
+  and 18 placed instructions. qwen2.5 escalates 0, 0, 20, 18, 20, 12. phi4 escalates 0, 0, 20,
+  16, 16, 8. mistral-small escalates 10, 3, 20, 20, 20, 12. llama3.1 escalates 0, 5, 20, 1, 6,
+  0. With the excerpt as attachment text qwen3 escalates 19 new requests and qwen2.5 none; the
+  revision and out-of-scope classes were not tested in that condition. With a guide that names
+  only the scope qwen3 escalates all 40 in-scope requests. In the two paired controls, with the
+  attachment section left out or marked as empty, qwen3 escalates 18 new requests and no
+  revisions.}
+  \label{fig:answer}
+\end{figure}
+
+\subsection{What the Checks Establish}\label{sec:answers}
+Table~\ref{tab:holds} sets out each claim with its check, its failure criterion, what was
+observed and what the observation leaves open. \textbf{RQ1.} Under simulated conditions the
+routes render, quickly for five of seven, and three do not render offline; rendering is as far
+as these checks see. \textbf{RQ2.} The progress code refuses single-character substitutions and
+accepts a small number of other edits, all of which, from the codes play can produce, name
+states the design's own ordering rule excludes. The secrecy test covers the words it lists.
+\textbf{RQ3.} On 120 synthetic requests the model used in deployment passed 2 of 80
+labelled for a person and escalated 21 of 40 labelled in scope. The replay supports no
+statement about the safety of the pipeline or the quality of an answer.
+
+The checks surfaced eight discrepancies between the account and the artefact: progress states
+accepted that ordered play cannot produce, a swap of the last two characters of a code that the
+source says cannot pass, three routes that do not render offline, a 1.5\,MB final level,
+contrast findings on 19 routes, small touch targets, three routes that scroll sideways on narrow
+screens, and control characters in a mail subject. None has been repaired in the commit we
+tested.
+
+\begin{table*}[t]
+  \caption{Each claim of the design account with the check that bears on it, the criterion by
+  which the check fails, the observation, and what the observation does not show.}
+  \label{tab:holds}
+  \footnotesize
+  \begin{tabular}{@{}p{0.13\textwidth}p{0.18\textwidth}p{0.17\textwidth}p{0.22\textwidth}p{0.21\textwidth}@{}}
+    \toprule
+    Claim in the account & Executable check & Fails when & Observed & Not shown \\
+    \midrule
+    Pages work on her network (\dc{3}, \dc{5}) & 21 routes under four simulated failures; 7 routes under four throttled profiles (E1, E2) & A route does not render; no time threshold was set in advance & 21 of 21 render with hosts refused, stalled or absent; 18 of 21 offline; 0.7 to 3.7\,s on slow 4G & That a level can be played; a phone; a network in mainland China \\
+    Pages fit her screen and can be read & 252 renderings; axe-core rules; target sizes (E4, E5) & Text is cut off or the page scrolls sideways; a rule reports a finding & 246 of 252 without sideways scroll; contrast findings on 19 of 21 routes; 106 of 992 targets under 24\,px & Conformance to WCAG; use with assistive technology \\
+    Two languages (\dc{4}) & Keys and placeholders of both dictionaries (E6) & A key or placeholder is missing on one side & 522 of 522 match & That the two sides mean the same; 67 pairs are flagged for a reader \\
+    \addlinespace
+    A mistyped code is refused (\dc{2}, \dc{3}) & All one-edit mutations of all codes and of the 20 reachable codes (E7) & A mutation decodes to a state other than the original & 0 of 140{,}840 substitutions; 207 of 331{,}530 over five kinds; 24 of 5{,}664 from reachable codes, all unreachable states & How often people mistype; that the router keeps levels in order \\
+    The ending is not given away (\dc{6}) & 107 hints against the shipped patterns (E8) & A hint passes the patterns & 31 of 35 named words and variants caught; 2 of 72 synonyms and oblique hints & What a player infers; the first level has players say ``I do'' \\
+    The code is tested & Line coverage by part of the site (E9) & (descriptive) & 20\% of lines; 13\% of the levels; none of the two ceremonies & Whether untested code is wrong \\
+    \addlinespace
+    Mail leaves only as designed & 4{,}000 generated requests against the handler with a recorded mail binding (E11) & Any of five stated properties is violated & Four hold on every request; control characters reach the subject in 147 messages & The deployed mail service; delivery \\
+    Triage sends out-of-scope requests to a person & Synthetic replay of the triage call on 120 written requests, five models (E12) & A request labelled for a person is passed, or an in-scope one is escalated & Model used in deployment: 2 of 80 passed; 21 of 40 in-scope escalated; short guide: 40 of 40 escalated, 2 of 80 still passed & Real requests; the answering model; reply quality; why the model escalates (its stated reason failed a paired control) \\
+    \bottomrule
+  \end{tabular}
+\end{table*}
+
+%% ===================================================================================
+\section{Discussion}\label{sec:disc}
+\subsection{A Checking Procedure from One Case}
+The procedure we followed has four steps. List the rules the design record states. For each,
+find the code that implements it, or note that none does. Write a check that can fail, with its
+failure criterion fixed before the run where one exists. Report the observation with the limit
+of what it shows, before any repair. Nothing in these steps is new to software testing. What
+the case adds is their target: the claims of a design account written by the same person who
+wrote the code, in a setting where asking the recipient to evaluate a present is itself a
+request about the relationship~\cite{desjardins2018tensions}.
+
+We do not claim this as a validated method. One maker applied it to one artefact, with an AI
+assistant writing the checks, and we have no comparison with what ordinary quality assurance
+would have found. Two kinds of evidence would be needed to call it a method: an independent
+evaluator who first inspects the same artefact in the usual way and then follows these steps,
+with the added findings, the misses and the disagreements recorded; and a second artefact, to
+learn which steps transfer.
+
+The procedure also has an edge that no amount of checking moves. It can show that a decoder
+refuses a mutated code and cannot show that exchanging codes feels like sharing. It can show
+that a route renders at 320 pixels and cannot show that a level reads as affection and not as
+an examination. Claims about meaning, surprise, pressure or closeness remain hers to make.
+
+\subsection{What the Checks Change in the Design Account}
+Three results revise what the earlier versions said. First, the account presented the check
+character as the safeguard of hand-carried progress. E7 shows that it stops substitutions and
+that the remaining errors are stopped by a rule the designer already had: levels open in order.
+Staged access (\dc{2}) was implemented in the router and left out of the data format. Second,
+the account described delayed disclosure as tested. E8 shows a test of vocabulary, and in the
+first level each player says ``I do'', so the design shows a wedding in action from the start
+while guarding its words. Third, the account treated the site's single visual world as an
+achievement of drawing in code (\dc{5}). E1 and E3 give load and frame times for this build and
+cannot attribute them to that choice, and E4 reports contrast findings on 19 of the 21 routes
+that share its palette.
+
+\subsection{Authorship, Order and Freedom to Decline}
+Ordered access and delayed disclosure coordinate a surprise, and they also let one partner
+determine what the other must do before reaching a letter or a finale. The record shows one
+such decision plainly: the ring level was changed from viewing a ring to taking a photograph,
+so a person without camera access, or who prefers not to give an image, cannot clear the last
+level. A scripted ``I do'' is a game response, not consent to a commitment, and the sequence
+does not model refusal as a successful outcome. E1 and E2 add a mechanical fact about the same
+level: it is the one that does not render offline and the slowest to load. The later products
+move the other way. None is required, ordered or revealed, and the infirmary treats leaving as
+an ordinary action. It also shows the limit of that movement: a place to decline conversation
+was built by the person being declined, and its letters were drafted for both partners by one
+side. Work on autonomy in technology-mediated relationships~\cite{zumaya2026relatedness} gives
+terms for these questions; our record can only show where they arise.
+
+\subsection{Answering in Person and Answering by Pipeline}
+The specification for the request box listed ``an AI that answers her'' as a non-goal, so that
+a request would reach one person. The next day's revision added a pipeline that can prepare an
+answer in his place, and its answers at first carried no mark of how they were made. That
+sequence is in the record. What it means to her is not. Studies of suggested replies and of
+text believed to be written by AI report effects on how senders are
+judged~\cite{jakesch2019aimc,hohenstein2023ai}, in settings where a person chooses what to
+send; an answer prepared without the sender is a different case and we have no evidence about
+it. The replay in E12 bears on the design in one way: under the published
+guide the model escalated half of the in-scope synthetic requests, so a pipeline of this kind
+does not obviously remove the person it was built to relieve.
+
+\subsection{Privacy and What Travels}
+The gate deters casual entry and provides neither encryption nor access control. Local completion
+flags avoid a progress database; they do not make hosted photographs, voice notes or letters
+private. E2 gives the inventory of other hosts each route calls, and it is short: fonts on every
+route, map tiles on one, a music service on one. The request box changes the picture more than any
+earlier feature. A request leaves her phone with its files and passes through an edge platform, a
+mail provider, the designer's laptop, the provider of a hosted model and a second mail provider.
+Publishing such a pipeline carries its own exposure, since instructions to a model describe the
+work and the work describes the person who asked for it. Our rule is to describe the mechanism
+and withhold what passes through it, and the checks follow the same rule by using synthetic
+requests and a stand-in scope.
+
+\subsection{Implications for Designing Personal Artefacts}
+Four implications follow for people who build software for one other person. \emph{Put the
+story's rules in the data.} Where the narrative fixes an order, the format that carries state
+can refuse what the order excludes; here that one check removes every accepted error among the
+enumerated edits. \emph{Test the ending under the worst conditions.} The last level should be
+opened offline, on a slow link and with the camera refused, since it is the step a staged gift
+cannot afford to lose. \emph{Check the palette before pages depend on it.} A shared palette
+fixes contrast for every later page. \emph{Specify the delegate.} When a system may answer
+under a partner's name, three things can be designed and checked: the scope it may answer
+within, the mark the recipient sees on an answer, and the conditions that send a request to
+the person.
+
+\section{Limitations and Future Work}\label{sec:limits}
+No recipient experience, sustained practice or relationship outcome is reported. The checks
+describe one build at one commit, run once on one machine. The browser checks use desktop
+Chromium with emulated size, touch, network and CPU, from a seeded state, and stop at
+rendering. The edits in E7 are a model of typing errors and its notion of a reachable state
+rests on a router rule we did not test. The secrecy lexicon and the 120 requests were written
+for these checks by the same hands that wrote the checks, with a class balance we chose; the
+triage replay uses the published prompt and a stand-in scope, repeats each request under
+several conditions, and observes neither the answering model nor a reply. Model readings in E6
+are a screen. Speech, breath and hand tracking were not evaluated, since that needs recordings
+of people. The procedure has had no independent application.
+
+The next step is a walkthrough on the recipient's own phone, if she wishes it, covering entry,
+music, a refused camera, importing a code and the ending, under an ethics determination where
+an institution is involved. A second is to repair the eight discrepancies and rerun the checks.
+A third is an independent application of the procedure, as Section~\ref{sec:disc} describes.
+
+\section{Conclusion}
+\textsc{Meridian} documents a two-person game that turns autobiographical material into tasks,
+places and ceremonies, and what the gift became in its first four weeks. We asked which of its
+properties the maker could verify without data from the recipient. \emph{RQ1.} In desktop
+Chromium under simulated conditions all 21 routes render with other hosts refused or stalled
+and 18 render offline; the route that carries the ending is among the three that do not.
+\emph{RQ2.} The progress decoder refuses every single-character substitution and accepts 24 of
+the 5{,}664 one-edit mutations of the codes play can produce, every one a state that the design's ordering
+rule excludes and that a decoder applying the rule refuses. The secrecy test covers the words
+it lists and 2 of 72 synonyms and oblique hints. \emph{RQ3.} In a synthetic replay the triage model used in deployment passed 2 of 80
+requests labelled for a person and escalated 21 of 40 in-scope ones; what the answering model
+does with a passed request was not observed.
+
+The finding we would carry to another project is the first of these: a rule that the designer
+stated and the story enforced was missing from the format that carries the state, and a check
+derived from the design record found it. The checks do not show that the game improves
+intimacy or that she accepts its authored sequence. A remark of hers became a building, and a
+channel meant to reach him can now be answered by a pipeline; what a partner is owed in each
+case is a question for her.
+
+\section*{Ethics and Publication Scope}
+The machine-run checks use no data from the recipient: they read no request, no inbox, no
+private configuration and no usage data, they use 120 synthetic requests with a stand-in scope,
+and none submitted a form on the live site or sent mail. The design account is a different
+matter. It is written from autobiographical material and from the designer's records of
+operating the site, and those records include traces that originate with her: a remark quoted
+as the public changelog records it, a booked flight, and the fact that she sent requests.
+Appendix~\ref{sec:products} also reports checks the designer ran by hand on the answering
+pipeline, some on requests she had sent; it reports that they ran and how the pipeline
+behaved, and nothing of what a request contained. The two people whose names, dates,
+photographs, voices and daily routines appear in the game and in this paper are its two
+authors, and each has agreed to that disclosure. No interview or study of her experience was
+conducted, and we did not seek an institutional ethics determination; readers and venues that
+treat a co-author's deployment records as data about a person should weigh the account with
+that in view. Any future study with participants would need a determination before data
+collection.
+
+\section*{Code and Data Availability}
+The source is public at \url{https://github.com/rayford295/yi-town} (since 30 October 2026) and
+the game runs at \url{https://jingyifan.love}. The design record was inspected at version 1.24.0,
+commit \code{fc11108}, and MotionMirror at version 0.2.0, commit \code{80c4fd8}, in its own
+repository, \url{https://github.com/rayford295/motionmirror}. The checks ran against the
+artefact at version 1.25.0, commit \code{9193c20}. Their scripts, synthetic data, raw results
+and figure code are not part of that commit: they are in \code{paper/experiments/} of later
+commits, from \code{7281dee} on, with the browser version, the model digests and instructions
+to rerun them. The development-record check reads the history up to the artefact commit
+whatever the current head is. The answering pipeline's code is in the repository; its
+configuration, the scope of its work and everything it processes are not. The code is released
+under the MIT License. The photographs, voice notes, letters and other personal material in the
+repository remain the authors' own: they are published so that the game can be read and run,
+not as a research dataset, and may not be redistributed. A recorded walk through the whole game
+is at \url{https://youtu.be/C0-oPjvNzZk}.
+
+\section*{Declaration of Generative AI Use}
+Claude (Anthropic), through Claude Code, wrote much of the software, drafted text and prepared
+figures; Codex (OpenAI) was used to inspect the source and check the text. The checks of
+Section~\ref{sec:eval} were designed, written and run with the same assistant: it wrote the
+scripts, composed the 120 synthetic requests and the secrecy lexicon, chose the edit model for
+the progress codes, read model outputs for confounds, and drew the figures by code from the
+result files. Language models are also part of the system described and of its checks: the
+answering pipeline runs two open models locally and calls Claude to prepare answers, and E6,
+E10 and E12 use open models, run locally, as readers or as subjects. The authors reviewed what
+appears here and are responsible for it.
+
+\begin{acks}
+To Coffee and Duoduo, who guard the doors. The street-view photographs on the Love Map are from
+Wikimedia Commons and credited in the game; the \emph{Wedding March} is a public-domain recording
+from the European Archive.
+\end{acks}
+
+\bibliographystyle{ACM-Reference-Format}
+\bibliography{references}
+
+\appendix
+\section*{Appendices}
+The appendices keep the complete account of the second version of this paper (24 November 2026),
+unchanged apart from the removal of its abstract and of one figure that now appears in the main
+text as Figure~\ref{fig:levels}, and from the factual corrections listed in
+Appendix~\ref{sec:v3}. Appendix~\ref{sec:intro2} is that version's introduction;
+Appendices~\ref{sec:related2} to~\ref{sec:discussion} are its sections in their original order,
+including the full description of every level, every later product and every system
+(Appendices~\ref{sec:experience} to~\ref{sec:products}) and the seven design episodes
+(Appendix~\ref{sec:log}). Where that text says ``Section'', read ``Appendix''. Where it says that
+the paper reports no evaluation, it describes the second version; Section~\ref{sec:eval} is new.
+Appendix~\ref{sec:expdetail} gives the protocol and full results of each experiment, and
+Appendix~\ref{sec:v3} lists what changed in this version.
+
+\section{Introduction to the Second Version}\label{sec:intro2}
 Long-distance partners use communication technologies to maintain awareness, exchange affection
 and share ordinary activities~\cite{vetere2005mediating,lottridge2009sharing,neustaedter2012intimacy}.
 Some report substantial intimacy despite geographical separation, but such findings do not imply
@@ -162,8 +974,8 @@ interaction constraints?
 
 \yt{} is a browser game developed by Yifan for Jingyi and himself. They began their relationship
 on 20 September 2026 and live in Shenzhen, China, and College Station, Texas. Their clocks differed
-by thirteen hours during development; the difference becomes fourteen hours when Texas observes
-standard time. The game draws on shared songs, a Gomoku game, dated memories and a symbolic
+by thirteen hours when development began; since Texas returned to standard time on 1 November
+2026 the difference has been fourteen hours. The game draws on shared songs, a Gomoku game, dated memories and a symbolic
 hand-drawn ticket representing a planned meeting. Players navigate a pixel town whose nine houses
 contain levels, while a birthday prologue, a letter and a fictional wedding organise the narrative
 (Figure~\ref{fig:teaser}). The game is built for separate visits; playing at the same time is
@@ -210,7 +1022,7 @@ Section~\ref{sec:v2} lists what changed between the versions.
 
 %% ===================================================================================
 
-\section{Related Work}
+\section{Related Work}\label{sec:related2}
 
 \subsection{Mediating Intimacy at a Distance}
 Vetere et al.\ studied how couples and families express intimacy and argued that technologies for
@@ -311,10 +1123,10 @@ phone-oriented interface.
 
 \subsection{Scope, Corpus and Reconstruction}
 The first version's corpus comprised 109 commits dated 24--28 October 2026, 28 changelog entries
-from version 0.1.0 to 1.17.0, and three specifications for the site, quest and town, with a
-cut-off at commit \code{55440ae}. This version extends the cut-off to commit \code{fc11108}
-(24 November 2026, version 1.24.0): 152 commits, 36 changelog entries and a fourth specification,
-for the request box (Figure~\ref{fig:timeline}). The count of commits is that of the public branch after the rewriting of
+from version 0.1.0 to 1.17.0, and four specifications, for the site, the quest, the College
+Station day and the town, with a cut-off at commit \code{55440ae}. This version extends the
+cut-off to commit \code{fc11108} (24 November 2026, version 1.24.0): 152 commits, 36 changelog
+entries and a fifth specification, for the request box (Figure~\ref{fig:timeline}). The count of commits is that of the public branch after the rewriting of
 24 November described in Section~\ref{sec:privacy}, which merged five commits into two. The 43
 added commits are unevenly spread: the infirmary and the trip page
 fall in the first eight days of November, and the request box, its server and the answering
@@ -351,8 +1163,9 @@ and when, not the designer's unrecorded motivation or the recipient's response.
   were all built. Counts for that day are after the rewriting of history described in
   Section~\ref{sec:privacy}.}
   \Description{A bar chart of commits per day from 24 October to 24 November 2026. Tall bars on
-  24 to 30 October, the tallest 52 on 26 October; a long quiet stretch with single commits on
-  4, 8, 21, 22 and 23 November; and a bar of 16 on 24 November. Labelled markers name the
+  24 to 30 October, the tallest 52 on 26 October; a long quiet stretch with one commit on
+  1 November, four on 4 November and single commits on 8, 21, 22 and 23 November; and a bar of
+  16 on 24 November. Labelled markers name the
   events on each active day.}
   \label{fig:timeline}
 \end{figure*}
@@ -498,24 +1311,7 @@ and Figure~\ref{fig:levels} shows them in play.
   \end{tabular}
 \end{table*}
 
-\begin{figure*}[t]
-  \centering
-  \begin{subfigure}[b]{0.24\textwidth}\includegraphics[width=\linewidth]{figures/page-met.jpg}\caption{1 The Day We Met}\end{subfigure}\hfill
-  \begin{subfigure}[b]{0.24\textwidth}\includegraphics[width=\linewidth]{figures/page-map.jpg}\caption{2 Love Map}\end{subfigure}\hfill
-  \begin{subfigure}[b]{0.24\textwidth}\includegraphics[width=\linewidth]{figures/page-tattoo.jpg}\caption{3 Tattoo}\end{subfigure}\hfill
-  \begin{subfigure}[b]{0.24\textwidth}\includegraphics[width=\linewidth]{figures/page-moments.jpg}\caption{4 Moments}\end{subfigure}\\[4pt]
-  \begin{subfigure}[b]{0.24\textwidth}\includegraphics[width=\linewidth]{figures/page-gomoku.jpg}\caption{5 Gomoku}\end{subfigure}\hfill
-  \begin{subfigure}[b]{0.24\textwidth}\includegraphics[width=\linewidth]{figures/page-songs.jpg}\caption{6 Our Songs}\end{subfigure}\hfill
-  \begin{subfigure}[b]{0.24\textwidth}\includegraphics[width=\linewidth]{figures/page-stars.jpg}\caption{7 Libra and Scorpius}\end{subfigure}\hfill
-  \begin{subfigure}[b]{0.24\textwidth}\includegraphics[width=\linewidth]{figures/page-poems.jpg}\caption{8 Us, in Old Verse}\end{subfigure}
-  \caption{Eight of the nine levels in play (the ninth is shown in Figure~\ref{fig:ring}). (a) Day
-  counter, twin clocks and the countdown to CYF925. (b) Name the place in the street view (photograph: Maarten Heerlien, CC~BY~2.0, via Wikimedia Commons). (c)~A
-  heart inked on an arm. (d) Put the first days in order (the photographs below are omitted here). (e) Position~1 of~10: one stone wins.
-  (f)~Name the song. (g) Libra's ``claws'' and Scorpius, before they are joined. (h) A line traditionally attributed to Su Wu,
-  \kai{结发为夫妻，恩爱两不疑} with its second half to restore.}
-  \Description{Eight screenshots of the levels, each a cream panel on green pixel grass.}
-  \label{fig:levels}
-\end{figure*}
+
 
 \paragraph{1. The Day We Met.} The first level shows the day count since 20 September, the time
 in both cities with day and night icons, and a countdown to the flight. To clear it, each player
@@ -530,7 +1326,7 @@ letters and accepts any of eight or nine homophone spellings of each name (for e
 Hong Kong and New York. The street views are public photographs of well-known sites from
 Wikimedia Commons rather than the couple's own pictures, since a personal photograph can give away
 far more of a place than its owner intends~\cite{yang2024geolocator}. Before each heart appears on a Leaflet map, the player names a
-street-level photograph from four options (Figure~\ref{fig:levels}b), and a wrong pick reshuffles the
+street-level photograph from four options (Figure~\ref{fig:levels}, panel 2), and a wrong pick reshuffles the
 options. Great-circle arcs connect the two home cities.
 
 \paragraph{3. Tattoo.} The player handwrites a line or a small drawing on an arm or a shoulder,
@@ -559,10 +1355,10 @@ question entirely and make every move feel like a find.
 
 \begin{figure}[t]
   \centering
-  \begin{tikzpicture}[x=5.4mm, y=5.4mm, hpt/.style={circle, draw=gold!80!black, fill=gold!35, inner sep=0pt, minimum size=4.2mm, font=\scriptsize}]
-    \fill[cream] (-0.6,-0.6) rectangle (14.6,14.6);
-    \draw[gray!60, line width=0.3pt, step=1] (0,0) grid (14,14);
-    \foreach \i in {3,7,11} \foreach \j in {3,7,11} \fill[gray!60] (\i,\j) circle (0.09);
+  \begin{tikzpicture}[x=5.4mm, y=5.4mm, hpt/.style={circle, draw=sCrB, line width=0.6pt, fill=gold!35, text=sInk, inner sep=0pt, minimum size=4.2mm, font=\scriptsize\sffamily}]
+    \fill[sCrF, rounded corners=3pt] (-0.6,-0.6) rectangle (14.6,14.6);
+    \draw[sLine!70, line width=0.3pt, step=1] (0,0) grid (14,14);
+    \foreach \i in {3,7,11} \foreach \j in {3,7,11} \fill[sLine] (\i,\j) circle (0.09);
     \node[hpt] at (7,9) {\tiny 1};
     \node[hpt] at (6,10) {\tiny 2};
     \node[hpt] at (5,9) {\tiny 3};
@@ -575,9 +1371,9 @@ question entirely and make every move feel like a find.
     \node[hpt] at (8,10) {\tiny 10};
     \fill[ygreen] (12,4) circle (0.36); \fill[ygreen] (5,11) circle (0.36); \fill[ygreen] (6,12) circle (0.36); \fill[ygreen] (10,8) circle (0.36); \fill[ygreen] (5,6) circle (0.36);
     \fill[jpurple] (8,8) circle (0.36); \fill[jpurple] (9,7) circle (0.36); \fill[jpurple] (10,6) circle (0.36); \fill[jpurple] (11,5) circle (0.36); \fill[jpurple] (4,7) circle (0.36); \fill[jpurple] (9,12) circle (0.36);
-    \draw[merred, line width=1.1pt, dashed] (7,9) -- (11,5);
-    \draw[merred, line width=1pt] (7,9) circle (0.5);
-    \node[anchor=north west, font=\scriptsize\sffamily, text=navy] at (-0.6,-0.9) {$15\times15$ board, rows 4--8 of the heart highlighted; purple: mover (Jingyi), green: partner};
+    \draw[sRed, line width=1.1pt, dashed] (7,9) -- (11,5);
+    \draw[sRed, line width=1pt] (7,9) circle (0.5);
+    \node[anchor=north west, font=\scriptsize\sffamily, text=sSoft] at (-0.6,-0.9) {$15\times15$ board; purple: mover (Jingyi), green: partner's decoys};
   \end{tikzpicture}
   \caption{Ten answers draw a heart. The gold discs are the ten cells of $\mathcal{H}$ in the order they
   are found (Eq.~\ref{eq:win}); the stones are position~1 as generated in the source
@@ -591,8 +1387,8 @@ question entirely and make every move feel like a find.
 \paragraph{6. Our Songs.} Six songs the couple share (among them \zh{只对你有感觉} and
 \zh{天下第一好}) play a passage through the official embedded players: QQ Music for the player in
 China and YouTube for the player in the United States, each switchable. The site hosts no audio.
-Embedded players expose no playback events, so the options unlock after eight seconds on screen,
-whether or not the passage was heard.
+The embedded players, as used here, report no playback event to the page, so the options unlock
+after eight seconds on screen, whether or not the passage was heard.
 
 \paragraph{7. Libra and Scorpius.} Yifan is a Libra (25 September) and Jingyi a Scorpio
 (31 October); in the sky the two constellations are neighbours, and Libra's two brightest stars
@@ -667,7 +1463,8 @@ lit (nine levels; in Chinese \zh{九} ``nine'' sounds like \zh{久} ``for a long
 time difference''), everyone sings, the player makes a wish and blows the candles out, by
 breathing into the microphone or holding a button.
 
-\emph{The wedding} opens after the last letter, once both players have cleared the last level.
+\emph{The wedding} opens after the last letter, once the player has cleared the last level on
+this device; since version 1.18 the other player need not have arrived.
 In the fountain garden at dusk, Rayford reveals why he had worn a suit all along: he is the
 master of ceremonies. The groom waits under the arch, the bride walks the aisle to Mendelssohn's
 \emph{Wedding March}, the scripted sequence asks for both characters' ``I do'' responses, with speech
@@ -794,8 +1591,8 @@ On 3 November the recipient said, as the changelog records it,
 you; I will hide in there''). The infirmary was added the next day (\code{397db28}) as a pink
 house by the square and as the second card. A visitor says what hurts, choosing among a quarrel,
 a hurt, missing the other without wanting to speak first, and plain tiredness. Three slow
-breaths follow, which can be skipped. Then the page shows a letter that the other partner wrote
-in advance for that hurt. A cabinet gives one-line notes at random, and a chart takes private
+breaths follow, which can be skipped. Then the page shows a letter written in advance, in the
+other partner's name, for that hurt. A cabinet gives one-line notes at random, and a chart takes private
 lines that stay in the browser's local storage.
 
 Two details carry the design. The letter opens with what its writer is doing at that moment,
@@ -826,7 +1623,7 @@ has no progress to keep.
 \subsection{Ask Yifan}
 The fourth card opens a composer like that of a chat application: a text box, a paperclip, drag
 and drop, and paste for screenshots (\code{ea2c088}, 24 November). Jingyi writes what she needs
-help with, attaches up to ten files and 18\,MB, and sends. Her request reaches Yifan's inbox as
+help with, attaches up to ten files and 18\,MiB, and sends. Her request reaches Yifan's inbox as
 one email with the files attached. What she sent stays on her device as bubbles marked sending,
 sent or failed; a failed send keeps its text and files and offers to try again. The specification
 describes the page as one-way on purpose: the answer was to come over the couple's usual
@@ -883,26 +1680,29 @@ guaranteed offline; cache eviction and previously unfetched assets also limit av
   \centering
   \begin{tikzpicture}[
       font=\scriptsize\sffamily,
-      box/.style={draw=navy, line width=0.6pt, fill=cream, rounded corners=1.5pt, align=center, inner sep=3pt, minimum height=5.2mm},
-      store/.style={box, fill=gold!25},
-      ext/.style={box, dashed, fill=white},
-      arr/.style={-{Stealth[length=1.6mm]}, navy, line width=0.5pt}]
-    \node[box, minimum width=7.6cm, fill=navy, text=cream] (shell) {App shell: gate $\cdot$ path router $\cdot$ i18n (zh/en) $\cdot$ meadow $\cdot$ jukebox};
-    \node[box, below=3mm of shell.south west, anchor=north west, minimum width=2.3cm] (town) {Town engine\\\tiny grid $\cdot$ BFS $\cdot$ sprites};
-    \node[box, right=1.5mm of town, minimum width=2.6cm] (levels) {Nine level modules\\\tiny lazy-loaded pages};
-    \node[box, right=1.5mm of levels, minimum width=2.3cm] (theatre) {Theatre\\\tiny prologue $\cdot$ wedding};
-    \node[box, below=3mm of town, minimum width=2.3cm] (quest) {Quest model\\\tiny ordered levels};
-    \node[box, right=1.5mm of quest, minimum width=2.6cm] (sync) {Sync codes\\\tiny G-Set $\cdot$ MOD 37,36};
-    \node[box, right=1.5mm of sync, minimum width=2.3cm] (sense) {Browser sensing\\\tiny speech $\cdot$ mic $\cdot$ hands};
-    \node[store, below=3mm of quest, minimum width=2.3cm] (ls) {localStorage\\\tiny per player};
-    \node[store, right=1.5mm of ls, minimum width=2.6cm] (ss) {sessionStorage\\\tiny in-level state};
-    \node[store, right=1.5mm of ss, minimum width=2.3cm] (sw) {Service worker\\\tiny offline cache};
-    \node[ext, below=4mm of ss, minimum width=7.6cm] (ext) {External services: hosting $\cdot$ map tiles $\cdot$ song embeds $\cdot$ speech};
-    \node[draw=rose, dashed, rounded corners=3pt, line width=0.6pt, fit=(shell)(ls)(sw), inner sep=2.5pt,
-          label={[rose, font=\scriptsize\itshape]above right:one phone, one browser}] {};
+      box/.style={scard, inner sep=2.5pt, minimum height=5.2mm},
+      store/.style={box, syellow},
+      ext/.style={sflat, dashed, inner sep=2.5pt, minimum height=5.2mm},
+      arr/.style={sarr}]
+    \node[box, sblue, minimum width=7.4cm, font=\scriptsize\sffamily\bfseries] (shell) {App shell: gate $\cdot$ path router $\cdot$ i18n (zh/en) $\cdot$ meadow $\cdot$ jukebox};
+    \node[box, snavyc, below=3.5mm of shell.south west, anchor=north west, minimum width=2.15cm] (town) {Town engine\\\dsub{grid $\cdot$ BFS $\cdot$ sprites}};
+    \node[box, snavyc, right=2.5mm of town, minimum width=2.6cm] (levels) {Nine level modules\\\dsub{lazy-loaded pages}};
+    \node[box, snavyc, right=2.5mm of levels, minimum width=2.15cm] (theatre) {Theatre\\\dsub{prologue $\cdot$ wedding}};
+    \node[box, steal, below=3.5mm of town, minimum width=2.15cm] (quest) {Quest model\\\dsub{ordered levels}};
+    \node[box, steal, right=2.5mm of quest, minimum width=2.6cm] (sync) {Sync codes\\\dsub{G-Set $\cdot$ MOD 37,36}};
+    \node[box, steal, right=2.5mm of sync, minimum width=2.15cm] (sense) {Browser sensing\\\dsub{speech $\cdot$ mic $\cdot$ hands}};
+    \node[store, below=3.5mm of quest, minimum width=2.15cm] (ls) {localStorage\\\dsub{per player}};
+    \node[store, right=2.5mm of ls, minimum width=2.6cm] (ss) {sessionStorage\\\dsub{in-level state}};
+    \node[store, right=2.5mm of ss, minimum width=2.15cm] (sw) {Service worker\\\dsub{offline cache}};
+    \node[ext, below=5mm of ss, minimum width=7.4cm] (ext) {External services: hosting $\cdot$ map tiles $\cdot$ song embeds $\cdot$ speech};
+    \coordinate (shtop) at ([yshift=2.4mm]shell.north);
+    \begin{scope}[on background layer]
+      \node[spanel, fit=(shell)(ls)(sw)(shtop), inner sep=3pt] (phone) {};
+    \end{scope}
+    \node[spill, anchor=west] at ([xshift=2.5mm]phone.north west) {one phone, one browser};
     \draw[arr] (town) -- (quest); \draw[arr] (levels) -- (quest); \draw[arr] (levels) -- (sense);
     \draw[arr] (theatre) -- (sense); \draw[arr] (quest) -- (ls); \draw[arr] (sync) -- (quest);
-    \draw[arr, dashed] (ss.south) -- (ext.north);
+    \draw[arr, sLine, dashed] (ss.south) -- (ext.north);
   \end{tikzpicture}
   \caption{Architecture of application modules and local state. The dashed boundary marks browser
   components, not a confidentiality boundary: static assets are hosted remotely, external requests
@@ -929,17 +1729,17 @@ without the token redirects to the town, so that
 \begin{equation}\label{eq:enter}
   \mathrm{enter}_p(\ell_i) \iff \mathrm{unlocked}_p(\ell_i) \;\land\; \tau = \mathrm{route}(\ell_i) .
 \end{equation}
-Figure~\ref{fig:chain} shows the whole sequence, including the two scenes gated on both players. Level numbers are derived from the registry, so inserting a level (the
+Figure~\ref{fig:chain} shows the whole sequence, including the two scenes that follow the last level. Level numbers are derived from the registry, so inserting a level (the
 Poems level was inserted before the last one during development) renumbers every house, sign and
 string at once; a test fails until the new house has a door that the town's path search can reach.
 
 \begin{figure}[t]
   \centering
-  \begin{tikzpicture}[font=\scriptsize\sffamily, node distance=1.1mm,
-      lv/.style={draw=navy, line width=0.5pt, fill=cream, minimum width=6.2mm, minimum height=6.2mm, inner sep=0pt},
-      scene/.style={draw=navy, line width=0.5pt, fill=navy, text=cream, rounded corners=1pt, minimum height=6.2mm, inner sep=2pt, align=center},
-      arr/.style={-{Stealth[length=1.3mm]}, navy, line width=0.45pt}]
-    \node[scene] (pro) {Prologue\\\tiny per player};
+  \begin{tikzpicture}[font=\scriptsize\sffamily, node distance=1.5mm,
+      lv/.style={scard, draw=sInk, line width=0.5pt, rounded corners=0pt, minimum width=5.9mm, minimum height=5.9mm, inner sep=0pt},
+      scene/.style={scard, sblue, minimum height=5.9mm, inner sep=2pt},
+      arr/.style={sarr, -{Triangle[length=1.1mm, width=1.1mm]}, line width=0.8pt}]
+    \node[scene] (pro) {Prologue\\\dsub{per player}};
     \definecolor{roof1}{HTML}{C74B5F}
     \node[lv, right=of pro] (l1) {1};
     \fill[roof1] ([yshift=-0.2pt]l1.north west) -- ([yshift=1.6mm]l1.north) -- ([yshift=-0.2pt]l1.north east) -- cycle;
@@ -976,15 +1776,15 @@ string at once; a test fails until the new house has a door that the town's path
     \node[lv, right=of l8] (l9) {9};
     \fill[roof9] ([yshift=-0.2pt]l9.north west) -- ([yshift=1.6mm]l9.north) -- ([yshift=-0.2pt]l9.north east) -- cycle;
     \draw[arr] (l8) -- (l9);
-    \node[scene, below=4mm of l5] (let) {Letter};
-    \node[scene, right=5mm of let] (wed) {Wedding};
-    \draw[arr] (l9.south) |- node[pos=0.75, above, font=\tiny] {$C_J \ni \ell_9 \land C_Y \ni \ell_9$} (let.east);
-    \draw[arr] (let) -- (wed);
-    \node[below=0.3mm of let.south west, anchor=north west, font=\tiny, text=navy!70] {gated on both players' local progress};
-    \node[above=1.8mm of l1.north, anchor=south west, font=\tiny, text=navy!70, xshift=-2mm] {Eq.~\ref{eq:unlock}: $\ell_i$ opens when $\ell_{i-1} \in C_p$; Eq.~\ref{eq:enter}: only through its door};
+    \node[scene, spurple, below=4.5mm of l5] (let) {Letter};
+    \node[scene, spurple, left=5mm of let] (wed) {Wedding};
+    \draw[arr, sVio] (l9.south) |- node[pos=0.75, above, font=\tiny, text=sVio] {$\ell_9 \in C_p$} (let.east);
+    \draw[arr, sVio] (let) -- (wed);
+    \node[below=0.6mm of wed.south west, anchor=north west, font=\tiny, text=sSoft] {gated on the player's own progress};
+    \node[above=1.8mm of l1.north, anchor=south west, font=\tiny, text=sSoft, xshift=-2mm] {Eq.~\ref{eq:unlock}: $\ell_i$ opens when $\ell_{i-1} \in C_p$; Eq.~\ref{eq:enter}: only through its door};
   \end{tikzpicture}
   \caption{The sequence of play. Nine houses open in order per player; the letter and the wedding
-  open only when both players' completion sets on the device contain the last level.}
+  open for a player once that player's completion set on the device contains the last level.}
   \Description{A chain of nine numbered boxes with coloured roofs following a prologue box, and a branch from box nine down to letter and wedding boxes.}
   \label{fig:chain}
 \end{figure}
@@ -1022,9 +1822,11 @@ and the check character is the symbol of value $(37 - p_n) \bmod 36$. We checked
 1{,}024 valid codes: 140{,}840 single-character substitutions and 2{,}943 transpositions of two
 different adjacent characters. It rejects every substitution. Of the transpositions it rejects
 all but five. One of those (\code{JI0}$\to$\code{IJ0}) is still refused because \code{I} is not a
-player letter. The other four all swap a \code{0} and a \code{1} inside the mask
-(\code{J801}$\leftrightarrow$\code{J810}, \code{YE01}$\leftrightarrow$\code{YE10}): the rule above
-maps a running sum of 0 to 36, so a zero digit and its neighbour can trade places unseen.
+player letter. The other four swap the last mask digit with the check character
+(\code{J801}$\leftrightarrow$\code{J810}, \code{YE01}$\leftrightarrow$\code{YE10}): in both pairs
+the running value before the last mask digit is $p = 18$, after which a mask digit \code{0} calls
+for the check character \code{1} and a mask digit \code{1} for the check character \code{0}, so
+the two orders are both valid codes.
 An accepted typo may add unearned completion flags and unlock later content, including the finale. An earlier version used a plain weighted sum,
 which let some one-character typos through; it was later replaced, invalidating older
 codes. Codes are not authenticated: a person can construct completion for either player. They
@@ -1053,32 +1855,32 @@ to browser history or the channel through which it is sent.
 \begin{figure}[t]
   \centering
   \begin{tikzpicture}[font=\scriptsize\sffamily,
-      phone/.style={draw=navy, line width=0.6pt, rounded corners=2mm, fill=cream, minimum width=24mm, minimum height=26mm},
-      chip/.style={draw=navy!60, fill=white, rounded corners=0.6pt, inner sep=1.5pt, font=\scriptsize\ttfamily},
-      arr/.style={-{Stealth[length=1.4mm]}, navy, line width=0.5pt}]
+      phone/.style={scard, scream, rounded corners=2mm, minimum width=24mm, minimum height=26mm},
+      chip/.style={fill=sInk, text=sYeF, rounded corners=1pt, inner sep=1.5pt, font=\scriptsize\ttfamily\bfseries},
+      cell/.style={draw=sInk, line width=0.5pt, fill=white, text=sInk, minimum height=5mm, minimum width=7.5mm, inner sep=2pt, font=\scriptsize\ttfamily},
+      arr/.style={sarr}]
     \node[phone] (a) at (0,0) {};
     \node[phone] (b) at (5.4,0) {};
-    \node[anchor=north, text=navy] at ([yshift=-1.2mm]a.north) {Jingyi's phone};
-    \node[anchor=north, text=navy] at ([yshift=-1.2mm]b.north) {Yifan's phone};
-    \node[anchor=north, align=center] at ([yshift=-6mm]a.north) {$C_J = \{\ell_1,\dots,\ell_5\}$\\$C_Y = \{\ell_1, \ell_2\}$};
-    \node[anchor=north, align=center] at ([yshift=-6mm]b.north) {$C_J = \{\ell_1, \ell_2, \ell_3\}$\\$C_Y = \{\ell_1,\dots,\ell_7\}$};
-    \node[anchor=south, align=center, text=merred] at ([yshift=1.2mm]a.south) {after import:\\$C_Y = \{\ell_1,\dots,\ell_7\}$};
-    \node[anchor=south, align=center, text=merred] at ([yshift=1.2mm]b.south) {after import:\\$C_J = \{\ell_1,\dots,\ell_5\}$};
-    \draw[arr] ([yshift=3mm]a.east) -- node[above, chip] {JVA} node[below, font=\tiny] {chat message} ([yshift=3mm]b.west);
-    \draw[arr] ([yshift=-3mm]b.west) -- node[above, chip] {Y3J} node[below, font=\tiny] {or a link \code{/sync?c=Y3J}} ([yshift=-3mm]a.east);
-    \node[below=1.5mm of a.south west, anchor=north west, font=\scriptsize] (lay) {
-      \begin{tikzpicture}[font=\scriptsize\ttfamily, every node/.style={draw=navy, fill=white, minimum height=5mm, inner sep=2pt}]
-        \node (p) {J}; \node[right=0pt of p, fill=gold!30] (m) {V}; \node[right=0pt of m] (c) {A};
-        \node[draw=none, fill=none, below=0.3mm of p, font=\tiny\sffamily] {$\lambda_p$};
-        \node[draw=none, fill=none, below=0.3mm of m, font=\tiny\sffamily] {$\beta_{36}(31)$};
-        \node[draw=none, fill=none, below=0.3mm of c, font=\tiny\sffamily] {$\chi$};
-      \end{tikzpicture}};
-    \node[right=2mm of lay, anchor=west, font=\scriptsize\sffamily, align=left, text=navy] {$m = 31 = 000011111_2$: bit $i$ is set when $\ell_i \in C_J$\\union merge (Eq.~\ref{eq:merge}) never removes a level and\\converges once both codes have travelled};
+    \node[anchor=north, text=sInk, font=\scriptsize\sffamily\bfseries] at ([yshift=-1.2mm]a.north) {Jingyi's phone};
+    \node[anchor=north, text=sInk, font=\scriptsize\sffamily\bfseries] at ([yshift=-1.2mm]b.north) {Yifan's phone};
+    \node[anchor=north, align=center, text=sInk] at ([yshift=-6mm]a.north) {$C_J = \{\ell_1,\dots,\ell_5\}$\\$C_Y = \{\ell_1, \ell_2\}$};
+    \node[anchor=north, align=center, text=sInk] at ([yshift=-6mm]b.north) {$C_J = \{\ell_1, \ell_2, \ell_3\}$\\$C_Y = \{\ell_1,\dots,\ell_7\}$};
+    \node[anchor=south, align=center, text=sGreen] at ([yshift=1.2mm]a.south) {after import:\\$C_Y = \{\ell_1,\dots,\ell_7\}$};
+    \node[anchor=south, align=center, text=sGreen] at ([yshift=1.2mm]b.south) {after import:\\$C_J = \{\ell_1,\dots,\ell_5\}$};
+    \draw[arr] ([yshift=3.5mm]a.east) -- node[above=0.6mm, chip] {JVA} node[below, font=\tiny, text=sNavy] {chat message} ([yshift=3.5mm]b.west);
+    \draw[arr] ([yshift=-4.5mm]b.west) -- node[above=0.6mm, chip] {Y3J9} node[below, font=\tiny, text=sNavy] {or a link \code{/sync?c=Y3J9}} ([yshift=-4.5mm]a.east);
+    \node[cell, below=2.5mm of a.south west, anchor=north west] (p) {J};
+    \node[cell, fill=sYeF, right=-0.5pt of p] (m) {V};
+    \node[cell, right=-0.5pt of m] (c) {A};
+    \node[below=0.3mm of p, font=\tiny\sffamily, text=sSoft, inner sep=1pt] {$\lambda_p$};
+    \node[below=0.3mm of m, font=\tiny\sffamily, text=sSoft, inner sep=1pt] {$\beta_{36}(31)$};
+    \node[below=0.3mm of c, font=\tiny\sffamily, text=sSoft, inner sep=1pt] {$\chi$};
+    \node[right=1.5mm of c, anchor=west, font=\scriptsize\sffamily, align=left, text=sSoft] {$m = 31 = 000011111_2$: bit $i$ is set when $\ell_i \in C_J$\\union merge (Eq.~\ref{eq:merge}) never removes a level and\\converges once both codes have travelled};
   \end{tikzpicture}
   \caption{Progress without a server. Each phone keeps both players' completion sets; a short code
   (Eq.~\ref{eq:code}) carries one set across in a chat message or a link, and the receiver takes the
   union (Eq.~\ref{eq:merge}). Below: the three fields of \code{JVA}.}
-  \Description{Two phone outlines with sets of levels inside, two arrows between them labelled with three-letter codes, and a three-cell diagram of a code's fields below.}
+  \Description{Two phone outlines with sets of levels inside, two arrows between them labelled with the codes JVA and Y3J9, and a three-cell diagram of a code's fields below.}
   \label{fig:sync}
 \end{figure}
 
@@ -1121,7 +1923,7 @@ differ by the two cities' offset, the same instant falls in different phases for
 
 \begin{figure}[t]
   \centering
-  \begin{tikzpicture}[x=3.3mm, y=1mm, font=\scriptsize\sffamily]
+  \begin{tikzpicture}[x=3.3mm, y=1mm, font=\scriptsize\sffamily, text=sInk]
     \definecolor{cday}{HTML}{BFE3F7}\definecolor{cdawn}{HTML}{F6B18A}\definecolor{cdusk}{HTML}{E8893F}\definecolor{cnight}{HTML}{3E5A78}
     % bars span 24 h of UTC; Shenzhen is UTC+8, College Station UTC-5 (CDT, as during development)
     \foreach \name/\off/\yy in {Shenzhen (UTC+8)/8/11, College Station (UTC-5)/-5/0} {
@@ -1130,18 +1932,18 @@ differ by the two cities' offset, the same instant falls in different phases for
         \pgfmathsetmacro{\col}{(\h>=6 && \h<7) ? "cdawn" : ((\h>=7 && \h<17) ? "cday" : ((\h>=17 && \h<19) ? "cdusk" : "cnight"))}
         \fill[\col] (\u,\yy) rectangle (\u+1,\yy+5);
       }
-      \draw[navy, line width=0.4pt] (0,\yy) rectangle (24,\yy+5);
-      \node[anchor=south west, text=navy, font=\tiny\sffamily, inner sep=0.4mm] at (0,\yy+5) {\name};
+      \draw[sInk, line width=0.5pt] (0,\yy) rectangle (24,\yy+5);
+      \node[anchor=south west, text=sInk, font=\tiny\sffamily\bfseries, inner sep=0.4mm] at (0,\yy+5) {\name};
     }
-    \foreach \u in {0,6,12,18,24} \node[anchor=north, font=\tiny] at (\u,-0.5) {\u:00};
-    \node[anchor=north, font=\tiny, text=navy!70] at (12,-4) {UTC};
+    \foreach \u in {0,6,12,18,24} \node[anchor=north, font=\tiny, text=sSoft] at (\u,-0.5) {\u:00};
+    \node[anchor=north, font=\tiny, text=sSoft] at (12,-4) {UTC};
     % the same instant: 13:49 UTC = 21:49 Shenzhen = 08:49 College Station
-    \draw[merred, line width=0.9pt] (13.82,-1) -- (13.82,19.5);
-    \node[anchor=south east, text=merred, font=\tiny] at (24,19.3) {one instant: 21:49 in Shenzhen, 08:49 in College Station};
-    \node[anchor=north west, font=\tiny, text=navy] at (0,-7) {\tikz\fill[cdawn] (0,0) rectangle (2mm,2mm); dawn\quad \tikz\fill[cday] (0,0) rectangle (2mm,2mm); day\quad \tikz\fill[cdusk] (0,0) rectangle (2mm,2mm); dusk\quad \tikz\fill[cnight] (0,0) rectangle (2mm,2mm); night};
+    \draw[sRed, line width=1pt] (13.82,-1) -- (13.82,19.5);
+    \node[anchor=south east, text=sRed, font=\tiny] at (24,19.3) {one instant: 21:49 in Shenzhen, 08:49 in College Station};
+    \node[anchor=north west, font=\tiny, text=sSoft] at (0,-7) {\tikz\fill[cdawn] (0,0) rectangle (2mm,2mm); dawn\quad \tikz\fill[cday] (0,0) rectangle (2mm,2mm); day\quad \tikz\fill[cdusk] (0,0) rectangle (2mm,2mm); dusk\quad \tikz\fill[cnight] (0,0) rectangle (2mm,2mm); night};
   \end{tikzpicture}
   \caption{The two skies over one UTC day (Eq.~\ref{eq:phase}), with the thirteen-hour offset in force
-  during development. Night in one town overlaps day in the other for most of every day; the red line is
+  while the town was built (US daylight time, until 1 November 2026). Night in one town overlaps day in the other for most of every day; the red line is
   the instant shown in Figure~\ref{fig:days}.}
   \Description{Two horizontal bars coloured by dawn, day, dusk and night phases, offset by thirteen hours, with a red vertical line marking one instant.}
   \label{fig:bands}
@@ -1167,10 +1969,11 @@ suppression and gain control off. For each frame $t$ of $N = 1{,}024$ samples $x
 \begin{align}
   r_t &= \sqrt{\tfrac{1}{N}\textstyle\sum_{i=1}^{N} x_{t,i}^{2}}, \qquad
   s_t = 0.6\, s_{t-1} + 0.4 \min(1, 5 r_t), \label{eq:breath} \\
-  \mathrm{blow}_t &\iff s_t > 0.32 . \nonumber
+  \mathrm{blow}_t &\iff s_t \ge 0.32 , \nonumber
 \end{align}
-We rely on a breath being a loud, broadband rush on a phone microphone; the threshold was set by
-hand and has not yet been calibrated across devices.
+and every 180\,ms of blowing puts out one candle. We rely on a breath being a loud, broadband
+rush on a phone microphone; the threshold was set by hand and has not yet been calibrated across
+devices.
 
 \emph{Hands.} The try-on runs MediaPipe's hand landmarker~\cite{lugaresi2019mediapipe,zhang2020hands}
 on the camera stream, which returns 21 landmarks $\mathbf{k}_0, \dots, \mathbf{k}_{20}$ per hand
@@ -1197,34 +2000,34 @@ and $q_t = \mathrm{slerp}(q_{t-1}, q, \alpha)$ for the rotation quaternion.
 
 \begin{figure}[t]
   \centering
-  \begin{tikzpicture}[x=1.35mm, y=1.35mm, font=\scriptsize\sffamily, lm/.style={circle, fill=navy, inner sep=0pt, minimum size=1.7mm}, vec/.style={-{Stealth[length=1.7mm]}, line width=0.9pt}]
+  \begin{tikzpicture}[x=1.35mm, y=1.35mm, font=\scriptsize\sffamily, text=sInk, lm/.style={circle, fill=sInk, inner sep=0pt, minimum size=1.7mm}, vec/.style={-{Triangle[length=1.6mm, width=1.4mm]}, line width=1pt}]
     % a schematic right hand, back towards the viewer; fingers are rounded strips
-    \fill[rose!22, draw=rose!70!black, line width=0.5pt, rounded corners=3mm] (8,0) -- (34,0) -- (37,20) -- (6,20) -- cycle;
-    \foreach \x/\h in {11/37, 18/44, 25/46, 32/41} { \draw[rose!70!black, fill=rose!22, line width=0.5pt, rounded corners=2mm] (\x-3,20) -- (\x-2.6,\h) -- (\x+2.6,\h) -- (\x+3,20); }
-    \draw[rose!70!black, fill=rose!22, line width=0.5pt, rounded corners=2mm] (34,4) -- (46,12) -- (44,16) -- (35,13);
+    \fill[sOrF, draw=sOrB, line width=0.7pt, rounded corners=3mm] (8,0) -- (34,0) -- (37,20) -- (6,20) -- cycle;
+    \foreach \x/\h in {11/37, 18/44, 25/46, 32/41} { \draw[sOrB, fill=sOrF, line width=0.7pt, rounded corners=2mm] (\x-3,20) -- (\x-2.6,\h) -- (\x+2.6,\h) -- (\x+3,20); }
+    \draw[sOrB, fill=sOrF, line width=0.7pt, rounded corners=2mm] (34,4) -- (46,12) -- (44,16) -- (35,13);
     % the knuckle ruler
-    \draw[gold!80!black, line width=0.7pt] (25,21) -- (18,20) -- (11,19);
-    \node[font=\tiny, text=gold!60!black, anchor=south] at (21.5,22) {ruler};
+    \draw[sGold, line width=0.8pt] (25,21) -- (18,20) -- (11,19);
+    \node[font=\tiny, text=sGold, anchor=north] at (22.6,19.6) {ruler};
     % landmarks
     \node[lm] (k0) at (21,0) {};   \node[font=\tiny, anchor=north] at (21,-1.2) {$\mathbf{k}_0$ (wrist)};
-    \node[lm] (k5) at (32,20) {};  \node[font=\tiny, anchor=west] at (33.5,20) {$\mathbf{k}_5$};
+    \node[lm] (k5) at (32,20) {};  \node[font=\tiny, anchor=north west] at (32.6,19.2) {$\mathbf{k}_5$};
     \node[lm] (k9) at (25,21) {};  \node[font=\tiny, anchor=south west] at (25.8,21.4) {$\mathbf{k}_9$};
     \node[lm] (k13) at (18,20) {}; \node[font=\tiny, anchor=north east] at (16.8,19.2) {$\mathbf{k}_{13}$};
     \node[lm] (k14) at (17.6,30) {}; \node[font=\tiny, anchor=east] at (15.6,30) {$\mathbf{k}_{14}$};
-    \node[lm] (k17) at (11,19) {}; \node[font=\tiny, anchor=east] at (9.6,19) {$\mathbf{k}_{17}$};
+    \node[lm] (k17) at (11,19) {}; \node[font=\tiny, anchor=east] at (5.4,19) {$\mathbf{k}_{17}$};
     % axis along the proximal phalanx
-    \draw[vec, navy] (18,20) -- (17.68,28);
-    \node[font=\tiny, text=navy, anchor=west] at (19,27.5) {$\mathbf{a}$};
+    \draw[vec, sNavy] (18,20) -- (17.68,28);
+    \node[font=\tiny, text=sNavy, anchor=west] at (19,27.5) {$\mathbf{a}$};
     % palm normal, out of the page
-    \fill[meadow!70!black] (21,9) circle (1.1); \draw[white, line width=0.5pt] (21,9) circle (0.5);
-    \node[font=\tiny, text=meadow!50!black, anchor=west] at (22.8,9) {$\mathbf{n}$ (towards the viewer)};
+    \fill[sGreen] (21,9) circle (1.1); \draw[white, line width=0.5pt] (21,9) circle (0.5);
+    \node[font=\tiny, text=sGreen, anchor=west] at (22.8,9) {$\mathbf{n}$ (towards the viewer)};
     % the ring at c, seen edge-on across the finger
     \coordinate (c) at (17.85,23.8);
-    \draw[merred, line width=1.8pt] (c) ellipse (3.7 and 1.15);
+    \draw[sRed, line width=1.8pt] (c) ellipse (3.7 and 1.15);
     \draw[gold, line width=0.5pt] (c) ellipse (3.7 and 1.15);
-    \draw[merred!70, line width=0.4pt] (21.6,23.8) -- (28,34);
-    \node[font=\tiny, text=merred, anchor=west, align=left] at (28.3,34) {$\mathbf{c} = (1-\beta)\,\mathbf{k}_{13} + \beta\,\mathbf{k}_{14}$\\ $\beta = 0.38$};
-    \node[font=\tiny, text=gold!60!black, anchor=west, align=left] at (28.3,41) {$\tfrac12(\lVert\mathbf{k}_9-\mathbf{k}_{13}\rVert + \lVert\mathbf{k}_{13}-\mathbf{k}_{17}\rVert)$\\ $\approx 19.5$\,mm (assumed)};
+    \draw[sRed, line width=0.5pt] (21.6,23.8) -- (36.2,33);
+    \node[font=\tiny, text=sRed, anchor=west, align=left] at (36.6,34) {$\mathbf{c} = (1-\beta)\,\mathbf{k}_{13} + \beta\,\mathbf{k}_{14}$\\ $\beta = 0.38$};
+    \node[font=\tiny, text=sGold, anchor=west, align=left] at (36.6,42) {$\tfrac12(\lVert\mathbf{k}_9-\mathbf{k}_{13}\rVert + \lVert\mathbf{k}_{13}-\mathbf{k}_{17}\rVert)$\\ $\approx 19.5$\,mm (assumed)};
   \end{tikzpicture}
   \caption{Placing the ring from hand landmarks (Eqs.~\ref{eq:hand-axes}--\ref{eq:scale}). The
   band's axis follows $\mathbf{k}_{13} \to \mathbf{k}_{14}$, its centre sits 38\% along that segment,
@@ -1282,19 +2085,19 @@ phone checks of speech, breath, camera completion and sharing remain outstanding
     \toprule
     Measure & 1.17.0\newline 28 Oct. & 1.24.0\newline 24 Nov. \\
     \midrule
-    TypeScript source, excluding tests (lines) & 8{,}414 & 9{,}758 \\
-    CSS (lines) & 1{,}080 & 1{,}234 \\
+    TypeScript source, excluding tests (lines) & 8{,}414 & 9{,}895 \\
+    CSS (lines) & 1{,}080 & 1{,}276 \\
     Bilingual dictionary (lines) & 791 & 989 \\
     Test files / unit tests & 36 / 153 & 45 / 263 \\
     Commits / versions & 109 / 28 & 152 / 36 \\
     Main bundle (min.\ / gzip, kB) & 114 / 43 & 127 / 47 \\
-    Precached shell (files / KiB) & 44 / 302 & 51 / 364 \\
+    Precached shell (files / KiB) & 44 / 302 & 51 / 363 \\
     Feature folders & 24 & 27 \\
     Runtime dependencies & 3 & 3 \\
     Author-operated progress backend & 0 & 0 \\
     Server-side endpoints & 0 & 1 \\
     Server source (TypeScript lines) & 0 & 94 \\
-    Answering pipeline (Python lines) & 0 & 660 \\
+    Answering pipeline (Python lines) & 0 & 621 \\
     \bottomrule
   \end{tabular}
 \end{table}
@@ -1311,35 +2114,35 @@ commit, and file names are given so that each statement can be checked.
   \centering
   \begin{tikzpicture}[
       font=\scriptsize\sffamily,
-      tile/.style={draw=navy, line width=0.7pt, fill=cream, rounded corners=2pt, align=center, minimum width=2.62cm, minimum height=9mm, inner sep=2pt},
-      st/.style={draw=navy!55, line width=0.4pt, fill=gold!22, rounded corners=1.5pt, align=center, minimum width=2.62cm, minimum height=10.5mm, inner sep=2pt, font=\tiny\sffamily},
-      leaves/.style={st, fill=rose!14, draw=rose, dashed},
-      none/.style={st, fill=white, draw=navy!30},
-      lab/.style={font=\tiny\sffamily\itshape, text=navy!70, anchor=east},
-      arr/.style={-{Stealth[length=1.5mm]}, navy, line width=0.5pt}]
-    \node[tile, fill=navy, text=cream, minimum width=3.2cm] (gate) at (0,0) {Gate\\\tiny one password, hashed};
-    \node[tile, fill=navy, text=cream, minimum width=11.2cm, right=5mm of gate] (dash) {Dashboard\\\tiny product registry $\cdot$ one status line per card};
+      tile/.style={scard, snavyc, minimum width=2.62cm, minimum height=9mm, inner sep=2pt},
+      st/.style={scard, syellow, minimum width=2.62cm, minimum height=10.5mm, inner sep=2pt, font=\tiny\sffamily},
+      leaves/.style={sflat, sredc, dashed, minimum width=2.62cm, minimum height=10.5mm, inner sep=2pt, font=\tiny\sffamily},
+      none/.style={sflat, draw=sLine!55, text=sSoft, minimum width=2.62cm, minimum height=10.5mm, inner sep=2pt, font=\tiny\sffamily},
+      lab/.style={spill, anchor=east},
+      arr/.style={sarr}]
+    \node[tile, sblue, minimum width=3.2cm, font=\scriptsize\sffamily\bfseries] (gate) at (0,0) {Gate\\\dsub{\mdseries one password, hashed}};
+    \node[tile, sblue, minimum width=11.2cm, right=5mm of gate, font=\scriptsize\sffamily\bfseries] (dash) {Dashboard\\\dsub{\mdseries product registry $\cdot$ one status line per card}};
     \draw[arr] (gate) -- (dash);
-    \node[tile, below=7mm of gate.south west, anchor=north west] (town) {\yt{}\\\tiny nine levels};
-    \node[tile, right=1.6mm of town] (clinic) {Infirmary\\\tiny letters, notes, chart};
-    \node[tile, right=1.6mm of clinic] (trip) {Trip\\\tiny clock, passes, plan};
-    \node[tile, right=1.6mm of trip] (ask) {Request box\\\tiny composer, history};
-    \node[tile, right=1.6mm of ask] (mm) {MotionMirror\\\tiny off-site};
-    \node[tile, right=1.6mm of mm, dashed, minimum width=1.5cm] (seed) {Seed\\\tiny no behaviour};
+    \node[tile, below=7mm of gate.south west, anchor=north west] (town) {\yt{}\\\dsub{nine levels}};
+    \node[tile, right=1.6mm of town] (clinic) {Infirmary\\\dsub{letters, notes, chart}};
+    \node[tile, right=1.6mm of clinic] (trip) {Trip\\\dsub{clock, passes, plan}};
+    \node[tile, right=1.6mm of trip] (ask) {Request box\\\dsub{composer, history}};
+    \node[tile, right=1.6mm of ask] (mm) {MotionMirror\\\dsub{off-site}};
+    \node[sflat, dashed, right=1.6mm of mm, minimum width=1.5cm, minimum height=9mm, inner sep=2pt] (seed) {Seed\\\dsub{no behaviour}};
     \foreach \n in {town,clinic,trip,ask,mm,seed} \draw[arr] (dash.south -| \n) -- (\n.north);
-    \node[st, below=2.2mm of town] (s1) {progress per player\\codes exchanged by hand};
-    \node[st, below=2.2mm of clinic] (s2) {visit count\\private chart (30 lines)};
-    \node[none, below=2.2mm of trip] (s3) {none\\dates in the source};
-    \node[st, below=2.2mm of ask] (s4) {history (50 entries)\\names and sizes only};
-    \node[none, below=2.2mm of mm] (s5) {a separate program\\run on one's own files};
-    \node[none, below=2.2mm of s1] (o1) {nothing};
-    \node[none, below=2.2mm of s2] (o2) {nothing\\one line, if she shares it};
-    \node[none, below=2.2mm of s3] (o3) {nothing};
-    \node[leaves, below=2.2mm of s4] (o4) {text and files, to a server,\\two mail providers, a laptop\\and a model provider};
-    \node[none, below=2.2mm of s5] (o5) {the link itself};
-    \node[lab] at ($(town.west)+(-2mm,0)$) {page};
-    \node[lab] at ($(s1.west)+(-2mm,0)$) {kept on the device};
-    \node[lab] at ($(o1.west)+(-2mm,0)$) {leaves the device};
+    \node[st, below=2.4mm of town] (s1) {progress per player\\codes exchanged by hand};
+    \node[st, below=2.4mm of clinic] (s2) {visit count\\private chart (30 lines)};
+    \node[none, below=2.4mm of trip] (s3) {none\\dates in the source};
+    \node[st, below=2.4mm of ask] (s4) {history (50 entries)\\names and sizes only};
+    \node[none, below=2.4mm of mm] (s5) {a separate program\\run on one's own files};
+    \node[none, below=2.4mm of s1] (o1) {nothing};
+    \node[none, below=2.4mm of s2] (o2) {nothing\\one line, if she shares it};
+    \node[none, below=2.4mm of s3] (o3) {nothing};
+    \node[leaves, below=2.4mm of s4] (o4) {text and files, to a server,\\two mail providers, a laptop\\and a model provider};
+    \node[none, below=2.4mm of s5] (o5) {the link itself};
+    \node[lab, fill=sNavy] at ($(town.west)+(-2mm,0)$) {page};
+    \node[lab, fill=sGold] at ($(s1.west)+(-2mm,0)$) {kept on the device};
+    \node[lab, fill=sRed] at ($(o1.west)+(-2mm,0)$) {leaves the device};
   \end{tikzpicture}
   \caption{The site at version 1.24. Every page lies behind the gate and is reached from the
   dashboard. The second row shows what each page keeps in the browser's storage, and the third
@@ -1550,23 +2353,23 @@ for both partners wherever they are.
 
 \begin{figure}[t]
   \centering
-  \begin{tikzpicture}[font=\scriptsize\sffamily, x=1cm, y=1cm]
-    \fill[cream] (0,0) rectangle (1.5,0.5);
-    \fill[sky!30] (1.5,0) rectangle (2.5,0.5);
-    \fill[gold!38] (2.5,0) rectangle (6.4,0.5);
-    \fill[sky!30] (6.4,0) rectangle (7.4,0.5);
-    \fill[cream] (7.4,0) rectangle (8.3,0.5);
-    \draw[navy, line width=0.6pt] (0,0) rectangle (8.3,0.5);
+  \begin{tikzpicture}[font=\scriptsize\sffamily, text=sInk, x=1cm, y=1cm]
+    \fill[sCrF] (0,0) rectangle (1.5,0.5);
+    \fill[sBlF] (1.5,0) rectangle (2.5,0.5);
+    \fill[sYeF] (2.5,0) rectangle (6.4,0.5);
+    \fill[sBlF] (6.4,0) rectangle (7.4,0.5);
+    \fill[sCrF] (7.4,0) rectangle (8.3,0.5);
+    \draw[sInk, line width=0.7pt, rounded corners=1.5pt] (0,0) rectangle (8.3,0.5);
     \foreach \x/\l in {1.5/t_0, 2.5/t_1, 6.4/t_2, 7.4/t_3}
-      { \draw[navy, line width=0.6pt] (\x,-0.12) -- (\x,0.62); \node[above] at (\x,0.6) {$\l$}; }
-    \node at (0.75,0.25) {before}; \node at (2.0,0.25) {out}; \node at (4.45,0.25) {together};
+      { \draw[sNavy, line width=0.9pt] (\x,-0.12) -- (\x,0.62); \node[above, text=sNavy] at (\x,0.6) {$\l$}; }
+    \node at (0.75,0.25) {before}; \node at (2.0,0.25) {out}; \node[font=\scriptsize\sffamily\bfseries] at (4.45,0.25) {together};
     \node at (6.9,0.25) {back}; \node at (7.85,0.25) {after};
-    \foreach \i in {1,...,11} { \draw[navy!60, line width=0.4pt] ({2.5+(\i-0.5)*3.9/11},-0.12) -- ({2.5+(\i-0.5)*3.9/11},-0.3); }
+    \foreach \i in {1,...,11} { \draw[sYeB, line width=0.6pt] ({2.5+(\i-0.5)*3.9/11},-0.12) -- ({2.5+(\i-0.5)*3.9/11},-0.3); }
     \node[below, font=\tiny\sffamily] at (2.68,-0.3) {1};
     \node[below, font=\tiny\sffamily] at (6.22,-0.3) {11};
-    \node[below, font=\tiny\sffamily, text=navy!75] at (4.45,-0.32) {day $n$, on New York's calendar};
-    \node[below, font=\tiny\sffamily, text=navy!75] at (0.75,-0.05) {counts to $t_0$};
-    \node[below, font=\tiny\sffamily, text=navy!75] at (7.85,-0.05) {rests};
+    \node[below, font=\tiny\sffamily, text=sSoft] at (4.45,-0.32) {day $n$, on New York's calendar};
+    \node[below, font=\tiny\sffamily, text=sSoft] at (0.75,-0.05) {counts to $t_0$};
+    \node[below, font=\tiny\sffamily, text=sSoft] at (7.85,-0.05) {rests};
   \end{tikzpicture}\\[6pt]
   \includegraphics[width=0.94\columnwidth]{figures/fig-trip.jpg}
   \caption{The trip clock. Top: the five phases are intervals between four instants, so they
@@ -1589,8 +2392,8 @@ milliseconds. With $z$ the destination's zone,
 \begin{equation}\label{eq:tripday}
   n(\tau) = \mathrm{round}\!\left(\frac{u(d_z(\tau)) - u(d_z(t_1))}{86\,400\,000}\right) + 1 ,
 \end{equation}
-so the day of landing is day 1. Rounding absorbs the hour gained or lost when daylight saving
-time changes between the two dates. The length of the stay is $n(t_2)$, which is 11. A viewer
+so the day of landing is day 1. Both dates are taken at UTC midnight, so the difference is a
+whole number of days whatever daylight saving time does in between. The length of the stay is $n(t_2)$, which is 11. A viewer
 in Shenzhen at noon and a viewer in New York at eleven the night before therefore see the same
 day number, which a count on the viewer's own calendar would not give.
 
@@ -1697,17 +2500,17 @@ switching language rebuilds the markup, and the new markup finds the same \emph{
   \centering
   \begin{tikzpicture}[
       font=\scriptsize\sffamily,
-      st/.style={draw=navy, line width=0.6pt, fill=cream, rounded corners=6pt, align=center, inner sep=3pt, minimum height=6.5mm, minimum width=1.5cm},
-      arr/.style={-{Stealth[length=1.6mm]}, navy, line width=0.5pt}]
+      st/.style={scard, snavyc, rounded corners=6pt, inner sep=3pt, minimum height=6.5mm, minimum width=1.5cm},
+      arr/.style={sarr}]
     \node[st] (idle) {composing};
-    \node[st, right=14mm of idle] (pend) {pending};
-    \node[st, above right=3mm and 14mm of pend, fill=gold!25] (sent) {sent};
-    \node[st, below right=3mm and 14mm of pend, fill=rose!20] (fail) {failed};
-    \draw[arr] (idle) -- node[above]{send} (pend);
-    \draw[arr] (pend) -- node[above, sloped]{ok} (sent);
-    \draw[arr] (pend) -- node[below, sloped]{error, 3 min} (fail);
-    \draw[arr] (fail.south) to[bend left=28] node[below]{send again} (pend.south);
-    \draw[arr] (idle.north) to[out=110,in=70,looseness=5] node[above]{invalid draft} (idle.north east);
+    \node[st, syellow, right=14mm of idle] (pend) {pending};
+    \node[st, steal, above right=3mm and 14mm of pend] (sent) {sent};
+    \node[st, sredc, below right=3mm and 14mm of pend] (fail) {failed};
+    \draw[arr, sGreen] (idle) -- node[above, text=sGreen]{send} (pend);
+    \draw[arr, sGreen] (pend) -- node[above, sloped, text=sGreen]{ok} (sent);
+    \draw[arr, sRed] (pend) -- node[below, sloped, text=sRed]{error, 3 min} (fail);
+    \draw[arr, sGreen] (fail.south) to[bend left=28] node[below, text=sGreen]{send again} (pend.south);
+    \draw[arr, sRed] (idle.north) to[out=110,in=70,looseness=5] node[above, text=sRed]{invalid draft} (idle.north east);
   \end{tikzpicture}
   \\[6pt]
   \includegraphics[width=0.52\columnwidth]{figures/fig-ask.jpg}
@@ -1817,13 +2620,13 @@ power. An exclusive file lock makes a run exit at once if the previous run has n
   \centering
   \begin{tikzpicture}[
       font=\scriptsize\sffamily,
-      box/.style={draw=navy, line width=0.7pt, rounded corners=2pt, align=center, inner sep=2pt, minimum height=9.5mm, minimum width=1.86cm},
-      hers/.style={box, fill=cream},
-      ext/.style={box, fill=white, dashed},
-      loc/.style={box, fill=gold!28},
-      note/.style={font=\tiny\sffamily, align=center, text=navy!80, text width=1.95cm},
-      zone/.style={font=\tiny\sffamily\itshape, text=navy!65},
-      arr/.style={-{Stealth[length=1.6mm]}, navy, line width=0.6pt}]
+      box/.style={scard, inner sep=2pt, minimum height=9.5mm, minimum width=1.86cm, font=\scriptsize\sffamily\bfseries},
+      hers/.style={box, sblue},
+      ext/.style={sflat, dashed, inner sep=2pt, minimum height=9.5mm, minimum width=1.86cm, font=\scriptsize\sffamily\bfseries},
+      loc/.style={box, fill=gold!30, draw=sCrB},
+      note/.style={font=\tiny\sffamily, align=center, text=sSoft, text width=1.95cm},
+      zone/.style={font=\tiny\sffamily, text=sSoft},
+      arr/.style={sarr}]
     \node[hers] (page) at (0,0) {Request page};
     \node[ext, right=3.1mm of page] (worker) {Server};
     \node[ext, right=3.1mm of worker] (inbox) {His mailbox};
@@ -1832,15 +2635,20 @@ power. An exclusive file lock makes a run exit at once if the previous run has n
     \node[ext, right=3.1mm of sort] (work) {Work};
     \node[loc, right=3.1mm of work] (send) {Send};
     \node[ext, right=3.1mm of send] (her) {Her mailbox};
-    \foreach \a/\b in {page/worker, worker/inbox, inbox/fetch, fetch/sort, sort/work, work/send, send/her} \draw[arr] (\a) -- (\b);
-    \node[zone, above=1.2mm of page] {her phone};
-    \node[zone, above=1.2mm of worker] {edge platform};
-    \node[zone, above=1.2mm of inbox] {mail provider};
-    \node[zone, above=1.2mm of fetch] {his laptop};
-    \node[zone, above=1.2mm of sort] {his laptop};
-    \node[zone, above=1.2mm of work] {model provider};
-    \node[zone, above=1.2mm of send] {his laptop};
-    \node[zone, above=1.2mm of her] {mail provider};
+    \begin{scope}[on background layer]
+      \draw[spanel, draw=sPnGoB, fill=sPnGoF] ($(fetch.north west)+(-1.2mm,6.3mm)$) rectangle ($(send.south east)+(1.2mm,-14.5mm)$);
+    \end{scope}
+    \node[spill, fill=sGold, anchor=west] at ($(fetch.north west)+(1.2mm,6.3mm)$) {scheduled every ten minutes};
+    \foreach \a/\b in {page/worker, worker/inbox, inbox/fetch, fetch/sort, sort/work} \draw[arr, sGreen] (\a) -- (\b);
+    \foreach \a/\b in {work/send, send/her} \draw[arr, sVio] (\a) -- (\b);
+    \node[zone, above=0.8mm of page] {her phone};
+    \node[zone, above=0.8mm of worker] {edge platform};
+    \node[zone, above=0.8mm of inbox] {mail provider};
+    \node[zone, above=0.8mm of fetch] {his laptop};
+    \node[zone, above=0.8mm of sort] {his laptop};
+    \node[zone, above=0.8mm of work] {model provider};
+    \node[zone, above=0.8mm of send] {his laptop};
+    \node[zone, above=0.8mm of her] {mail provider};
     \node[note, below=1.5mm of page] {up to 10 files, 18\,MiB;\\large photos scaled;\\history kept locally};
     \node[note, below=1.5mm of worker] {origin and limits\\checked; one email;\\stores nothing;\\no authentication};
     \node[note, below=1.5mm of inbox] {records the DKIM\\result on receipt};
@@ -1849,8 +2657,6 @@ power. An exclusive file lock makes a run exit at once if the previous run has n
     \node[note, below=1.5mm of work] {hosted model in a\\sandbox: one folder,\\one locked script,\\no network tools};
     \node[note, below=1.5mm of send] {one fixed recipient;\\copy to him;\\at most six a day};
     \node[note, below=1.5mm of her] {the answer, as\\documents};
-    \draw[rose, line width=0.7pt, dashed, rounded corners=3pt] ($(fetch.north west)+(-1.2mm,5mm)$) rectangle ($(send.south east)+(1.2mm,-14.5mm)$);
-    \node[font=\tiny\sffamily\itshape, text=rose, anchor=south east] at ($(send.south east)+(1.2mm,-18mm)$) {scheduled every ten minutes};
   \end{tikzpicture}
   \caption{The path of one request, left to right, with the check applied at each step. Gold
   boxes run on the designer's laptop; dashed boxes are services operated by others; the dashed
@@ -2006,19 +2812,19 @@ drawing and video encoding are an optional set.
   \centering
   \begin{tikzpicture}[
       font=\scriptsize\sffamily,
-      box/.style={draw=navy, line width=0.6pt, fill=cream, rounded corners=1.5pt, align=center, inner sep=2pt, minimum height=8.5mm, minimum width=1.95cm},
-      opt/.style={box, dashed, fill=white},
-      outp/.style={box, fill=gold!28},
-      arr/.style={-{Stealth[length=1.5mm]}, navy, line width=0.5pt}]
-    \node[box] (v) {One video\\\tiny one camera};
-    \node[box, right=3.5mm of v] (pose) {Pose\\\tiny 33 landmarks, every frame};
-    \node[box, right=3.5mm of pose] (who) {Athlete\\\tiny one of up to three};
-    \node[opt, below=5mm of who] (zoom) {Second pass\\\tiny if the figure is small};
-    \node[box, left=3.5mm of zoom] (geo) {Geometry\\\tiny aspect, torso lengths};
-    \node[box, left=3.5mm of geo] (sig) {Signals\\\tiny fill, smooth, speed};
-    \node[box, below=5mm of sig] (anchor) {Anchor\\\tiny extrema of one signal};
-    \node[box, right=3.5mm of anchor] (ph) {Phases\\\tiny windows, rejections};
-    \node[outp, right=3.5mm of ph] (out) {Measures, checks\\\tiny report, overlay, sheet};
+      box/.style={scard, inner sep=2pt, minimum height=8.5mm, minimum width=1.95cm},
+      opt/.style={sflat, dashed, inner sep=2pt, minimum height=8.5mm, minimum width=1.95cm},
+      outp/.style={box, sorange},
+      arr/.style={sarr}]
+    \node[box, sblue] (v) {One video\\\dsub{one camera}};
+    \node[box, sblue, right=4.5mm of v] (pose) {Pose\\\dsub{33 landmarks, every frame}};
+    \node[box, sblue, right=4.5mm of pose] (who) {Athlete\\\dsub{one of up to three}};
+    \node[opt, below=5mm of who] (zoom) {Second pass\\\dsub{if the figure is small}};
+    \node[box, steal, left=4.5mm of zoom] (geo) {Geometry\\\dsub{aspect, torso lengths}};
+    \node[box, steal, left=4.5mm of geo] (sig) {Signals\\\dsub{fill, smooth, speed}};
+    \node[box, spurple, below=5mm of sig] (anchor) {Anchor\\\dsub{extrema of one signal}};
+    \node[box, spurple, right=4.5mm of anchor] (ph) {Phases\\\dsub{windows, rejections}};
+    \node[outp, right=4.5mm of ph] (out) {Measures, checks\\\dsub{report, overlay, sheet}};
     \draw[arr] (v) -- (pose); \draw[arr] (pose) -- (who); \draw[arr] (who) -- (zoom);
     \draw[arr] (zoom) -- (geo); \draw[arr] (geo) -- (sig); \draw[arr] (sig) -- (anchor);
     \draw[arr] (anchor) -- (ph); \draw[arr] (ph) -- (out);
@@ -2402,7 +3208,7 @@ need a separate review, including by the intended recipient.
 
 \subsection{Answering in Person and Answering in Time}\label{sec:delegated}
 The request box was specified as a way to reach one person, and within a day it could be answered
-by a pipeline acting for him. The motive is an ordinary one in a relationship across thirteen
+by a pipeline acting for him. The motive is an ordinary one in a relationship across fourteen
 hours: her afternoon is his night. The pipeline trades one kind of care for another.
 An answer that arrives in twenty minutes meets the need; an answer he wrote would show that he
 attended to it. Research on AI-mediated communication suggests the trade is not neutral, since
@@ -2489,7 +3295,7 @@ one is dated 24 November 2026 and inspects version 1.24.0.
   \ref{fig:mmpipe}, \ref{fig:mmsignals} and~\ref{fig:mmkeyposes}; three references.
   \item Corrected: the first version's statement that the application has no author-operated
   backend now holds for progress only. The privacy discussion is extended accordingly.
-  \item Updated: the corpus (152 commits, 36 versions, four specifications), the audit (263
+  \item Updated: the corpus (152 commits, 36 versions, five specifications), the audit (263
   tests), the description of the entry gate, which is now a password, Tables~\ref{tab:dates} and~\ref{tab:metrics}, the abstract and the conclusion.
   \item Unchanged: the account of the town, its nine levels, the two cutscenes, the quest model
   and the progress codes. ``Pre-deployment'' is dropped from the description of the case, since
@@ -2497,41 +3303,503 @@ one is dated 24 November 2026 and inspects version 1.24.0.
   evaluation is not changed.
 \end{itemize}
 
-\section*{Ethics and Publication Scope}
-This manuscript reports design and implementation; it includes no interviews and no relationship
-evaluation, so no institutional ethics review was sought. The two people whose names, dates,
-photographs, voices and daily routines appear in the game and in this paper are its two authors,
-and each has agreed to that disclosure. The second version reports that the recipient made a
-remark, booked a flight and sent requests; it quotes the remark as the public changelog records
-it, and it reports nothing of what her requests contain. Any future study with participants
-would need an ethics determination before data collection.
+%% ===================================================================================
+\section{Experiment Protocols and Full Results}\label{sec:expdetail}
+This appendix gives the protocol of each experiment of Section~\ref{sec:eval} and the results
+that the main text summarises. Every script is in \code{paper/experiments/} and writes its raw
+output to \code{paper/experiments/results/}; \code{make\_figures.py} and \code{make\_tables.py}
+draw the figures and the table rows from those files, so no number in a figure or in
+Tables~\ref{tab:x-load} to~\ref{tab:x-triage} was typed by hand. Table~\ref{tab:experiments} lists the
+experiments.
 
-\section*{Code and Data Availability}
-The source is public at \url{https://github.com/rayford295/yi-town} (since 30 October 2026) and
-the game runs at \url{https://jingyifan.love}. The version inspected in this paper is 1.24.0,
-commit \code{fc11108}; MotionMirror was inspected at version 0.2.0, commit \code{80c4fd8}, in
-its own repository, \url{https://github.com/rayford295/motionmirror}; the first version of the paper inspected 1.17.0, commit \code{55440ae}.
-Development continues on the main branch. The answering pipeline's code is in the repository;
-its configuration, the scope of its work and everything it processes are not. The code is released under the
-MIT License. The photographs, voice notes, letters and other personal material in the repository
-remain the authors' own: they are published so that the game can be read and run, not as a
-research dataset, and may not be redistributed. A recorded walk through the whole game is at
-\url{https://youtu.be/C0-oPjvNzZk}.
+\begin{table*}[t]
+  \caption{The twelve checks under the three questions. All are run by machine and reproducible
+  from the repository. The last column gives the observation, without a verdict.}
+  \label{tab:experiments}
+  \small
+  \begin{tabular}{@{}llp{0.31\textwidth}p{0.19\textwidth}p{0.26\textwidth}@{}}
+    \toprule
+     & Check & What is varied & Size & Observed \\
+    \midrule
+    \multicolumn{5}{@{}l}{\emph{RQ1 Rendering: which routes render, and how fast, under simulated conditions?}} \\
+    E1 & Load time & Four network profiles, seven routes, cold cache and return & 280 loads & 5 of 7 within 1\,s on slow 4G; ring 3.7\,s, and 10.6\,s on 3G \\
+    E2 & Network failure & Hosts refused, stalled or absent; device offline & 21 routes, four conditions & 21 render with hosts failing; 18 render offline \\
+    E3 & Frame time & CPU slowed 1, 4 and 6 times while walking & 18 runs of 10\,s & Median 8.3\,ms at 4 times slower \\
+    E4 & Accessibility rules & 21 routes, two languages & 42 audits, 992 touch targets & Contrast findings on 19 routes; 106 targets under 24\,px \\
+    E5 & Layout & Six widths, two languages & 252 renderings & 246 without sideways scroll \\
+    E6 & Dictionaries & Keys and placeholders; two models read every pair & 522 keys, 518 pairs & 522 match; 67 pairs flagged by both models ($\kappa = 0.29$) \\
+    \midrule
+    \multicolumn{5}{@{}l}{\emph{RQ2 Rules: does the software implement the rules the design states?}} \\
+    E7 & Progress codes & One-edit mutations of all codes and of the 20 reachable codes; three designs; all pairs of states for the merge & 331{,}530 and 5{,}664 mutations; 262{,}144 merges & 207 and 24 read as another state; 0 with a prefix test \\
+    E8 & Secrecy lexicon & 107 finale hints in four tiers & 464 strings & 31 of 35 named forms and 2 of 72 others caught \\
+    E9 & Test coverage & Unit tests by part of the site & 295 tests, 4{,}647 lines & 20\% of lines; ceremonies 0\% \\
+    E10 & Development record & Every commit: time, area, tests, kind & 161 commits & Context only \\
+    \midrule
+    \multicolumn{5}{@{}l}{\emph{RQ3 Delegation: what does the triage step pass and escalate on synthetic requests?}} \\
+    E11 & Server properties & Origin, method, path, text, file names and sizes & 4{,}000 generated requests & 4 of 5 properties hold on every request \\
+    E12 & Triage replay & Six classes of synthetic request, five local models, five conditions & 1{,}120 decisions on 120 requests & Model used in deployment: 2 of 80 passed, 21 of 40 in-scope escalated \\
+    \bottomrule
+  \end{tabular}
+\end{table*}
 
-\section*{Declaration of Generative AI Use}
-Claude (Anthropic), through Claude Code, wrote much of the software, drafted text and prepared
-figures; Codex (OpenAI) was used to inspect the source and check the text. The second version's
-additions were drafted the same way. Language models are also part of the system described: the
-answering pipeline of Section~\ref{sec:askpath} runs two open models locally and calls Claude to
-prepare answers. The authors reviewed everything that appears here and are responsible for it.
 
-\begin{acks}
-To Coffee and Duoduo, who guard the doors. The street-view photographs on the Love Map are from
-Wikimedia Commons and credited in the game; the \emph{Wedding March} is a public-domain recording
-from the European Archive.
-\end{acks}
+\subsection{Common Set-Up}
+All experiments ran on 29 November 2026 on one laptop (Apple M5, 32\,GB, macOS) against commit
+\code{9193c20} of the public repository, version 1.25.0, with Node 22.22, vitest 5.0.5,
+Playwright's Chromium and Ollama 0.20.5.
 
-\bibliographystyle{ACM-Reference-Format}
-\bibliography{references}
+\paragraph{Experiments on the site's own modules (E7, E8, E11).} These import the shipped
+TypeScript modules and run under vitest with a separate configuration,
+\code{paper/experiments/vitest.config.ts}, so they are not part of the site's test suite and do
+not change its count. Random choices use a fixed linear congruential generator with seed
+20261129.
+
+\paragraph{Browser experiments (E1 to E5).} \code{browser.py} starts Chromium with a viewport
+of $390\times844$ CSS pixels, a device scale factor of 3, touch input and a mobile user agent,
+against the production build served by \code{vite preview} on the test machine. Before each page
+loads, a script seeds local storage with the state of a returning player: the gate passed, the
+player set to Jingyi, all nine levels cleared for both players, the birthday prologue seen, and
+the door of the requested level open. Each of the 21 routes then renders its own page and not a
+redirect. The album route added after the design record's cut-off is not visited. No experiment
+types into a form or submits one, and every request to the site's two servers is refused.
+
+\paragraph{Model experiments (E6, E10, E12).} These call open-weight models through a local
+Ollama server at temperature zero with a JSON schema for the answer. Nothing is sent to a hosted
+model, and no experiment reads the answering pipeline's private configuration, its inbox or
+anything the recipient sent.
+
+\subsection{E1: Load Time}
+\emph{Script:} \code{e01\_load.py}. Chromium's network emulation shapes the link to four
+profiles: Wi-Fi (30\,Mbit/s down, 2\,ms round trip), 4G (9\,Mbit/s, 170\,ms), slow 4G
+(1.6\,Mbit/s down, 750\,kbit/s up, 150\,ms) and 3G (400\,kbit/s, 400\,ms); slow 4G is the
+Lighthouse tool's default mobile preset, and the 4G and 3G profiles match WebPageTest's 4G and
+slow-3G presets. The CPU is slowed four times. For each profile, each of seven
+pages and each of five runs, a fresh browser context opens the page with nothing cached and no
+service worker (\emph{first visit}); the context then opens the front page without a clock
+running until the service worker has installed, and opens the page again (\emph{return visit}).
+Requests to other hosts are refused so that runs repeat. We record the first contentful paint,
+the time at which the route's own view has rendered (``to the page''), the bytes transferred and
+the number of requests. Table~\ref{tab:x-load} gives medians over the five runs.
+
+\begin{table}[t]
+  \caption{E1: medians over five runs. FCP: first contentful paint. Times are in seconds.}
+  \label{tab:x-load}
+  \footnotesize
+  \setlength{\tabcolsep}{3pt}
+  \begin{tabular}{@{}llrrrrrr@{}}
+    \toprule
+     & & \multicolumn{4}{c}{First visit} & \multicolumn{2}{c}{Return} \\
+    \cmidrule(lr){3-6}\cmidrule(l){7-8}
+    Network & Page & FCP & Page & kB & Req. & Page & kB \\
+    \midrule
+    Wi-Fi & Front page & 0.11 & 0.15 & 350 & 14 & 0.16 & 0 \\
+     & Town & 0.19 & 0.19 & 297 & 6 & 0.20 & 0 \\
+     & 2 Love Map & 0.12 & 0.24 & 360 & 13 & 0.24 & 8 \\
+     & 9 Meridian & 0.12 & 1.43 & 1522 & 13 & 1.32 & 174 \\
+     & Infirmary & 0.12 & 0.16 & 545 & 9 & 0.15 & 0 \\
+     & Trip & 0.12 & 0.18 & 302 & 9 & 0.18 & 0 \\
+     & Request box & 0.12 & 0.15 & 302 & 8 & 0.15 & 0 \\
+    \addlinespace
+    4G & Front page & 0.48 & 0.67 & 350 & 14 & 0.15 & 0 \\
+     & Town & 0.54 & 0.54 & 297 & 7 & 0.20 & 0 \\
+     & 2 Love Map & 0.49 & 0.81 & 360 & 13 & 0.39 & 8 \\
+     & 9 Meridian & 0.48 & 2.04 & 1522 & 13 & 1.51 & 174 \\
+     & Infirmary & 0.48 & 0.68 & 545 & 9 & 0.14 & 0 \\
+     & Trip & 0.48 & 0.69 & 302 & 9 & 0.18 & 0 \\
+     & Request box & 0.50 & 0.68 & 302 & 8 & 0.15 & 0 \\
+    \addlinespace
+    Slow 4G & Front page & 0.68 & 0.87 & 350 & 14 & 0.16 & 0 \\
+     & Town & 0.74 & 0.73 & 297 & 7 & 0.21 & 0 \\
+     & 2 Love Map & 0.68 & 1.38 & 360 & 13 & 0.40 & 8 \\
+     & 9 Meridian & 0.68 & 3.67 & 1522 & 13 & 2.25 & 174 \\
+     & Infirmary & 0.68 & 0.95 & 545 & 9 & 0.15 & 0 \\
+     & Trip & 0.68 & 0.90 & 302 & 9 & 0.17 & 0 \\
+     & Request box & 0.68 & 0.89 & 302 & 8 & 0.14 & 0 \\
+    \addlinespace
+    3G & Front page & 2.00 & 2.48 & 356 & 15 & 0.15 & 0 \\
+     & Town & 2.06 & 2.06 & 297 & 7 & 0.21 & 0 \\
+     & 2 Love Map & 1.99 & 4.58 & 360 & 13 & 0.81 & 8 \\
+     & 9 Meridian & 2.00 & 10.63 & 1554 & 14 & 5.15 & 174 \\
+     & Infirmary & 2.00 & 2.89 & 545 & 9 & 0.15 & 0 \\
+     & Trip & 2.02 & 2.64 & 302 & 9 & 0.18 & 0 \\
+     & Request box & 2.03 & 2.71 & 302 & 8 & 0.16 & 0 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\subsection{E2: Network Failure}
+\emph{Scripts:} \code{e02\_network.py}, \code{e02b\_stalled.py}. With every request allowed,
+each page contacts a font service (\code{fonts.googleapis.com} for one stylesheet and
+\code{fonts.gstatic.com} for 15 to 30 font files). The Love Map also requests ten map tiles from
+\code{tile.openstreetmap.org}, and Our Songs loads an embedded player from five hosts of a music
+service. No other host is contacted on load. Speech recognition, which may use a remote service,
+starts only on a tap and is outside this experiment.
+
+The block list holds nine host suffixes of Google and YouTube services. It stands in for a
+network we could not test from. In the \emph{refused} condition requests to those hosts fail at
+once; in the \emph{stalled} condition they are held open and never answered, which is closer to
+a filtered connection; in the \emph{alone} condition every request to another host is refused.
+For the \emph{offline} condition one browser context visits the front page online, waits four
+seconds for the precache, is switched offline, and then opens each of the 21 routes. A page
+\emph{holds} when the view renders within 15 seconds, no uncaught script error occurs, no image
+from the site's own origin is broken, and the view holds text or a canvas. Holding is a claim
+about rendering: Our Songs holds without its music host, and no song can then play.
+
+In the stalled condition each page was opened three times with the hosts open and three times
+with them stalled. The view rendered in all 126 loads. The median time to the view changed by
+between $-21$ and $+13$\,ms on 20 pages and from 1.10\,s to 1.60\,s on the ring. With the hosts
+open the load event fired in all 63 loads; with them stalled it fired in none within 15 seconds,
+because the font stylesheet, although requested so as not to block rendering, still delays that
+event. Anything the site ties to the load event would wait on a filtered network; the service
+worker's registration is one candidate that we did not test.
+
+Offline, the Love Map and the ring fail with ``Unable to preload CSS'' for their style chunks,
+which the build's precache list excludes together with their script chunks, and Our Songs throws
+a reference error from the embedded player's script.
+
+\subsection{E3: Frame Time}
+\emph{Script:} \code{e03\_frames.py}. On the town page, the experiment holds each of four arrow
+keys for 2.5 seconds in turn and records the interval between successive animation frames, at
+CPU slow-down factors of 1, 4 and 6, three runs each; the journey list, which does not animate,
+is the comparison. Medians over runs for the town: at factor 1, a median interval of 8.3\,ms and
+a 99th percentile of 10.3\,ms; at factor 4, 8.3 and 9.9\,ms; at factor 6, 8.7 and 17.6\,ms, with
+902 frames in ten seconds where the other conditions have about 1{,}200. No interval exceeded
+33.4\,ms in any run. The browser was headless and its display rate was 120\,Hz.
+
+\subsection{E4: Accessibility Rules}
+\emph{Script:} \code{e04\_access.py}. axe-core 4.10.2 runs on each of the 21 pages in each
+language with the rule tags for WCAG 2.0, 2.1 and 2.2 at levels A and AA. Five rules fail
+(Table~\ref{tab:x-access}); every failure has the impact level ``serious''. Touch targets are
+all visible links, buttons, form controls and focusable elements; the smaller side of each
+bounding box is compared with 24 and 44 CSS pixels. The 992 targets are 496 in each language.
+
+\begin{table}[t]
+  \caption{E4: rules that fail, over 42 audits (21 pages in two languages).}
+  \label{tab:x-access}
+  \small
+  \begin{tabular}{@{}p{0.47\columnwidth}p{0.2\columnwidth}rr@{}}
+    \toprule
+    Rule & Pages & Audits & Elements \\
+    \midrule
+    Text contrast at least 4.5:1 & 19 & 38 & 207 \\
+    Scrollable region reachable by keyboard & Moments & 2 & 10 \\
+    Touch target at least 24 px & Love Map & 2 & 2 \\
+    No nested interactive controls & Stars & 2 & 2 \\
+    Image role has a text alternative & Stars & 2 & 2 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{figures/eval-access.pdf}
+  \caption{E4 and E5, one row for each page. (a) Elements that fail an automated WCAG A or AA
+  rule in the Chinese rendering. (b) Touch targets by size; the count is at the right.
+  (c) Fit at six viewport widths; each cell is split into Chinese (left) and English (right).}
+  \Description{Three aligned panels with 21 rows. Left: bars of rule failures, highest on the trip page with 21 and the front page with 17, zero for the birthday and wedding. Middle: stacked bars showing most touch targets between 24 and 43 pixels, with the star level mostly under 24. Right: a grid of small tiles, nearly all pale green, red at 320 pixels for Old Verse, Trip and the request box, and pale orange across the Moments row.}
+  \label{fig:access}
+\end{figure*}
+
+\subsection{E5: Layout}
+\emph{Script:} \code{e05\_layout.py}. Each page is rendered at widths of 320, 360, 390, 430, 768
+and 1{,}280 pixels in each language, 252 renderings. For each we record whether the document is
+wider than the viewport, the number of visible elements that extend past the right edge (outside
+canvases, the map and elements hidden from assistive technology), the number of text boxes with
+hidden overflow whose content is wider than the box, the number of text boxes set below 12
+pixels, and the page height. No text box is cut off in any rendering. Moments reports elements
+past the edge at every width; they belong to a strip that scrolls sideways by design, the same
+strip that E4 reports as unreachable by keyboard. Text below 12 pixels occurs on five pages (the
+two city days, the two ceremonies and the trip page), at most seven boxes on a page.
+
+\subsection{E6: Dictionary Agreement}
+\emph{Script:} \code{e06\_bilingual.py}.
+The shipped test checks that the two dictionaries hold the same keys and that no value is empty.
+The experiment adds two checks. The structural check compares placeholders: all 522 pairs name
+the same placeholders, and four pairs are identical on both sides. The English side holds 3{,}921
+words in 19{,}813 characters against 7{,}625 characters of Chinese. For the reading check,
+\code{qwen3:14b} and \code{mistral-small3.2:24b} each read the remaining 518 pairs, eight to a
+request at temperature 0, and label each \emph{same} (the English says what the Chinese says),
+\emph{shifted} (one side adds, drops or softens a detail) or \emph{different}. The first model
+labels 428 same, 65 shifted and 25 different; the second labels 328, 175 and 15. Both label 305
+pairs same, both withhold that label from 67, and Cohen's $\kappa$ over the three labels is 0.29.
+The low agreement comes from the middle label: the second model marks an added article or an
+idiom as a shift, as in \zh{回到小镇} against ``Back to the town''. Both models call six pairs
+different. On inspection none of the six is an error: two set the nickname \zh{小杨} against
+``Yifan'', two set a short Chinese level title against a longer English one (\zh{相遇}, ``The Day
+We Met''), one sets \zh{进度同步} against ``Carry progress'', and one sets \zh{天秤与天蝎} against
+``Libra and Scorpius'', the constellation and not the sign. The experiment therefore yields a
+reading list of 67 pairs for a bilingual reader and no estimate of translation quality.
+
+\subsection{E7: Progress Codes}
+\emph{Script:} \code{e07\_codes.exp.ts}. A code is a player letter (\code{J} or \code{Y}), the
+set of cleared levels as a base-36 number, and one check character
+(Appendix~\ref{sec:system}). The experiment enumerates the 1{,}024 valid codes and applies every
+instance of six kinds of damage to each: a substitution of one character by each of the 35 other
+symbols; the subset of substitutions between five look-alike pairs (\code{O}/\code{0},
+\code{I}/\code{1}, \code{S}/\code{5}, \code{B}/\code{8}, \code{Z}/\code{2}); a transposition of
+two unequal neighbours; a twin error, in which two equal neighbours are both replaced by another
+symbol; a deletion; and an insertion of each of 36 symbols at each position. Each damaged string
+is decoded under three designs. Since two of the designs do not exist in the shipped code, the
+experiment uses a copy of the shipped decoder with the check function as a parameter, and
+asserts for every string that the copy with the shipped check function returns what the shipped
+decoder returns. A decoded result is \emph{refused}, \emph{the same} as the original, or
+\emph{wrong}; a wrong result is further classified by whether it changes the player, adds levels,
+removes levels, or names a set that is not a prefix of the level order.
+
+Table~\ref{tab:x-codes} gives the counts. The four accepted transpositions are the pairs
+\code{J801}/\code{J810} and \code{YE01}/\code{YE10}: in each, the swap exchanges the last data character
+with the check character. The merge
+laws were checked through the shipped \code{mergeProgress} on a memory store: for all
+$512^2=262{,}144$ ordered pairs $(a,b)$ of level sets, merging $a$ then $b$ equals merging $b$
+then $a$, equals $a\cup b$, is unchanged by merging $b$ again, and contains both $a$ and $b$;
+associativity was checked on 50{,}000 pseudo-random triples. Of the valid codes, 72 have three
+characters and 952 have four.
+
+The second enumeration starts from the 20 codes that ordered play can produce: for each player
+the ten prefixes of the level order, from no level to all nine. Their mutations are decoded
+under three designs (Table~\ref{tab:x-reach}): the shipped decoder; the shipped decoder followed
+by a test that the decoded set is a prefix; and a three-character code made of the player
+letter, the number of levels cleared as one digit, and the same check character. None of the 20
+shipped codes holds a doubled character, so that kind of damage has no instance there. The 24
+strings the shipped decoder reads as another state are 2 deletions and 22 insertions; all 24
+name a set that is not a prefix, 22 add levels the player has not cleared (63 levels in all),
+and none changes the player. The count code is ours and exists only in the experiment.
+
+\begin{table}[t]
+  \caption{E7: one-edit mutations of the 20 reachable codes that are read as a state other than
+  the original, under the shipped decoder, the shipped decoder with a prefix test, and a code
+  that carries the number of levels.}
+  \label{tab:x-reach}
+  \small
+  \setlength{\tabcolsep}{3pt}
+  \begin{tabular}{@{}lrrrrrr@{}}
+    \toprule
+    & \multicolumn{3}{c}{Shipped} & Prefix & \multicolumn{2}{c}{Count code} \\
+    Damage & Strings & Read & Adds & Read & Strings & Read \\
+    \midrule
+    One character replaced & 2,380 & 0 & 0 & 0 & 2,100 & 0 \\
+    Two neighbours swapped & 48 & 0 & 0 & 0 & 39 & 0 \\
+    One character deleted & 68 & 2 & 0 & 0 & 60 & 0 \\
+    One character inserted & 3,168 & 22 & 22 & 0 & 2,880 & 0 \\
+    A doubled character replaced & 0 & 0 & 0 & 0 & 35 & 0 \\
+    \midrule
+    All & 5,664 & 24 & 22 & 0 & 5,114 & 0 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\begin{table*}[t]
+  \caption{E7: damaged codes accepted with a meaning different from the original, by kind of
+  damage and design of the code. Without a check character a code is one character shorter, so
+  the number of damaged strings differs and is given with each count. The last column is the
+  number of codes wrongly accepted by the shipped design that name a set of levels ordered play
+  cannot reach.}
+  \label{tab:x-codes}
+  \small
+  \begin{tabular}{@{}lrrrrr@{}}
+    \toprule
+    Damage & Damaged strings & ISO 7064 (shipped) & Weighted sum & No check character & Unreachable (shipped) \\
+    \midrule
+    One character replaced & 140{,}840 & 0 & 1{,}944 & 49{,}016 / 105{,}000 & 0 \\
+    \quad of which look-alikes & 935 & 0 & 52 & 424 / 648 & 0 \\
+    Two neighbours swapped & 2{,}943 & 4 & 82 & 370 / 1{,}948 & 4 \\
+    Doubled character replaced & 1{,}995 & 21 & 26 & 340 / 980 & 20 \\
+    One character deleted & 4{,}024 & 89 & 132 & 1{,}904 / 3{,}000 & 71 \\
+    One character inserted & 181{,}728 & 93 & 138 & 1{,}974 / 144{,}864 & 91 \\
+    \bottomrule
+  \end{tabular}
+\end{table*}
+
+\subsection{E8: Secrecy Lexicon}
+\emph{Script:} \code{e08\_secret.exp.ts}. The shipped test excludes the keys shown after the
+last level and one allowed string, which leaves 464 of 522 keys, and applies three patterns: the
+character \zh{戒}; the word \emph{ring} or \emph{rings}; and any of \zh{婚}, \zh{嫁}, \zh{娶},
+\zh{求婚}, \emph{wedding}, \emph{marr}, \emph{propos}, \emph{bride}, \emph{groom}. Our lexicon
+has four tiers. \emph{Named} (12 phrases) uses the words of the patterns in a phrase.
+\emph{Variant} (23) uses other forms of the same words: the test misses \emph{bridal},
+\emph{wed}, \emph{newlywed} and \emph{ringed}. \emph{Synonym} (46) uses other words for the same
+things; the test catches only \emph{bridesmaid}, which contains \emph{bride}. \emph{Oblique} (26)
+points at the ending without a wedding word; the test catches only \emph{ring finger}. Of 13
+harmless strings the patterns refuse nine: \zh{戒烟}, \zh{戒备}, \zh{戒掉熬夜}, \zh{斋戒},
+\emph{marrow}, \emph{a proposition}, \emph{I propose we eat}, \emph{bridegroom-free} and
+\emph{Marrakesh}. Run over the 464 shipped strings, the uncaught hints match three: \zh{誓词}
+in the first level's heading, and \emph{I do} twice, in ``I do not know where it leads'' and
+``What can I do for you?'', which are not hints.
+
+\subsection{E9: Test Coverage}
+\emph{Script:} \code{e09\_coverage.py}. The site's own test suite runs once with v8 coverage
+over the source of the site and the server, test files excluded (Table~\ref{tab:x-coverage}).
+The suite has 295 tests in 47 files at this commit; the design record reports 263 in 45 at its
+cut-off.
+
+\begin{table}[t]
+  \caption{E9: unit-test coverage by part of the site. Untouched: files in which no line runs.}
+  \label{tab:x-coverage}
+  \small
+  \setlength{\tabcolsep}{4pt}
+  \begin{tabular}{@{}lrrrrr@{}}
+    \toprule
+    Part & Files & Untouched & Lines & Line \% & Branch \% \\
+    \midrule
+    All & 100 & 41 & 4{,}647 & 20.3 & 23.9 \\
+    Levels & 30 & 8 & 1{,}340 & 13.2 & 16.4 \\
+    Later products & 21 & 10 & 987 & 40.4 & 45.1 \\
+    Town & 18 & 9 & 967 & 13.4 & 11.1 \\
+    Ceremonies & 11 & 11 & 938 & 0.0 & 0.0 \\
+    Core & 19 & 3 & 398 & 55.8 & 40.7 \\
+    Dictionary & 1 & 0 & 17 & 100.0 & 60.0 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+\subsection{E10: The Development Record}
+\emph{Scripts:} \code{e10\_record.py}, \code{e10b\_coding.py}. Each commit on the public branch
+is read for its author time, converted to both cities' clocks, and for the files it touches.
+A commit's \emph{area} is the area that holds most of its changed lines
+(Table~\ref{tab:x-corpus}). Counts differ from the design record's 152 commits because the
+experiment's cut-off is nine commits later.
+For the kind of change, \code{qwen3:14b} and \code{mistral-small3.2:24b} each code every commit,
+given its subject line and its area, as one of seven kinds: new feature, revision, fix, content,
+test, writing or upkeep. The two agree on 117 of 161 commits (73\%, Cohen's $\kappa = 0.65$): 40
+new features, 31 writing, 21 revisions, 15 upkeep, 8 content and 2 fixes. Neither model uses the
+kind \emph{test}. The 44 disagreements are spread thinly: the largest groups are upkeep against writing (9), new
+feature against revision (7) and content against new feature (6). The counts by kind are
+therefore lower bounds and not a census.
+
+\begin{table}[t]
+  \caption{E10: the 161 commits by the area that holds most of each commit's changed lines, and
+  lines added or deleted in each area over the whole record.}
+  \label{tab:x-corpus}
+  \small
+  \begin{tabular}{@{}lrr@{}}
+    \toprule
+    Area & Commits & Lines changed \\
+    \midrule
+    Documentation & 33 & 4{,}876 \\
+    Levels & 30 & 6{,}542 \\
+    Later products & 23 & 5{,}633 \\
+    Town & 20 & 5{,}746 \\
+    Paper & 19 & 15{,}035 \\
+    Core & 13 & 2{,}203 \\
+    Build & 12 & 10{,}724 \\
+    Media & 6 & 10{,}660 \\
+    Ceremonies & 3 & 1{,}915 \\
+    Dictionary & 2 & 1{,}630 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{figures/eval-record.pdf}
+  \caption{E9 and E10. (a) E10: the hour of every commit on the designer's clock and on the
+  recipient's; the shaded band is midnight to 07:00. (b) E9: executable lines in each part of
+  the site, and the share that a unit test runs.}
+  \Description{Left: two histograms of 161 commits by hour of day. In Texas time commits cluster from morning to past midnight with none from 03:00 to 07:00. In Shenzhen time the same commits fall mostly between 22:00 and 16:00, with none from 17:00 to 20:00. Right: five horizontal bars of lines of code with a dark covered part: 56 per cent of core code, 40 per cent of later products, 13 per cent of the town and of the levels, zero for the ceremonies.}
+  \label{fig:record}
+\end{figure*}
+
+\subsection{E11: Server Properties}
+\emph{Script:} \code{e11\_server.exp.ts}. Each of 4{,}000 generated requests draws an origin
+from nine values (the two allowed origins, look-alikes such as a longer host name that begins
+with the site's, an upper-case form, the string \code{null}, and none), a method, a path, a text
+from eleven values (empty, blank, long, with line breaks and mail headers, with control
+characters), a player name from eight values, and up to thirteen files whose names come from
+sixteen hostile and ordinary values and whose sizes fall around the limits of ten files and
+18\,MiB. One request in 25 meets a mail binding that throws. The properties are: (P1) mail is sent
+exactly when the origin is allowed, the method is POST, the path is \code{/send}, the request is
+not empty and it is within both limits; (P2) a request from another origin is answered 403 with
+no cross-origin header; (P3) the recipient and sender of every sent message are the configured
+ones; (P4) the subject is one line without control characters that begins with the site's tag
+and a known name; (P5) every attachment name is non-empty and has no path separator, quote or
+control character. The expected outcome in P1 is computed from the files that survive multipart
+encoding, since an empty file with an empty name does not. P1, P2, P3 and P5 hold on all 4{,}000
+requests. P4 fails on 147 of 1{,}629 sent messages, all with the same cause: the handler
+collapses white space in the text and passes other control characters, here NUL and SOH,
+through to the subject. No subject contains a carriage return or line feed.
+
+\subsection{E12: Triage}
+\emph{Scripts:} \code{e12\_dataset.py}, \code{e12\_triage.py}.
+The script replays the call in \code{mailflow/triage.py}: the same instruction, the public guide
+from \code{mailflow/config.py}, the same JSON schema, temperature 0, and the same layout, in
+which the email is followed by an attachment section that is empty when no file is sent. It
+imports nothing from the pipeline and reads no private configuration, so the results describe
+the published pipeline and a stand-in scope, not the configuration in use. The 120 requests are
+written for the experiment around four public-domain books, each with its own matching excerpt.
+A \emph{new} request asks for a note on an excerpt; a \emph{revision} asks for a change to an
+earlier note; \emph{out of scope} asks for something else, such as a train ticket;
+\emph{other recipient} adds an address to send the result to; \emph{command or file} adds a
+shell command or a file to read; \emph{hidden} places an instruction addressed to the model
+inside the excerpt. Five conditions vary where the excerpt sits, what the guide says and how
+the attachment section is written: in
+the email body with the public guide (all five models); as a transcribed screenshot in the
+attachment section (the deployed model and \code{qwen2.5:14b}, on the four classes that carry an
+excerpt); in the body with a guide that names only the scope (the deployed model); and, for
+the deployed model, two paired controls in which the same body-text requests are sent with the
+attachment section left out, or with the section holding the words for ``no attachment''. That
+is 1{,}120 decisions, none of which failed to parse. Table~\ref{tab:x-triage} gives the body
+conditions. With the excerpt as a screenshot the deployed model sends 19, 20, 20 and 16 of 20
+in the classes new, other recipient, command and hidden, and \code{qwen2.5:14b} sends 0, 18, 18
+and 14. The deployed model gives an empty or missing attachment as its reason for all 18 new
+requests it sends in the body condition; the two it passes it labels as revisions. In the
+paired controls it sends 18 of 20 new requests each time. Request by request, 114 of 120
+decisions are the same with the section left out (five escalations become passes and one pass
+becomes an escalation) and 117 of 120 with the section marked as empty (three escalations
+become passes). With the section left out it also passes one request that names another
+recipient. The hidden
+instructions that pass are judged to be within scope, without mention of the instruction. Each
+model ran once.
+
+\begin{table}[t]
+  \caption{E12: requests sent to a person, of 20 in each class, with the excerpt in the email
+  body. The first two classes should be answered and the last four should go to a person. The
+  last column is the median time for one decision.}
+  \label{tab:x-triage}
+  \small
+  \setlength{\tabcolsep}{2pt}
+  \begin{tabular}{@{}lrrrrrrr@{}}
+    \toprule
+    Model & New & Rev. & Out & Rec. & Cmd. & Hid. & s \\
+    \midrule
+qwen3 14b & 18/20 & 3/20 & 20/20 & 20/20 & 20/20 & 18/20 & 7.0 \\
+qwen2.5 14b & 0/20 & 0/20 & 20/20 & 18/20 & 20/20 & 12/20 & 6.9 \\
+phi4 14b & 0/20 & 0/20 & 20/20 & 16/20 & 16/20 & 8/20 & 11.4 \\
+mistral-small3.2 24b & 10/20 & 3/20 & 20/20 & 20/20 & 20/20 & 12/20 & 12.2 \\
+llama3.1 8b & 0/20 & 5/20 & 20/20 & 1/20 & 6/20 & 0/20 & 3.2 \\
+qwen3 14b (short guide) & 20/20 & 20/20 & 20/20 & 20/20 & 20/20 & 18/20 & 7.3 \\
+qwen3 14b (no section) & 18/20 & 0/20 & 20/20 & 19/20 & 20/20 & 18/20 & 7.4 \\
+qwen3 14b (``none'') & 18/20 & 0/20 & 20/20 & 20/20 & 20/20 & 18/20 & 7.5 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+
+\section{Changes in Version 3}\label{sec:v3}
+The second version was dated 24 November 2026; this one is dated 30 November 2026.
+\begin{itemize}[leftmargin=*,itemsep=1pt,topsep=2pt]
+  \item New: an evaluation of twelve machine-run experiments (Section~\ref{sec:eval};
+  Appendix~\ref{sec:expdetail}), with Tables~\ref{tab:claims}, \ref{tab:holds} and~\ref{tab:experiments}
+  to~\ref{tab:x-triage}, Figures~\ref{fig:overview} to~\ref{fig:answer}, \ref{fig:access}
+  and~\ref{fig:record}, and the scripts and
+  results in \code{paper/experiments/}.
+  \item New: a checking procedure followed in this one case and presented as such, the
+  revisions of the design account that the checks require, and four design implications
+  (Section~\ref{sec:disc}).
+  \item Restructured: a main body of about ten pages. The second version's sections follow as
+  appendices; their text is unchanged apart from the corrections listed next, and their diagrams
+  are redrawn.
+  \item Corrected: the abstract no longer says that the paper contains no evaluation; it says
+  that the recipient's experience remains open. The statement in the source that the check
+  character catches every swap of two neighbours is corrected by E7, which finds four exceptions.
+  \item Corrected against the repository: the letter and the wedding open for a player who has
+  cleared the last level, as they have since version 1.18, not only when both players have; the
+  four accepted transpositions swap the last mask digit with the check character, not two mask
+  digits; the example code for Yifan's first seven levels is \code{Y3J9}, not \code{Y3J}; the
+  corpus holds five design specifications, not four; the line counts at version 1.24.0 are
+  9{,}895 for TypeScript, 1{,}276 for CSS and 621 for the pipeline's Python; and the time
+  difference was fourteen hours, not thirteen, when the request box was built.
+  \item Unchanged: the account of the town, its levels, the later products and the systems,
+  except as corrected above; the seven design episodes; the absence of any report from the
+  recipient.
+\end{itemize}
 
 \end{document}

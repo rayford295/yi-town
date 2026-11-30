@@ -19,7 +19,7 @@ if not src.startswith('\\pdfoutput=1\n'):
     raise SystemExit('Canonical source must select pdfLaTeX with \\pdfoutput=1.')
 src = src.replace(
     '%% MERIDIAN: version 3, 2026-11-30 (version 2: 2026-11-24; version 1: 2026-10-30); canonical source in paper/meridian.tex.',
-    '%% MERIDIAN: arXiv version, generated from paper/meridian.tex.',
+    '%% MERIDIAN: arXiv version 3, generated from paper/meridian.tex.',
 )
 assets = set(re.findall(r'\\includegraphics(?:\[[^\]]*\])?\{([^}]+)\}', src))
 names = {}

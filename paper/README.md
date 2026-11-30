@@ -1,10 +1,10 @@
 # Paper and Report
 
-The current manuscript is **version 3** (30 November 2026) of **MERIDIAN: Memory-Encoded Rituals for Intimacy across Distance in an Interactive, Asynchronous Neighbourhood**, by Jingyi Chen and Yifan Yang (corresponding author: yifan@jingyifan.love). It is a draft in the form of a submission to an HCI venue such as CHI: a main body of about ten pages, then appendices.
+The current manuscript is **version 3** (30 November 2026) of **MERIDIAN: Memory-Encoded Rituals for Intimacy across Distance in an Interactive, Asynchronous Neighbourhood**, by Jingyi Chen and Yifan Yang (corresponding author: yifan@jingyifan.love). It has the form of a submission to an HCI venue such as CHI: a main body of about ten pages, then appendices.
 
-Version 1 (30 October 2026) is on arXiv as [arXiv:2610.41776](https://arxiv.org/abs/2610.41776) (cs.HC and cs.CY; CC BY 4.0). Version 2 (24 November 2026) is built in [`arxiv/`](arxiv/) and fixed in [`versions/`](versions/); it has not been submitted. **Version 3 has not been submitted anywhere, and both authors need to read and approve it first.**
+Version 1 (30 October 2026) is on arXiv as [arXiv:2610.41776](https://arxiv.org/abs/2610.41776) (cs.HC and cs.CY; CC BY 4.0). Version 2 (24 November 2026) is fixed in [`versions/`](versions/) and was never submitted. **Version 3 was submitted to arXiv on 30 November 2026 as a replacement of the same identifier and is in processing**; arXiv will number it v2. What was uploaded is in [`arxiv/`](arxiv/) and [`versions/v3-2026-11-30/`](versions/v3-2026-11-30/).
 
-Version 3 adds an evaluation around one question: before the recipient is asked anything, what can the maker of a personal artefact establish about whether it keeps its promises to her? Twelve experiments, all run by machine, answer it under three research questions: reach (does the gift arrive intact on her phone, network, screen and language), rules (do hand-carried progress and the secret ending hold as described) and delegation (does the machinery that answers in the designer's place stay within its bounds). The experiments use nothing from the recipient, and the paper still reports no recipient study and no measured effect on intimacy. Everything in version 2 is kept, unchanged, as appendices. The scripts, the synthetic data, the raw results and the figure code are in [`experiments/`](experiments/).
+Version 3 asks one question: which properties of a one-person software gift can its maker verify without using data from the recipient? Twelve machine-run checks answer it under three questions: rendering (which routes render, and how fast, under simulated network conditions and screen sizes), rules (does the software implement the rules the design states for hand-carried progress and a secret ending) and delegation (what does the triage step pass and escalate on synthetic requests). The clearest finding is a rule that was stated and only half implemented: levels open in order, but the progress code's decoder accepts states that ordered play cannot produce. The checks use nothing from the recipient, and the paper reports no recipient study and no measured effect on intimacy. Everything in version 2 is kept as appendices. The scripts, the synthetic data, the raw results and the figure code are in [`experiments/`](experiments/).
 
 ```bibtex
 @misc{chen2026meridian,
@@ -21,12 +21,12 @@ Version 3 adds an evaluation around one question: before the recipient is asked 
 | File | Contents |
 |---|---|
 | [meridian.pdf](meridian.pdf) | Version 3: about 10 pages of main text, then references and appendices; 41 pages in all. |
-| [experiments/](experiments/) | The twelve experiments of Section 5: scripts, synthetic requests, raw results, and the code that draws the evaluation figures and table rows. |
+| [experiments/](experiments/) | The twelve checks of Section 5: scripts, synthetic requests, raw results, and the code that draws the evaluation figures and table rows. |
 | [meridian.tex](meridian.tex), [references.bib](references.bib) | Canonical manuscript and bibliography. Edit these files for subsequent revisions. |
 | [review/2026-10-29/](review/2026-10-29/) | The 29 October review report, its evidence and change record, and the figures the manuscript uses. |
 | [review/2026-11-24/](review/2026-11-24/) | Version 2: what was re-verified, and the check of every reference against its primary record. |
 | [versions/](versions/) | One folder per version: the PDF and the arXiv source archive as fixed, with checksums and the steps to submit. |
-| [arxiv/](arxiv/) | Generated standalone source, bibliography, preview PDF, upload archive and metadata. It holds version 2 until version 3 is approved. |
+| [arxiv/](arxiv/) | Generated standalone source, bibliography, preview PDF, upload archive and metadata, as uploaded for version 3. |
 | `report-zh.pdf`, `report-zh.html` | Original Chinese feature report and its source; not updated by the manuscript review. |
 | `figures/` | Original figures used by the Chinese report. Reviewed figures are stored separately. |
 

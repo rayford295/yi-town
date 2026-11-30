@@ -2,7 +2,7 @@
 %%% Do NOT edit. File created by BibTeX with style
 %%% ACM-Reference-Format-Journals [18-Jan-2012].
 
-\begin{thebibliography}{42}
+\begin{thebibliography}{46}
 
 %%% ====================================================================
 %%% NOTE TO THE USER: you can override these defaults by providing
@@ -82,6 +82,17 @@
 \newblock
 
 
+\bibitem[Chien and Hassenzahl(2020)]%
+        {chien2020ldr}
+\bibfield{author}{\bibinfo{person}{Wei-Chi Chien} {and} \bibinfo{person}{Marc Hassenzahl}.} \bibinfo{year}{2020}\natexlab{}.
+\newblock \showarticletitle{Technology-Mediated Relationship Maintenance in Romantic Long-Distance Relationships: An Autoethnographical Research through Design}.
+\newblock \bibinfo{journal}{\emph{Human--Computer Interaction}} \bibinfo{volume}{35}, \bibinfo{number}{3} (\bibinfo{year}{2020}), \bibinfo{pages}{240--287}.
+\newblock
+\href{https://doi.org/10.1080/07370024.2017.1401927}{doi:\nolinkurl{10.1080/07370024.2017.1401927}}
+\newblock
+\shownote{Published online 20 December 2017}.
+
+
 \bibitem[Crocker et~al\mbox{.}(2011)]%
         {rfc6376}
 \bibfield{author}{\bibinfo{person}{D. Crocker}, \bibinfo{person}{T. Hansen}, {and} \bibinfo{person}{M. Kucherawy}.} \bibinfo{year}{2011}\natexlab{}.
@@ -128,7 +139,7 @@
 
 \bibitem[Gaver et~al\mbox{.}(2004)]%
         {gaver2004drift}
-\bibfield{author}{\bibinfo{person}{William~W. Gaver}, \bibinfo{person}{John Bowers}, \bibinfo{person}{Andrew Boucher}, \bibinfo{person}{Hans Gellerson}, \bibinfo{person}{Sarah Pennington}, \bibinfo{person}{Albrecht Schmidt}, \bibinfo{person}{Anthony Steed}, \bibinfo{person}{Nicholas Villars}, {and} \bibinfo{person}{Brendan Walker}.} \bibinfo{year}{2004}\natexlab{}.
+\bibfield{author}{\bibinfo{person}{William~W. Gaver}, \bibinfo{person}{John Bowers}, \bibinfo{person}{Andrew Boucher}, \bibinfo{person}{Hans Gellersen}, \bibinfo{person}{Sarah Pennington}, \bibinfo{person}{Albrecht Schmidt}, \bibinfo{person}{Anthony Steed}, \bibinfo{person}{Nicholas Villars}, {and} \bibinfo{person}{Brendan Walker}.} \bibinfo{year}{2004}\natexlab{}.
 \newblock \showarticletitle{The Drift Table: Designing for Ludic Engagement}. In \bibinfo{booktitle}{\emph{CHI '04 Extended Abstracts on Human Factors in Computing Systems}}. \bibinfo{publisher}{ACM}, \bibinfo{address}{New York, NY, USA}, \bibinfo{pages}{885--900}.
 \newblock
 \href{https://doi.org/10.1145/985921.985947}{doi:\nolinkurl{10.1145/985921.985947}}
@@ -167,6 +178,15 @@
 \newblock \bibinfo{journal}{\emph{ACM Transactions on Computer-Human Interaction}} \bibinfo{volume}{19}, \bibinfo{number}{4} (\bibinfo{year}{2012}), \bibinfo{pages}{30:1--30:19}.
 \newblock
 \href{https://doi.org/10.1145/2395131.2395137}{doi:\nolinkurl{10.1145/2395131.2395137}}
+
+
+\bibitem[Hohenstein et~al\mbox{.}(2023)]%
+        {hohenstein2023ai}
+\bibfield{author}{\bibinfo{person}{Jess Hohenstein}, \bibinfo{person}{Rene~F. Kizilcec}, \bibinfo{person}{Dominic DiFranzo}, \bibinfo{person}{Zhila Aghajari}, \bibinfo{person}{Hannah Mieczkowski}, \bibinfo{person}{Karen Levy}, \bibinfo{person}{Mor Naaman}, \bibinfo{person}{Jeffrey Hancock}, {and} \bibinfo{person}{Malte~F. Jung}.} \bibinfo{year}{2023}\natexlab{}.
+\newblock \showarticletitle{Artificial Intelligence in Communication Impacts Language and Social Relationships}.
+\newblock \bibinfo{journal}{\emph{Scientific Reports}} \bibinfo{volume}{13}, \bibinfo{number}{1} (\bibinfo{year}{2023}), \bibinfo{pages}{5487}.
+\newblock
+\href{https://doi.org/10.1038/s41598-023-30938-9}{doi:\nolinkurl{10.1038/s41598-023-30938-9}}
 
 
 \bibitem[Huizinga(1955)]%
@@ -357,9 +377,9 @@
 \href{https://doi.org/10.1145/1054972.1055038}{doi:\nolinkurl{10.1145/1054972.1055038}}
 
 
-\bibitem[{WebAudio Community Group}(2026)]%
+\bibitem[{W3C Audio Community Group}(2026)]%
         {w3c2023speech}
-\bibfield{author}{\bibinfo{person}{{WebAudio Community Group}}.} \bibinfo{year}{2026}\natexlab{}.
+\bibfield{author}{\bibinfo{person}{{W3C Audio Community Group}}.} \bibinfo{year}{2026}\natexlab{}.
 \newblock \bibinfo{title}{Web Speech {API}}.
 \newblock \bibinfo{howpublished}{W3C Draft Community Group Report, 27 October 2026}.
 \newblock
@@ -369,6 +389,18 @@
 \tempurl}
 \newblock
 \shownote{Accessed 29 October 2026}.
+
+
+\bibitem[{World Wide Web Consortium}(2023)]%
+        {wcag22}
+\bibfield{author}{\bibinfo{person}{{World Wide Web Consortium}}.} \bibinfo{year}{2023}\natexlab{}.
+\newblock \bibinfo{booktitle}{\emph{Web Content Accessibility Guidelines ({WCAG}) 2.2}}.
+\newblock \bibinfo{type}{W3C Recommendation}. \bibinfo{institution}{W3C}.
+\newblock
+\urldef\tempurl%
+\url{https://www.w3.org/TR/WCAG22/}
+\showURL{%
+\tempurl}
 
 
 \bibitem[Yang et~al\mbox{.}(2024)]%
@@ -394,6 +426,14 @@
 \newblock \showarticletitle{Research through Design as a Method for Interaction Design Research in HCI}. In \bibinfo{booktitle}{\emph{Proceedings of the SIGCHI Conference on Human Factors in Computing Systems}} \emph{(\bibinfo{series}{CHI '07})}. \bibinfo{publisher}{ACM}, \bibinfo{address}{New York, NY, USA}, \bibinfo{pages}{493--502}.
 \newblock
 \href{https://doi.org/10.1145/1240624.1240704}{doi:\nolinkurl{10.1145/1240624.1240704}}
+
+
+\bibitem[Zumaya et~al\mbox{.}(2026)]%
+        {zumaya2026relatedness}
+\bibfield{author}{\bibinfo{person}{Mar{\'\i}a del~Mar Zumaya}, \bibinfo{person}{Christiane Wenhart}, {and} \bibinfo{person}{Marc Hassenzahl}.} \bibinfo{year}{2026}\natexlab{}.
+\newblock \showarticletitle{Relatedness on One's Own Terms: Designing for Autonomy in Technology-Mediated Relationships}. In \bibinfo{booktitle}{\emph{Proceedings of the 2026 Designing Interactive Systems Conference}} \emph{(\bibinfo{series}{DIS '26})}. \bibinfo{publisher}{ACM}, \bibinfo{address}{New York, NY, USA}, \bibinfo{pages}{4994--5007}.
+\newblock
+\href{https://doi.org/10.1145/3800645.3812933}{doi:\nolinkurl{10.1145/3800645.3812933}}
 
 
 \end{thebibliography}

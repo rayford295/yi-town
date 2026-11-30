@@ -7,8 +7,8 @@ after its version is fixed. Each version also has a git tag. A draft that is not
 | Version | Date | Software inspected | Tag | arXiv | Pages |
 |---|---|---|---|---|---|
 | [v1](v1-2026-10-30/) | 30 October 2026 | 1.17.0, commit `55440ae` | `paper-v1` | [2610.41776v1](https://arxiv.org/abs/2610.41776v1), announced | 13 |
-| [v2](v2-2026-11-24/) | 24 November 2026 | 1.24.0, commit `fc11108`; MotionMirror 0.2.0 | `paper-v2` | not yet submitted | 27 |
-| v3, draft: [`../meridian.pdf`](../meridian.pdf) | 30 November 2026 | design record as v2; experiments on 1.25.0, commit `9193c20` | none yet | not submitted; awaiting both authors | 41 |
+| [v2](v2-2026-11-24/) | 24 November 2026 | 1.24.0, commit `fc11108`; MotionMirror 0.2.0 | `paper-v2` | never submitted; superseded by v3 | 27 |
+| [v3](v3-2026-11-30/) | 30 November 2026 | design record as v2; checks on 1.25.0, commit `9193c20` | `paper-v3` | submitted 30 November 2026 as a replacement of 2610.41776 (submit/8451462), in processing; arXiv will number it v2, since the paper's v2 was not submitted | 41 |
 
 ## Files
 
@@ -18,10 +18,12 @@ after its version is fixed. Each version also has a git tag. A draft that is not
 | `v1-2026-10-30/meridian-v1-arxiv-source.tar.gz` | `b49f474f844cd4e7` |
 | `v2-2026-11-24/meridian-v2.pdf` | `403b0cce478295ab` |
 | `v2-2026-11-24/meridian-v2-arxiv-source.tar.gz` | `d86d31fbc364acca` |
+| `v3-2026-11-30/meridian-v3.pdf` | `494669de94ac4c73` |
+| `v3-2026-11-30/meridian-v3-arxiv-source.zip` | `a425261629c22ead` |
 
 The v1 files are the ones in the repository at commit `d007e17`, when the arXiv identifier was
 recorded. What changed between the versions is listed in the paper's own section "Changes in
-Version 2" and in `v2-2026-11-24/SUBMISSION.md`.
+Version 2" and "Changes in Version 3" and in each folder's `SUBMISSION.md`.
 
 ## Adding a Version
 
