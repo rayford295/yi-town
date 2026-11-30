@@ -1,6 +1,6 @@
 # Paper and Report
 
-The current manuscript is **version 3** (29 November 2026) of **MERIDIAN: Memory-Encoded Rituals for Intimacy across Distance in an Interactive, Asynchronous Neighbourhood**, by Jingyi Chen and Yifan Yang (corresponding author: yifan@jingyifan.love). It is a draft in the form of a submission to an HCI venue such as CHI: a main body of about ten pages, then appendices.
+The current manuscript is **version 3** (30 November 2026) of **MERIDIAN: Memory-Encoded Rituals for Intimacy across Distance in an Interactive, Asynchronous Neighbourhood**, by Jingyi Chen and Yifan Yang (corresponding author: yifan@jingyifan.love). It is a draft in the form of a submission to an HCI venue such as CHI: a main body of about ten pages, then appendices.
 
 Version 1 (30 October 2026) is on arXiv as [arXiv:2610.41776](https://arxiv.org/abs/2610.41776) (cs.HC and cs.CY; CC BY 4.0). Version 2 (24 November 2026) is built in [`arxiv/`](arxiv/) and fixed in [`versions/`](versions/); it has not been submitted. **Version 3 has not been submitted anywhere, and both authors need to read and approve it first.**
 

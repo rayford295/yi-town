@@ -360,7 +360,9 @@ def levels():
 
 
 def system():
-    """The system and where each experiment touches it."""
+    """The system and where each experiment touches it: the plotted draft. The paper uses
+    figures/fig-system.drawio, exported to fig-system.pdf; run `make_figures.py system` only to
+    redraw this draft, since it overwrites that export."""
     W, H = 7.0, 3.0
     fig = plt.figure(figsize=(W, H)); ax = fig.add_axes([0, 0, 1, 1]); ax.set_xlim(0, W); ax.set_ylim(0, H); ax.axis("off")
     CARD, LINE, GOLD = "#f6f5f1", "#2b2a27", BLUE
@@ -439,7 +441,7 @@ def system():
 
 if __name__ == "__main__":
     import sys
-    todo = sys.argv[1:] or ["summary", "codes", "reach", "access", "record", "answer", "levels", "system"]
+    todo = sys.argv[1:] or ["summary", "codes", "reach", "access", "record", "answer", "levels"]
     for name in todo:
         if name in globals():
             globals()[name](); print("drew", name)
