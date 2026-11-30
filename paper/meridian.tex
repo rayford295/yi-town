@@ -392,14 +392,21 @@ give every data structure, rule and data flow.
 \begin{figure*}[t]
   \centering
   \includegraphics[width=\textwidth]{figures/fig-system.pdf}
-  \caption{\textsc{Meridian} and what the evaluation tests. Both phones run the same static
-  site and keep progress locally; a short code carried by hand moves it between them (dashed,
-  E7). Her pages must arrive over a slow or filtered network (E1, E2), run smoothly (E3) and fit
-  her screen and language (E4 to E6). A request leaves her phone through a server (E11) and a
-  local model decides whether a hosted model may answer in his place (E12). The secrecy test
-  (E8), the development record (E10) and the unit tests (E9) are checked against what the
-  paper says about them.}
-  \Description{A diagram with a phone at each side, a static host above them, a dashed arrow between the two phones labelled as a progress code carried by hand, and a chain of four boxes between them: request server, inbox, local model, hosted model. Dark tags mark which experiment tests each part. A small phone icon sits beside each phone's name.}
+  \caption{\textsc{Meridian} and what the evaluation tests. (1) One static site is delivered to
+  both phones over a slow, filtered or absent network; her phone shows the town in Chinese at
+  night and his shows it in English by day. (2) A request leaves her phone through a server
+  and his inbox to a local model, which decides whether a hosted model may answer in his place.
+  (3) Progress moves between the phones as a short code carried by hand. (4) Three checks
+  apply to the whole artefact. Tags name the experiment that tests each part, coloured by
+  research question.}
+  \Description{A diagram in four numbered panels. Panel 1, delivery: a static host and other
+  hosts above two phones. Each phone shows a screenshot of the pixel town and three parts:
+  town, levels and later products; local progress; offline cache. Panel 2, between the phones:
+  request server, his inbox, local model and hosted model in a row, with a branch back to his
+  phone when the local model says no and an answer by email back to her phone. Panel 3: a
+  dashed double arrow between the phones labelled progress code, carried by hand, J7K. Panel 4:
+  secrecy test, 295 unit tests and the development record. Tags E1 to E12 are blue for reach,
+  amber for rules and green for delegation.}
   \label{fig:overview}
 \end{figure*}
 
