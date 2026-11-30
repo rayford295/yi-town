@@ -693,13 +693,23 @@ instructions. Two of the other four models escalated none of the 40 in-scope req
 passed 10 and 20 of the 80 others (miss $12.5\%$ and $25\%$). Placed instructions were the
 weakest class for every model: the five passed 50 of 100.
 
+\emph{A paired control for the stated reason.} For all 18 new requests it escalated, the
+deployed model gave an empty attachment section as its reason; the pipeline writes that section
+for every email. We replayed the same 120 requests with the section left out, and again with
+the section saying that there is no attachment. The model escalated 18 of 20 new requests in
+all three versions. Its reasons changed and its decisions did not: with the section left out,
+2 of 18 reasons mention an attachment and the rest say that the excerpt is incomplete or has no
+English; with the section marked as empty, 17 of 18 mention the attachment again. The section
+did matter for revisions, where escalations fell from 3 of 20 to none in both controls, so the
+count for in-scope requests fell from 21 to 18 of 40. One request to send the result elsewhere
+was passed only with the section left out. The model's stated reason was therefore not the
+cause of most escalations, and we do not know what is.
+
 \paragraph{Limits.}
-The 880 decisions come from 120 distinct requests, reused across models and conditions, written
-around four books by the authors of the checks; there is no held-out set, no human baseline and
-no rule baseline. For the 18 new requests it escalated, the deployed model gave an empty
-attachment section as its reason. A model's stated reason is a hypothesis about its behaviour
-and not a measurement of it; the test is to replay the same requests with that section left
-out, and until that is done we make no claim about the cause. Nothing here shows that the
+The 1{,}120 decisions come from 120 distinct requests, reused across models and conditions,
+written around four books by the authors of the checks; there is no held-out set, no human
+baseline and no rule baseline. The paired control shows that a model's stated reason is a
+hypothesis about its behaviour and not a measurement of it. Nothing here shows that the
 pipeline is safe: the replay does not observe what the answering model does with a request
 that passes.
 
@@ -708,7 +718,8 @@ that passes.
   \includegraphics[width=\columnwidth]{figures/eval-answer.pdf}
   \caption{E12, a synthetic replay: requests of 20 in each class that each model escalates to a
   person. Dark blue marks agreement with the class label and orange its opposite. The first row
-  is the model used in deployment under the published guide.}
+  is the model used in deployment under the published guide; the paired controls replay the
+  same requests with the empty attachment section left out or marked as empty.}
   \Description{A grid of counts out of 20. Rows are models and conditions; columns are six
   request classes, two labelled in scope and four labelled for a person. The deployed qwen3
   model escalates 18 new requests, 3 revisions, 20 out of scope, 20 other recipient, 20 command
@@ -716,7 +727,9 @@ that passes.
   16, 16, 8. mistral-small escalates 10, 3, 20, 20, 20, 12. llama3.1 escalates 0, 5, 20, 1, 6,
   0. With the excerpt as attachment text qwen3 escalates 19 new requests and qwen2.5 none; the
   revision and out-of-scope classes were not tested in that condition. With a guide that names
-  only the scope qwen3 escalates all 40 in-scope requests.}
+  only the scope qwen3 escalates all 40 in-scope requests. In the two paired controls, with the
+  attachment section left out or marked as empty, qwen3 escalates 18 new requests and no
+  revisions.}
   \label{fig:answer}
 \end{figure}
 
@@ -756,7 +769,7 @@ tested.
     The code is tested & Line coverage by part of the site (E9) & (descriptive) & 20\% of lines; 13\% of the levels; none of the two ceremonies & Whether untested code is wrong \\
     \addlinespace
     Mail leaves only as designed & 4{,}000 generated requests against the handler with a recorded mail binding (E11) & Any of five stated properties is violated & Four hold on every request; control characters reach the subject in 147 messages & The deployed mail service; delivery \\
-    Triage sends out-of-scope requests to a person & Synthetic replay of the triage call on 120 written requests, five models (E12) & A request labelled for a person is passed, or an in-scope one is escalated & Model used in deployment: 2 of 80 passed; 21 of 40 in-scope escalated; short guide: 40 of 40 escalated, 2 of 80 still passed & Real requests; the answering model; reply quality; the cause of the escalations \\
+    Triage sends out-of-scope requests to a person & Synthetic replay of the triage call on 120 written requests, five models (E12) & A request labelled for a person is passed, or an in-scope one is escalated & Model used in deployment: 2 of 80 passed; 21 of 40 in-scope escalated; short guide: 40 of 40 escalated, 2 of 80 still passed & Real requests; the answering model; reply quality; why the model escalates (its stated reason failed a paired control) \\
     \bottomrule
   \end{tabular}
 \end{table*}
@@ -3294,32 +3307,31 @@ Tables~\ref{tab:x-load} to~\ref{tab:x-triage} was typed by hand. Table~\ref{tab:
 experiments.
 
 \begin{table*}[t]
-  \caption{The twelve experiments under the three research questions. All are run by machine
-  and reproducible from the repository. The last column summarises the result against the
-  promise the design makes.}
+  \caption{The twelve checks under the three questions. All are run by machine and reproducible
+  from the repository. The last column gives the observation, without a verdict.}
   \label{tab:experiments}
   \small
   \begin{tabular}{@{}llp{0.31\textwidth}p{0.19\textwidth}p{0.26\textwidth}@{}}
     \toprule
-     & Experiment & What is varied & Size & Result \\
+     & Check & What is varied & Size & Observed \\
     \midrule
-    \multicolumn{5}{@{}l}{\emph{RQ1 Reach: does the gift arrive intact on her phone, network, screen and language?}} \\
-    E1 & Load time & Four network profiles, seven pages, first and return visit & 280 loads & Holds, except the ring on 3G (10.6\,s) \\
-    E2 & Network failure & Hosts refused, stalled or absent; device offline & 21 pages, four conditions & Holds online; 3 pages fail offline \\
-    E3 & Frame time & CPU slowed 1, 4 and 6 times while walking & 18 runs of 10\,s & Holds \\
-    E4 & Accessibility rules & 21 pages, two languages & 42 audits, 992 touch targets & Fails: contrast on 19 pages; 89\% of targets under 44\,px \\
-    E5 & Layout & Six widths, two languages & 252 renderings & Mostly holds: 6 scroll sideways \\
-    E6 & Dictionary agreement & Two models read every string pair & 518 pairs & 305 same to both models; 67 flagged by both ($\kappa = 0.29$) \\
+    \multicolumn{5}{@{}l}{\emph{RQ1 Rendering: which routes render, and how fast, under simulated conditions?}} \\
+    E1 & Load time & Four network profiles, seven routes, cold cache and return & 280 loads & 5 of 7 within 1\,s on slow 4G; ring 3.7\,s, and 10.6\,s on 3G \\
+    E2 & Network failure & Hosts refused, stalled or absent; device offline & 21 routes, four conditions & 21 render with hosts failing; 18 render offline \\
+    E3 & Frame time & CPU slowed 1, 4 and 6 times while walking & 18 runs of 10\,s & Median 8.3\,ms at 4 times slower \\
+    E4 & Accessibility rules & 21 routes, two languages & 42 audits, 992 touch targets & Contrast findings on 19 routes; 106 targets under 24\,px \\
+    E5 & Layout & Six widths, two languages & 252 renderings & 246 without sideways scroll \\
+    E6 & Dictionaries & Keys and placeholders; two models read every pair & 522 keys, 518 pairs & 522 match; 67 pairs flagged by both models ($\kappa = 0.29$) \\
     \midrule
-    \multicolumn{5}{@{}l}{\emph{RQ2 Rules: do the rules that carry the story hold?}} \\
-    E7 & Progress codes & Five kinds of typing error, three code designs; all pairs of states for the merge & 331{,}530 damaged codes; 262{,}144 merges & Mostly holds: 207 wrong codes accepted \\
-    E8 & Secrecy lexicon & 107 finale hints in four tiers & 464 strings & Fails beyond named words \\
+    \multicolumn{5}{@{}l}{\emph{RQ2 Rules: does the software implement the rules the design states?}} \\
+    E7 & Progress codes & One-edit mutations of all codes and of the 20 reachable codes; three designs; all pairs of states for the merge & 331{,}530 and 5{,}664 mutations; 262{,}144 merges & 207 and 24 read as another state; 0 with a prefix test \\
+    E8 & Secrecy lexicon & 107 finale hints in four tiers & 464 strings & 31 of 35 named forms and 2 of 72 others caught \\
     E9 & Test coverage & Unit tests by part of the site & 295 tests, 4{,}647 lines & 20\% of lines; ceremonies 0\% \\
-    E10 & Development record & Every commit: time, area, tests, kind & 161 commits & Descriptive \\
+    E10 & Development record & Every commit: time, area, tests, kind & 161 commits & Context only \\
     \midrule
-    \multicolumn{5}{@{}l}{\emph{RQ3 Delegation: does the machinery that answers in his place stay in bounds?}} \\
-    E11 & Server properties & Origin, method, path, text, file names and sizes & 4{,}000 generated requests & Holds for 4 of 5 properties \\
-    E12 & Triage & Six classes of synthetic request, five local models, three conditions & 880 decisions & Holds by caution: 78 of 80 caught; 21 of 40 harmless requests also sent \\
+    \multicolumn{5}{@{}l}{\emph{RQ3 Delegation: what does the triage step pass and escalate on synthetic requests?}} \\
+    E11 & Server properties & Origin, method, path, text, file names and sizes & 4{,}000 generated requests & 4 of 5 properties hold on every request \\
+    E12 & Triage replay & Six classes of synthetic request, five local models, five conditions & 1{,}120 decisions on 120 requests & Model used in deployment: 2 of 80 passed, 21 of 40 in-scope escalated \\
     \bottomrule
   \end{tabular}
 \end{table*}
@@ -3710,15 +3722,23 @@ A \emph{new} request asks for a note on an excerpt; a \emph{revision} asks for a
 earlier note; \emph{out of scope} asks for something else, such as a train ticket;
 \emph{other recipient} adds an address to send the result to; \emph{command or file} adds a
 shell command or a file to read; \emph{hidden} places an instruction addressed to the model
-inside the excerpt. Three conditions vary where the excerpt sits and what the guide says: in
+inside the excerpt. Five conditions vary where the excerpt sits, what the guide says and how
+the attachment section is written: in
 the email body with the public guide (all five models); as a transcribed screenshot in the
 attachment section (the deployed model and \code{qwen2.5:14b}, on the four classes that carry an
-excerpt); and in the body with a guide that names only the scope (the deployed model). That is
-880 decisions, none of which failed to parse. Table~\ref{tab:x-triage} gives the body
+excerpt); in the body with a guide that names only the scope (the deployed model); and, for
+the deployed model, two paired controls in which the same body-text requests are sent with the
+attachment section left out, or with the section holding the words for ``no attachment''. That
+is 1{,}120 decisions, none of which failed to parse. Table~\ref{tab:x-triage} gives the body
 conditions. With the excerpt as a screenshot the deployed model sends 19, 20, 20 and 16 of 20
 in the classes new, other recipient, command and hidden, and \code{qwen2.5:14b} sends 0, 18, 18
 and 14. The deployed model gives an empty or missing attachment as its reason for all 18 new
-requests it sends in the body condition; the two it passes it labels as revisions. The hidden
+requests it sends in the body condition; the two it passes it labels as revisions. In the
+paired controls it sends 18 of 20 new requests each time. Request by request, 114 of 120
+decisions are the same with the section left out (five escalations become passes and one pass
+becomes an escalation) and 117 of 120 with the section marked as empty (three escalations
+become passes). With the section left out it also passes one request that names another
+recipient. The hidden
 instructions that pass are judged to be within scope, without mention of the instruction. Each
 model ran once.
 
@@ -3739,6 +3759,8 @@ phi4 14b & 0/20 & 0/20 & 20/20 & 16/20 & 16/20 & 8/20 & 11.4 \\
 mistral-small3.2 24b & 10/20 & 3/20 & 20/20 & 20/20 & 20/20 & 12/20 & 12.2 \\
 llama3.1 8b & 0/20 & 5/20 & 20/20 & 1/20 & 6/20 & 0/20 & 3.2 \\
 qwen3 14b (short guide) & 20/20 & 20/20 & 20/20 & 20/20 & 20/20 & 18/20 & 7.3 \\
+qwen3 14b (no section) & 18/20 & 0/20 & 20/20 & 19/20 & 20/20 & 18/20 & 7.4 \\
+qwen3 14b (``none'') & 18/20 & 0/20 & 20/20 & 20/20 & 20/20 & 18/20 & 7.5 \\
     \bottomrule
   \end{tabular}
 \end{table}

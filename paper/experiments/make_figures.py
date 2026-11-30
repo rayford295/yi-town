@@ -215,7 +215,7 @@ def answer():
     ax.xaxis.tick_top(); ax.tick_params(length=0)
     ax.set_yticks([t for t, _, _ in ticks]); ax.set_yticklabels([l for _, l, _ in ticks], color=INK, fontsize=6.8)
     for s_ in ax.spines.values(): s_.set_visible(False)
-    for xa, xb, lab in ((0.04, 1.96, "should be answered"), (2.16, 6.08, "should go to a person")):
+    for xa, xb, lab in ((0.04, 1.96, "labelled in scope"), (2.16, 6.08, "labelled for a person")):
         ax.plot([xa, xb], [-0.98, -0.98], color=SOFT, lw=0.6, clip_on=False)
         ax.text((xa + xb) / 2, -1.08, lab, ha="center", va="bottom", fontsize=6.5, color=SOFT, clip_on=False)
     for t, _, c in ticks:
