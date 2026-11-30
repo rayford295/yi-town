@@ -344,21 +344,14 @@ last level, with scripted vows, the two rings in 3D and a certificate to keep.
 
 \begin{figure*}[t]
   \centering
-  \begin{subfigure}[t]{0.118\textwidth}\includegraphics[width=\linewidth]{figures/page-met.jpg}\caption{1 We Met}\end{subfigure}\hfill
-  \begin{subfigure}[t]{0.118\textwidth}\includegraphics[width=\linewidth]{figures/page-map.jpg}\caption{2 Love Map}\end{subfigure}\hfill
-  \begin{subfigure}[t]{0.118\textwidth}\includegraphics[width=\linewidth]{figures/page-tattoo.jpg}\caption{3 Tattoo}\end{subfigure}\hfill
-  \begin{subfigure}[t]{0.118\textwidth}\includegraphics[width=\linewidth]{figures/page-moments.jpg}\caption{4 Moments}\end{subfigure}\hfill
-  \begin{subfigure}[t]{0.118\textwidth}\includegraphics[width=\linewidth]{figures/page-gomoku.jpg}\caption{5 Gomoku}\end{subfigure}\hfill
-  \begin{subfigure}[t]{0.118\textwidth}\includegraphics[width=\linewidth]{figures/page-songs.jpg}\caption{6 Our Songs}\end{subfigure}\hfill
-  \begin{subfigure}[t]{0.118\textwidth}\includegraphics[width=\linewidth]{figures/page-stars.jpg}\caption{7 Stars}\end{subfigure}\hfill
-  \begin{subfigure}[t]{0.118\textwidth}\includegraphics[width=\linewidth]{figures/page-poems.jpg}\caption{8 Old Verse}\end{subfigure}
-  \caption{Eight of the nine levels on a phone; the ninth is the ring try-on
-  (Figure~\ref{fig:ring}). Each takes one shared reference and makes it a task: (a) a spoken
-  vow under two clocks, (b) six street views to name (photograph: Maarten Heerlien, CC~BY~2.0,
-  via Wikimedia Commons), (c) a line inked on an arm, (d) the first days put in order, (e) one
-  stone that wins, (f) a song to name, (g) two constellations to join, (h) a half-line of verse
-  to restore.}
-  \Description{Eight phone screenshots in a row, each a cream panel on green pixel grass showing one level of the game.}
+  \includegraphics[width=\textwidth]{figures/fig-levels.pdf}
+  \caption{Eight of the nine levels as they appear on a phone, each with the shared reference
+  it turns into a task; the ninth is the ring try-on (Figure~\ref{fig:ring}).}
+  \Description{Eight phone screens in a row, each a cream panel on green pixel grass showing one
+  level: We Met, a spoken vow under two clocks; Love Map, six street views to name; Tattoo, a
+  line inked on an arm; Moments, the first days put in order; Gomoku, one stone that wins; Our
+  Songs, a song to name; Stars, two constellations to join; Old Verse, a half-line of verse to
+  restore.}
   \label{fig:levels}
 \end{figure*}
 
@@ -394,59 +387,7 @@ give every data structure, rule and data flow.
 
 \begin{figure*}[t]
   \centering
-  \resizebox{\textwidth}{!}{%
-  \begin{tikzpicture}[
-      font=\scriptsize\sffamily, x=1cm, y=1cm,
-      box/.style={draw=navy, line width=0.55pt, fill=cream, rounded corners=1.5pt, align=center, inner sep=3pt, minimum height=7mm, text=navy},
-      phone/.style={draw=navy, line width=0.8pt, fill=white, rounded corners=4pt, align=center, minimum width=2.25cm, minimum height=3.5cm, text=navy},
-      tag/.style={fill=merred, text=white, rounded corners=2pt, inner sep=1.6pt, font=\tiny\sffamily\bfseries},
-      note/.style={text=navy!70, font=\tiny\sffamily, align=center},
-      arr/.style={-{Stealth[length=1.7mm]}, navy, line width=0.55pt},
-      carry/.style={-{Stealth[length=1.7mm]}, gold!70!black, line width=0.9pt, dashed}]
-    % the two phones
-    \node[phone] (her) at (0,-0.1) {};
-    \node[phone] (him) at (15.2,-0.1) {};
-    \node[font=\scriptsize\sffamily\bfseries, text=navy] at (0,1.36) {Her phone};
-    \node[note] at (0,1.08) {Shenzhen, UTC+8};
-    \node[font=\scriptsize\sffamily\bfseries, text=navy] at (15.2,1.36) {His phone};
-    \node[note] at (15.2,1.08) {Texas, UTC$-$6};
-    \node[box, minimum width=1.85cm] (hui) at (0,0.4) {Town, levels,\\later products};
-    \node[box, minimum width=1.85cm, fill=gold!25] (hls) at (0,-0.62) {Local progress\\\tiny grow-only set};
-    \node[box, minimum width=1.85cm, fill=gold!25] (hsw) at (0,-1.42) {Offline cache};
-    \node[box, minimum width=1.85cm] (iui) at (15.2,0.4) {Town, levels,\\later products};
-    \node[box, minimum width=1.85cm, fill=gold!25] (ils) at (15.2,-0.62) {Local progress\\\tiny grow-only set};
-    \node[box, minimum width=1.85cm, fill=gold!25] (isw) at (15.2,-1.42) {Offline cache};
-    % the network above: one line both phones hang from
-    \draw[navy, line width=0.55pt] (0,2.15) -- (15.2,2.15);
-    \draw[arr] (0,2.15) -- (her.north);
-    \draw[arr] (15.2,2.15) -- (him.north);
-    \node[box, minimum width=4.6cm] (host) at (5.6,2.95) {Static host: one bundle, two dictionaries, media};
-    \node[box, dashed, fill=white, minimum width=3.6cm] (third) at (10.9,2.95) {Other hosts: fonts, map tiles, songs};
-    \draw[navy, line width=0.55pt] (host.south) -- (5.6,2.15);
-    \draw[navy, line width=0.55pt, dashed] (third.south) -- (10.9,2.15);
-    \node[note, anchor=west] at (0.15,2.32) {a slow, filtered or absent network};
-    \node[tag, anchor=west] at (0.15,1.95) {E1 E2};
-    \node[tag, anchor=west] at (8.0,2.95) {E8 E9};
-    \node[tag, anchor=east] at (-1.2,1.36) {E3};
-    \node[tag, anchor=east] at (-1.2,0.4) {E4 E5 E6};
-    % the request path
-    \node[box, minimum width=1.7cm] (srv) at (3.3,0.4) {Request server\\\tiny 94 lines};
-    \node[box, minimum width=1.5cm] (inbox) at (5.85,0.4) {His inbox};
-    \node[box, minimum width=1.9cm] (local) at (8.45,0.4) {Local model\\\tiny in scope?};
-    \node[box, minimum width=1.9cm] (hosted) at (11.35,0.4) {Hosted model\\\tiny in a sandbox};
-    \draw[arr] (hui.east) -- node[above, note] {request} (srv.west);
-    \draw[arr] (srv) -- (inbox); \draw[arr] (inbox) -- (local);
-    \draw[arr] (local) -- node[above, note] {yes} (hosted);
-    \draw[arr] (local.north) -- ++(0,0.5) -| node[pos=0.25, above, note] {no: left for him to answer} (13.55,0.55) -- (iui.west |- 0,0.55);
-    \draw[arr] (hosted.south) -- ++(0,-0.42) -| node[pos=0.25, above, note] {answer by email, while he sleeps} (1.6,0.22) -- (hui.east |- 0,0.22);
-    \node[tag] at (3.3,1.0) {E11};
-    \node[tag] at (7.75,1.0) {E12};
-    % the code carried by hand
-    \draw[carry] (hls.east) -- node[pos=0.5, below, text=gold!45!black, font=\tiny\sffamily] {progress code, carried by hand: \texttt{J7K}} (ils.west);
-    \node[tag] at (10.6,-0.82) {E7};
-    \node[note] (rec) at (7.6,-1.5) {The record behind all of it: 161 commits and 295 unit tests};
-    \node[tag, anchor=west] at (rec.east) {E10};
-  \end{tikzpicture}}
+  \includegraphics[width=\textwidth]{figures/fig-system.pdf}
   \caption{\textsc{Meridian} and what the evaluation tests. Both phones run the same static
   site and keep progress locally; a short code carried by hand moves it between them (dashed,
   E7). Her pages must arrive over a slow or filtered network (E1, E2), run smoothly (E3) and fit
@@ -454,7 +395,7 @@ give every data structure, rule and data flow.
   local model decides whether a hosted model may answer in his place (E12). The secrecy test
   (E8), the development record (E10) and the unit tests (E9) are checked against what the
   paper says about them.}
-  \Description{A diagram with a phone at each side, a static host above them, a dashed arrow between the two phones labelled as a progress code carried by hand, and a chain of four boxes between them: request server, inbox, local model, hosted model. Red tags mark which experiment tests each part.}
+  \Description{A diagram with a phone at each side, a static host above them, a dashed arrow between the two phones labelled as a progress code carried by hand, and a chain of four boxes between them: request server, inbox, local model, hosted model. Dark tags mark which experiment tests each part.}
   \label{fig:overview}
 \end{figure*}
 
@@ -506,7 +447,7 @@ tables.
   tile gives the experiment, its headline number and a verdict against the promise the design
   makes: the promise holds, holds partly, or fails. E10 describes the record and has no
   verdict.}
-  \Description{A grid of twelve tiles in three groups. Reach: load time, network failure, frame time, accessibility, layout and dictionary agreement. Rules: progress codes, secrecy test, test coverage and development record. Delegation: server properties and triage. Each tile shows one large number, a short explanation and a coloured verdict label.}
+  \Description{A grid of twelve tiles in three groups. Reach: load time, network failure, frame time, accessibility, layout and dictionary agreement. Rules: progress codes, secrecy test, test coverage and development record. Delegation: server properties and triage. Each tile shows one large number, a short explanation, and a verdict as a coloured band and a mark: a full disc for holds, a half disc for holds partly, a cross for fails and a ring for descriptive.}
   \label{fig:summary}
 \end{figure*}
 

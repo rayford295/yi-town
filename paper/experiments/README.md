@@ -62,7 +62,7 @@ python3 e06_bilingual.py                           # resumes where it stopped
 Then draw the figures and the table rows:
 
 ```bash
-python3 make_figures.py    # ../figures/eval-*.pdf
+python3 make_figures.py    # ../figures/eval-*.pdf, fig-levels.pdf, fig-system.pdf
 python3 make_tables.py     # results/tables/*.tex
 ```
 
