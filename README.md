@@ -136,7 +136,7 @@ Inbox addresses, local paths and her documents are kept out of this repository.
 | [`mailflow/`](mailflow/) | The pipeline on Yifan's Mac that answers those emails (Python, Ollama, Claude) |
 | [`scripts/`](scripts/) | Drawing scripts for the banner, the icons and the dashboard cards; small tools |
 | [`ring/`](ring/) | The ring's Blender script and renders |
-| [`paper/`](paper/) | The paper *MERIDIAN* ([arXiv:2610.41776](https://arxiv.org/abs/2610.41776)) and the Chinese report |
+| [`paper/`](paper/) | The paper *MERIDIAN*, version 3 of 30 November 2026 ([arXiv:2610.41776](https://arxiv.org/abs/2610.41776), replacement in processing), its experiments, and the Chinese report |
 | [`docs/`](docs/) | Changelog, guide, deployment, design notes |
 
 ## ⌨ Develop

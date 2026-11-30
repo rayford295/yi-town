@@ -1,10 +1,21 @@
-# Paper and Report
+# MERIDIAN, Version 3
 
-The current manuscript is **version 3** (30 November 2026) of **MERIDIAN: Memory-Encoded Rituals for Intimacy across Distance in an Interactive, Asynchronous Neighbourhood**, by Jingyi Chen and Yifan Yang (corresponding author: yifan@jingyifan.love). It has the form of a submission to an HCI venue such as CHI: a main body of about ten pages, then appendices.
+**MERIDIAN: Memory-Encoded Rituals for Intimacy across Distance in an Interactive, Asynchronous Neighbourhood**, by Jingyi Chen and Yifan Yang (corresponding author: yifan@jingyifan.love).
 
-Version 1 (30 October 2026) is on arXiv as [arXiv:2610.41776](https://arxiv.org/abs/2610.41776) (cs.HC and cs.CY; CC BY 4.0). Version 2 (24 November 2026) is fixed in [`versions/`](versions/) and was never submitted. **Version 3 was submitted to arXiv on 30 November 2026 as a replacement of the same identifier and is in processing**; arXiv will number it v2. What was uploaded is in [`arxiv/`](arxiv/) and [`versions/v3-2026-11-30/`](versions/v3-2026-11-30/).
+> **Current version: 3** (30 November 2026), tag [`paper-v3`](https://github.com/rayford295/yi-town/tree/paper-v3/paper). Read it here: [**meridian.pdf**](meridian.pdf), 41 pages, about ten of main text.
+> Submitted to arXiv on 30 November 2026 as a replacement of [arXiv:2610.41776](https://arxiv.org/abs/2610.41776); in processing. arXiv will number it v2, because the paper's version 2 was never submitted.
+
+| Version | Date | What it is | Where |
+|---|---|---|---|
+| **3 (current)** | 30 November 2026 | Design case with twelve machine-run checks of the shipped software | [`meridian.pdf`](meridian.pdf), [`versions/v3-2026-11-30/`](versions/v3-2026-11-30/) |
+| 2 | 24 November 2026 | Four more weeks of record and a technical account of every system; never submitted | [`versions/v2-2026-11-24/`](versions/v2-2026-11-24/) |
+| 1 | 30 October 2026 | The first design case, 13 pages | [arXiv:2610.41776v1](https://arxiv.org/abs/2610.41776v1), [`versions/v1-2026-10-30/`](versions/v1-2026-10-30/) |
+
+![The system and what each check tests](figures/fig-system.png)
 
 Version 3 asks one question: which properties of a one-person software gift can its maker verify without using data from the recipient? Twelve machine-run checks answer it under three questions: rendering (which routes render, and how fast, under simulated network conditions and screen sizes), rules (does the software implement the rules the design states for hand-carried progress and a secret ending) and delegation (what does the triage step pass and escalate on synthetic requests). The clearest finding is a rule that was stated and only half implemented: levels open in order, but the progress code's decoder accepts states that ordered play cannot produce. The checks use nothing from the recipient, and the paper reports no recipient study and no measured effect on intimacy. Everything in version 2 is kept as appendices. The scripts, the synthetic data, the raw results and the figure code are in [`experiments/`](experiments/).
+
+![The twelve checks under three questions](figures/eval-summary.png)
 
 ```bibtex
 @misc{chen2026meridian,
