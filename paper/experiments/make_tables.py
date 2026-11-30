@@ -69,10 +69,10 @@ def triage():
     runs = []
     for r in rows:
         if (r["model"], r["cond"]) not in runs: runs.append((r["model"], r["cond"]))
-    label = {"guide": "", "short": " (short guide)", "repeat": " (second run)"}
+    label = {"guide": "", "short": " (short guide)", "repeat": " (second run)", "nosection": " (no attachment section)", "marked": " (section says none)"}
     for m, c in runs:
         rs = [r for r in rows if r["model"] == m and r["cond"] == c]
-        if len(rs) < 120: continue
+        if len(rs) < 120 or c not in label: continue
         cells = [m.replace(":", " ") + label[c]]
         for cl in classes:
             x = [r for r in rs if r["cls"] == cl]; cells.append(f"{sum(r['pred'] for r in x)}/{len(x)}")

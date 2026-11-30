@@ -1,6 +1,7 @@
 // E7: what a mistyped progress code does. Every valid code (2 players x 512 level sets) is damaged
 // in every way of six kinds, and each damaged string is decoded under three designs: the shipped
 // ISO 7064 MOD 37,36 check character, a weighted-sum check, and no check character at all.
+// The same is done from the 20 codes that ordered play can produce, under three designs.
 // Also: the merge laws, checked over every pair of level sets.
 import { writeFileSync } from 'node:fs';
 import { expect, it } from 'vitest';
@@ -73,6 +74,42 @@ it('E7 progress codes', () => {
     (out.schemes as Record<string, unknown>)[s.name] = kinds;
   }
   out.compared = compared; out.lengths = lengths;
+
+  // The codes play can produce: for each player, the ten prefixes (none, level 1, levels 1-2, ...).
+  // Damaged in the same ways and decoded under three designs: the shipped decoder; the shipped
+  // code with a decoder that refuses a set ordered play cannot reach; and a code that carries the
+  // number of levels cleared instead of the set.
+  const count = (j: number) => (1 << j) - 1;
+  const DESIGNS: { name: string; enc: (p: number, j: number) => string; dec: (c: string) => number | null }[] = [
+    { name: 'shipped', enc: (p, j) => enc(SCHEMES[0], p, count(j)), dec: (c) => dec(SCHEMES[0], c) },
+    { name: 'shipped+prefix', enc: (p, j) => enc(SCHEMES[0], p, count(j)), dec: (c) => { const r = dec(SCHEMES[0], c); return r !== null && prefix(r % STATES) ? r : null; } },
+    { name: 'count', enc: (p, j) => { const b = (p ? 'Y' : 'J') + String(j); return b + iso(b); },
+      dec: (c) => { if (c.length !== 3 || iso(c.slice(0, 2)) !== c[2]) return null; const p = c[0] === 'J' ? 0 : c[0] === 'Y' ? 1 : -1; if (p < 0 || !/^[0-9]$/.test(c[1])) return null; return p * STATES + count(Number(c[1])); } },
+  ];
+  const reach: Record<string, unknown> = {};
+  for (const d of DESIGNS) {
+    const kinds: Record<string, { n: number; refused: number; wrong: number; wrongPlayer: number; adds: number; removes: number; unreachable: number; extra: number }> = {};
+    for (let p = 0; p < 2; p++) for (let j = 0; j <= N; j++) {
+      const code = d.enc(p, j), truth = p * STATES + count(j);
+      expect(d.dec(code)).toBe(truth);
+      for (const [kind, bad] of damage(code)) {
+        const k = (kinds[kind] ??= { n: 0, refused: 0, wrong: 0, wrongPlayer: 0, adds: 0, removes: 0, unreachable: 0, extra: 0 });
+        const got = d.dec(bad);
+        k.n++;
+        if (got === null) k.refused++;
+        else if (got !== truth) {
+          k.wrong++;
+          const gm = got % STATES, added = gm & ~count(j);
+          if (Math.floor(got / STATES) !== p) k.wrongPlayer++;
+          if (added) { k.adds++; for (let b = added; b; b &= b - 1) k.extra++; }
+          if (count(j) & ~gm) k.removes++;
+          if (!prefix(gm)) k.unreachable++;
+        }
+      }
+    }
+    reach[d.name] = kinds;
+  }
+  out.reachable = { codes: 2 * (N + 1), designs: reach };
 
   // Forgiving input: lower case, spaces, hyphens and a link around the code leave its meaning alone.
   let forgiving = 0, forgivingOk = 0;

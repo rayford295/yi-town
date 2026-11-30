@@ -193,6 +193,177 @@
   "3": 72,
   "4": 952
  },
+ "reachable": {
+  "codes": 20,
+  "designs": {
+   "shipped": {
+    "substitution": {
+     "n": 2380,
+     "refused": 2380,
+     "wrong": 0,
+     "wrongPlayer": 0,
+     "adds": 0,
+     "removes": 0,
+     "unreachable": 0,
+     "extra": 0
+    },
+    "deletion": {
+     "n": 68,
+     "refused": 66,
+     "wrong": 2,
+     "wrongPlayer": 0,
+     "adds": 0,
+     "removes": 2,
+     "unreachable": 2,
+     "extra": 0
+    },
+    "transposition": {
+     "n": 48,
+     "refused": 48,
+     "wrong": 0,
+     "wrongPlayer": 0,
+     "adds": 0,
+     "removes": 0,
+     "unreachable": 0,
+     "extra": 0
+    },
+    "look-alike": {
+     "n": 12,
+     "refused": 12,
+     "wrong": 0,
+     "wrongPlayer": 0,
+     "adds": 0,
+     "removes": 0,
+     "unreachable": 0,
+     "extra": 0
+    },
+    "insertion": {
+     "n": 3168,
+     "refused": 3146,
+     "wrong": 22,
+     "wrongPlayer": 0,
+     "adds": 22,
+     "removes": 12,
+     "unreachable": 22,
+     "extra": 63
+    }
+   },
+   "shipped+prefix": {
+    "substitution": {
+     "n": 2380,
+     "refused": 2380,
+     "wrong": 0,
+     "wrongPlayer": 0,
+     "adds": 0,
+     "removes": 0,
+     "unreachable": 0,
+     "extra": 0
+    },
+    "deletion": {
+     "n": 68,
+     "refused": 68,
+     "wrong": 0,
+     "wrongPlayer": 0,
+     "adds": 0,
+     "removes": 0,
+     "unreachable": 0,
+     "extra": 0
+    },
+    "transposition": {
+     "n": 48,
+     "refused": 48,
+     "wrong": 0,
+     "wrongPlayer": 0,
+     "adds": 0,
+     "removes": 0,
+     "unreachable": 0,
+     "extra": 0
+    },
+    "look-alike": {
+     "n": 12,
+     "refused": 12,
+     "wrong": 0,
+     "wrongPlayer": 0,
+     "adds": 0,
+     "removes": 0,
+     "unreachable": 0,
+     "extra": 0
+    },
+    "insertion": {
+     "n": 3168,
+     "refused": 3168,
+     "wrong": 0,
+     "wrongPlayer": 0,
+     "adds": 0,
+     "removes": 0,
+     "unreachable": 0,
+     "extra": 0
+    }
+   },
+   "count": {
+    "substitution": {
+     "n": 2100,
+     "refused": 2100,
+     "wrong": 0,
+     "wrongPlayer": 0,
+     "adds": 0,
+     "removes": 0,
+     "unreachable": 0,
+     "extra": 0
+    },
+    "deletion": {
+     "n": 60,
+     "refused": 60,
+     "wrong": 0,
+     "wrongPlayer": 0,
+     "adds": 0,
+     "removes": 0,
+     "unreachable": 0,
+     "extra": 0
+    },
+    "transposition": {
+     "n": 39,
+     "refused": 39,
+     "wrong": 0,
+     "wrongPlayer": 0,
+     "adds": 0,
+     "removes": 0,
+     "unreachable": 0,
+     "extra": 0
+    },
+    "look-alike": {
+     "n": 14,
+     "refused": 14,
+     "wrong": 0,
+     "wrongPlayer": 0,
+     "adds": 0,
+     "removes": 0,
+     "unreachable": 0,
+     "extra": 0
+    },
+    "insertion": {
+     "n": 2880,
+     "refused": 2880,
+     "wrong": 0,
+     "wrongPlayer": 0,
+     "adds": 0,
+     "removes": 0,
+     "unreachable": 0,
+     "extra": 0
+    },
+    "twin": {
+     "n": 35,
+     "refused": 35,
+     "wrong": 0,
+     "wrongPlayer": 0,
+     "adds": 0,
+     "removes": 0,
+     "unreachable": 0,
+     "extra": 0
+    }
+   }
+  }
+ },
  "forgiving": {
   "n": 5120,
   "ok": 5120

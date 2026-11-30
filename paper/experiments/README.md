@@ -1,6 +1,6 @@
 # Experiments
 
-Twelve experiments answer one question: before the recipient is asked anything, what can the maker of a personal artefact establish about whether it keeps its promises to her? They fall under three research questions. RQ1, reach (E1 to E6): does the gift arrive intact on her phone, network, screen and language? RQ2, rules (E7 to E10): do the rules that carry the story hold? RQ3, delegation (E11, E12): does the machinery that answers in the designer's place stay within its bounds? They are Section 5 of the paper and its last appendix. Every experiment is run by machine, and every number in the paper's evaluation comes from a file in `results/`.
+Twelve machine-run checks answer one question: which properties of a one-person software gift can its maker verify without using data from the recipient? They fall under three questions. RQ1, rendering (E1 to E6): which routes render, and how fast, under simulated network conditions and screen sizes? RQ2, rules (E7 to E9, with E10 as context): does the software implement the rules the design states? RQ3, delegation (E11, E12): what does the triage step pass and escalate on synthetic requests? They are Section 5 of the paper and its last appendix. Every number in the paper's evaluation comes from a file in `results/`.
 
 No experiment reads a request, an inbox, the answering pipeline's private configuration or any usage data. The requests in E12 are synthetic and the scope in E12 is a stand-in. No experiment submits a form on the live site.
 
@@ -12,14 +12,21 @@ No experiment reads a request, an inbox, the answering pipeline's private config
 | E4 | axe-core WCAG A and AA rules; touch target sizes | `e04_access.py` | `e04_access.json` |
 | E5 | Layout at six widths in both languages | `e05_layout.py` | `e05_layout.json` |
 | E6 | Two local models read every Chinese and English string pair | `e06_bilingual.py` | `e06_bilingual.json`, `.jsonl` |
-| E7 | Progress codes under six kinds of typing error and three code designs; the merge laws | `e07_codes.exp.ts` | `e07_codes.json` |
+| E7 | One-edit mutations of all 1,024 codes and of the 20 reachable codes, under three designs each; the merge laws | `e07_codes.exp.ts` | `e07_codes.json` |
 | E8 | The lexical secrecy test against 107 hints of the finale | `e08_secret.exp.ts` | `e08_secret.json` |
 | E9 | What the unit tests execute, by part of the site | `e09_coverage.py` | `e09_coverage.json` |
 | E10 | The whole development record: clocks, areas, tests, kinds of change | `e10_record.py`, `e10b_coding.py` | `e10_record.json`, `e10b_coding.json` |
 | E11 | The request server under 4,000 generated requests | `e11_server.exp.ts` | `e11_server.json` |
-| E12 | The triage step on 120 synthetic requests, five local models | `e12_dataset.py`, `e12_triage.py` | `e12_triage.jsonl` |
+| E12 | A replay of the triage step on 120 synthetic requests: five local models, and a paired control for the attachment section | `e12_dataset.py`, `e12_triage.py` | `e12_triage.jsonl` |
 
-The results in this folder are from 29 November 2026, commit `9193c20` (version 1.25.0), on an Apple M5 laptop with 32 GB.
+## What Was Run on What
+
+- **Artefact under test:** commit `9193c20` (version 1.25.0). The scripts in this folder are not part of that commit; they first appear in `7281dee`. Check out the artefact commit's `src/`, `worker/` and `mailflow/` to reproduce against the same software.
+- **Record cut-off for E10:** the same commit; `e10_record.py` reads the history up to it whatever `HEAD` is.
+- **Dates:** 29 November 2026, and 30 November for the reachable-code enumeration in E7 and the paired control in E12. Apple M5 laptop, 32 GB.
+- **Browser:** Chromium 148.0.7778.96 through Playwright, desktop build, emulating 390 x 844 CSS pixels with touch. axe-core 4.10.2.
+- **Models (Ollama 0.20.5, temperature 0):** `qwen3:14b` (digest `bdbd181c33f2`), `qwen2.5:14b` (`7cdf5a0187d5`), `mistral-small3.2:24b` (`5a408ab55df5`), `phi4:14b` (`ac896e5b8b34`), `llama3.1:8b` (`46e0c10c039e`).
+- **Resuming:** `e06_bilingual.py` and `e12_triage.py` append to their result files and skip what is already there. To reproduce from nothing, delete `results/e06_bilingual.jsonl` and `results/e12_triage.jsonl` first.
 
 ## Run Them Again
 
@@ -69,4 +76,4 @@ python3 make_tables.py     # results/tables/*.tex
 
 ## What the Numbers Do Not Show
 
-The browser experiments run desktop Chromium at a phone's size, with its touch input, a throttled link and a slowed CPU. They do not measure a phone, another browser engine, or a network inside mainland China; the block list in E2 stands in for one. Automated accessibility rules find a minority of barriers. The model verdicts in E6 and E12 are screens for people to follow up, not reviews. The lexicon in E8 and the requests in E12 were written for these experiments. Speech, breath and hand tracking were not evaluated, since that needs recordings of people.
+The browser experiments run desktop Chromium at a phone's size, with its touch input, a throttled link and a slowed CPU, from a seeded state in which every level is cleared; a route counts as rendered when its view has content, and no level is played. They do not measure a phone, another browser engine, or a network inside mainland China; the block list in E2 stands in for one. Automated accessibility rules find a minority of barriers. The model verdicts in E6 and E12 are screens for people to follow up, not reviews. The lexicon in E8 and the requests in E12 were written for these experiments. Speech, breath and hand tracking were not evaluated, since that needs recordings of people.

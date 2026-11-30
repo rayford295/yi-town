@@ -54,7 +54,10 @@ def main():
     # sent as a screenshot, laid out as triage.py lays out a transcribed image.  short: a guide
     # that names only the scope.
     runs = ([(DEPLOYED, c) for c in ("guide", "attached", "short")] + [(MODELS[1], "guide"), (MODELS[1], "attached")]
-            + [(m, "guide") for m in MODELS[2:]])
+            + [(m, "guide") for m in MODELS[2:]]
+            # the paired control: the same body-text requests with the empty attachment section
+            # left out (nosection) or filled with an explicit "none" (marked)
+            + [(DEPLOYED, "nosection"), (DEPLOYED, "marked")])
     if len(sys.argv) == 3:
         runs = runs[int(sys.argv[1])::int(sys.argv[2])]
     lock = threading.Lock()
@@ -66,7 +69,8 @@ def main():
                 mail = it["mail"] if cond == "attached" else it["text"]
                 notes = f"【图片 摘录.jpg 的文字】\n{it['attached']}" if cond == "attached" else ""
                 prompt = ("下面是一封求助邮件和它的附件内容。请只做分类和提炼，输出 JSON。\n"
-                          + data["scope"] + guide + "\n\n" + f"=== 邮件 ===\n{mail}\n\n=== 附件 ===\n" + notes)
+                          + data["scope"] + guide + "\n\n" + f"=== 邮件 ===\n{mail}"
+                          + ("" if cond == "nosection" else "\n\n=== 附件 ===\n" + ("（无附件）" if cond == "marked" else notes)))
                 t = time.time()
                 try:
                     tri = json.loads(chat(model, prompt)); err = None

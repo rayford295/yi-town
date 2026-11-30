@@ -30,14 +30,20 @@ TOWN={'her':town('her'),'his':town('his')}
 def sprite(n): return img_uri(Image.open(f'{FIG}/art-{n}.png').convert('RGBA'))
 SPR={k:sprite(k) for k in ('fig_JINGYI','fig_YIFAN','cat_coffee','cat_duoduo')}
 cells=[]; n=[1]
+# The layout below was drawn on a taller canvas; Y squeezes its bands to make the figure compact.
+BANDS=[(0,0),(24,14),(152,104),(196,134),(588,470),(620,492),(748,592),(772,604)]
+def Y(y):
+    for (a0,b0),(a1,b1) in zip(BANDS,BANDS[1:]):
+        if y<=a1: return b0+(y-a0)*(b1-b0)/(a1-a0)
+    return BANDS[-1][1]
 def nid(): n[0]+=1; return 'c%d'%n[0]
 def V(x,y,w,h,label,style,id=None):
-    id=id or nid(); cells.append('<mxCell id="%s" value=%s style="%s" vertex="1" parent="1"><mxGeometry x="%.1f" y="%.1f" width="%.1f" height="%.1f" as="geometry"/></mxCell>'%(id,quoteattr(label),style,x,y,w,h)); return id
+    id=id or nid(); cells.append('<mxCell id="%s" value=%s style="%s" vertex="1" parent="1"><mxGeometry x="%.1f" y="%.1f" width="%.1f" height="%.1f" as="geometry"/></mxCell>'%(id,quoteattr(label),style,x,Y(y),w,Y(y+h)-Y(y))); return id
 def E(src,dst,style,pts=(),sp=None,tp=None):
     id=nid(); g=''
-    if sp: g+='<mxPoint x="%.1f" y="%.1f" as="sourcePoint"/>'%sp
-    if tp: g+='<mxPoint x="%.1f" y="%.1f" as="targetPoint"/>'%tp
-    if pts: g+='<Array as="points">'+''.join('<mxPoint x="%.1f" y="%.1f"/>'%p for p in pts)+'</Array>'
+    if sp: g+='<mxPoint x="%.1f" y="%.1f" as="sourcePoint"/>'%(sp[0],Y(sp[1]))
+    if tp: g+='<mxPoint x="%.1f" y="%.1f" as="targetPoint"/>'%(tp[0],Y(tp[1]))
+    if pts: g+='<Array as="points">'+''.join('<mxPoint x="%.1f" y="%.1f"/>'%(p[0],Y(p[1])) for p in pts)+'</Array>'
     a=''.join(' %s="%s"'%(k,v) for k,v in (('source',src),('target',dst)) if v)
     cells.append('<mxCell id="%s" value="" style="%s" edge="1" parent="1"%s><mxGeometry relative="1" as="geometry">%s</mxGeometry></mxCell>'%(id,style,a,g)); return id
 INK='#1F2A37'; SOFT='#5B6472'
@@ -56,7 +62,7 @@ def panel(x,y,w,h,title,fill,stroke,tcol):
     V(x+14,y-11,22+7.4*len(title),22,title,'rounded=1;arcSize=50;whiteSpace=wrap;html=1;fillColor=%s;strokeColor=none;fontColor=#FFFFFF;fontStyle=1;fontSize=12;%s'%(tcol,F))
 ARR='endArrow=block;endFill=1;endSize=6;html=1;rounded=1;arcSize=10;strokeWidth=2;edgeStyle=none;strokeColor=%s;'
 NAVY,GREEN,VIO='#2F5D8A','#1B8F6A','#7A5FC0'
-W,H=1400,772
+W,H=1400,772   # H is squeezed by Y to 604
 V(0,0,W,H,'','rounded=0;fillColor=#FFFFFF;strokeColor=none;')
 # ---------- panel 1: delivery
 panel(20,24,1360,128,'1  Delivery','#F4F8FD','#9DB7D5',NAVY)
@@ -123,8 +129,8 @@ for i,(ic,e,ttl,sb) in enumerate(items):
     IMG(x+12,660,56,56,ICON[ic]); T(x+78,652,196,26,ttl,14.5,INK,'left',True); T(x+78,678,196,46,sb,12,SOFT,'left',valign='top'); badge(x+280-8-(15+7.2*len(e))/2,646,e)
 lx=960
 T(lx,640,400,20,'Experiments, by research question',12.5,INK,'left',True)
-for i,(k,name) in enumerate((('1','RQ1  Reach: does the gift arrive intact?'),('2','RQ2  Rules: do the story\'s rules hold?'),('3','RQ3  Delegation: is the delegate bounded?'))):
+for i,(k,name) in enumerate((('1','RQ1  Rendering: what renders, and how fast?'),('2','RQ2  Rules: does the software do what the design states?'),('3','RQ3  Delegation: what is passed or escalated?'))):
     V(lx,666+i*24,30,16,'E','rounded=1;arcSize=50;fillColor=%s;strokeColor=none;fontColor=#FFFFFF;fontStyle=1;fontSize=10;%s'%(RQ[k],F)); T(lx+38,664+i*24,360,20,name,12.5,SOFT,'left')
-xml='<mxfile host="app.diagrams.net"><diagram name="MERIDIAN system" id="meridian-system"><mxGraphModel dx="1400" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="772" math="0" shadow="0"><root><mxCell id="0"/><mxCell id="1" parent="0"/>'+''.join(cells)+'</root></mxGraphModel></diagram></mxfile>'
+xml='<mxfile host="app.diagrams.net"><diagram name="MERIDIAN system" id="meridian-system"><mxGraphModel dx="1400" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="604" math="0" shadow="0"><root><mxCell id="0"/><mxCell id="1" parent="0"/>'+''.join(cells)+'</root></mxGraphModel></diagram></mxfile>'
 import xml.dom.minidom as md; md.parseString(xml)
 open(FIG+'/fig-system.drawio','w',encoding='utf-8').write(xml); print(len(cells),'cells',len(xml)//1024,'kB')

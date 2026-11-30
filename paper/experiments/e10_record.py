@@ -15,6 +15,8 @@ LEVEL_OF = {"home": "met", "voice": "met", "birthday-map": "map", "tattoo": "tat
             "gomoku": "gomoku", "songs": "songs", "music": "songs", "stars": "stars", "poems": "poems", "ring": "ring"}
 LATER = {"clinic", "trip", "ask", "dashboard", "photos"}
 CEREMONY = {"birthday", "wedding", "theatre", "letter"}
+# The commit of the artefact under test: the record is read up to it, whatever HEAD is.
+ARTEFACT = "9193c20"
 
 
 def area(path):
@@ -36,7 +38,7 @@ def area(path):
 
 
 def main():
-    raw = subprocess.run(["git", "log", "--reverse", "--numstat", "--format=@%h|%aI|%s"], cwd=ROOT, capture_output=True, text=True).stdout
+    raw = subprocess.run(["git", "log", ARTEFACT, "--reverse", "--numstat", "--format=@%h|%aI|%s"], cwd=ROOT, capture_output=True, text=True).stdout
     commits, cur = [], None
     for line in raw.splitlines():
         if line.startswith("@"):
@@ -69,7 +71,7 @@ def main():
         per_commit.append({"hash": c["hash"], "day": t.astimezone(TX).date().isoformat(), "tx_hour": t.astimezone(TX).hour, "sz_hour": t.astimezone(SZ).hour,
                            "area": main_area, "subject": c["subject"], "files": len(c["files"]), "lines": sum(a + d for _, a, d in c["files"])})
     night_sz = sum(hours["shenzhen"][0:7]); night_tx = sum(hours["texas"][0:7])
-    out = {"head": subprocess.run(["git", "rev-parse", "--short", "HEAD"], cwd=ROOT, capture_output=True, text=True).stdout.strip(),
+    out = {"head": subprocess.run(["git", "rev-parse", "--short", ARTEFACT], cwd=ROOT, capture_output=True, text=True).stdout.strip(),
            "commits": len(commits), "hours": hours, "between_0_and_7": {"shenzhen": night_sz, "texas": night_tx},
            "by_area": dict(by_area.most_common()), "churn": dict(churn.most_common()),
            "code_commits": with_code, "code_commits_with_test": with_test,

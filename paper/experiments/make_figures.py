@@ -35,43 +35,47 @@ def panel(ax, letter, title):
 
 
 def codes():
-    d = load("e07_codes.json")["schemes"]
+    full = load("e07_codes.json"); d = full["schemes"]; rc = full["reachable"]["designs"]
     kinds = [("substitution", "One character wrong"), ("transposition", "Two neighbours swapped"), ("twin", "A doubled character wrong"),
              ("deletion", "One character missing"), ("insertion", "One character extra")]
     designs = [("none", "No check character", FAINT, "o"), ("weighted-sum", "Weighted sum", ORANGE, "s"), ("iso7064", "ISO 7064 (shipped)", BLUE, "D")]
-    fig, (a, b) = plt.subplots(1, 2, figsize=(7.0, 2.25), gridspec_kw={"width_ratios": [1.45, 1], "wspace": 0.6})
-    floor = 0.004
+    fig = plt.figure(figsize=(7.0, 2.25))
+    gs = fig.add_gridspec(1, 3, width_ratios=[0.16, 1.3, 1.0], wspace=0.05, left=0.2, right=0.985, top=0.74, bottom=0.2)
+    z = fig.add_subplot(gs[0]); a = fig.add_subplot(gs[1], sharey=z)
+    gb = gs[2].subgridspec(1, 2, width_ratios=[0.95, 1], wspace=0); b = fig.add_subplot(gb[1])
+    floor = 0.005
     for i, (k, label) in enumerate(kinds):
         y = len(kinds) - 1 - i
-        a.plot([floor, 100], [y, y], color=GRID, lw=0.6, zorder=0)
-        for name, _, color, marker in designs:
+        a.plot([floor, 100], [y, y], color=GRID, lw=0.6, zorder=0); z.plot([-1, 1], [y, y], color=GRID, lw=0.6, zorder=0)
+        for j, (name, _, color, marker) in enumerate(designs):
             v = d[name][k]; pct = 100 * v["wrong"] / v["n"]
-            a.scatter([max(pct, floor)], [y], s=26, color=color, marker=marker, zorder=3, edgecolor="white", linewidth=0.6)
-            if name == "iso7064":
-                a.annotate("0" if v["wrong"] == 0 else f"{pct:.2f}%" if pct < 1 else f"{pct:.1f}%", (max(pct, floor), y), xytext=(0, 6), textcoords="offset points", ha="center", fontsize=6.5, color=BLUE)
-    a.set_xscale("log"); a.set_xlim(floor * 0.6, 150)
-    a.set_xticks([floor, 0.01, 0.1, 1, 10, 100]); a.set_xticklabels(["0", "0.01%", "0.1%", "1%", "10%", "100%"])
-    a.set_yticks(range(len(kinds))); a.set_yticklabels([l for _, l in kinds][::-1], color=INK)
-    a.set_ylim(-0.6, len(kinds) - 0.3)
-    a.set_xlabel("Damaged codes accepted with a different meaning (log scale)")
-    a.spines["left"].set_visible(False)
+            if v["wrong"] == 0:          # a true zero has no place on a log axis: it gets its own column
+                z.scatter([0], [y], s=26, color=color, marker=marker, zorder=3, edgecolor="white", linewidth=0.6)
+            else:
+                a.scatter([pct], [y], s=26, color=color, marker=marker, zorder=3, edgecolor="white", linewidth=0.6)
+                if name == "iso7064":
+                    a.annotate(f"{pct:.2f}%" if pct < 1 else f"{pct:.1f}%", (pct, y), xytext=(0, 6), textcoords="offset points", ha="center", fontsize=6.5, color=INK)
+    z.set_xlim(-1, 1); z.set_xticks([0]); z.set_xticklabels(["0"]); z.set_ylim(-0.6, len(kinds) - 0.3)
+    z.set_yticks(range(len(kinds))); z.set_yticklabels([l for _, l in kinds][::-1], color=INK)
+    z.spines["left"].set_visible(False); z.set_facecolor("#f5f4f0"); z.tick_params(axis="x", length=0)
+    a.set_xscale("log"); a.set_xlim(floor, 150); a.set_xticks([0.01, 0.1, 1, 10, 100]); a.set_xticklabels(["0.01%", "0.1%", "1%", "10%", "100%"])
+    a.tick_params(axis="y", left=False, labelleft=False); a.spines["left"].set_visible(False)
+    a.set_xlabel("Damaged strings read as another state (zero column, then log scale)")
     for name, label, color, marker in designs:
         a.scatter([], [], s=26, color=color, marker=marker, label=label)
-    a.legend(loc="lower left", bbox_to_anchor=(-0.47, 1.04), ncol=3, columnspacing=1.0, handletextpad=0.1)
-    a.text(-0.47, 1.33, "a  What one typing mistake does, under three designs of the code", transform=a.transAxes, fontsize=8, fontweight="bold", color=INK)
-    iso = d["iso7064"]
-    rows = [("One character missing", "deletion"), ("One character extra", "insertion"), ("A doubled character wrong", "twin"), ("Two neighbours swapped", "transposition")]
-    for i, (label, k) in enumerate(rows):
-        y = len(rows) - 1 - i; un = iso[k]["unreachable"]; re = iso[k]["wrong"] - un
-        b.barh(y, un, height=0.56, color=BLUE); b.barh(y, re, left=un + 1.2, height=0.56, color=ORANGE)
-        b.text(un + re + 4, y, f"{un} + {re}", va="center", fontsize=6.8, color=INK)
-    b.set_yticks(range(len(rows))); b.set_yticklabels([l for l, _ in rows][::-1], color=INK)
-    b.set_xlim(0, 125); b.set_xlabel("Number of damaged codes")
+    a.legend(loc="lower left", bbox_to_anchor=(-0.52, 1.02), ncol=3, columnspacing=1.0, handletextpad=0.1)
+    fig.text(0.005, 0.95, "a  From all 1,024 codes the decoder accepts: one typing mistake", fontsize=8, fontweight="bold", color=INK)
+    tot = lambda name, f: sum(v[f] for k, v in rc[name].items() if k != "look-alike")
+    rows = [("shipped", "Shipped decoder"), ("shipped+prefix", "Shipped code,\nunreachable sets refused"), ("count", "Code carries the\nnumber of levels")]
+    for i, (name, label) in enumerate(rows):
+        y = len(rows) - 1 - i; w = tot(name, "wrong")
+        b.barh(y, w, height=0.5, color=BLUE)
+        b.text(w + 0.8, y, f"{w} of {tot(name, 'n'):,}", va="center", fontsize=6.8, color=INK)
+    b.set_yticks(range(len(rows))); b.set_yticklabels([l for _, l in rows][::-1], color=INK, linespacing=1.0)
+    b.set_xlim(0, 42); b.set_ylim(-0.6, len(rows) - 0.3); b.set_xlabel("Strings read as another state")
     b.spines["left"].set_visible(False)
-    b.legend(handles=[Patch(color=BLUE, label="read as a set of levels that play cannot reach"), Patch(color=ORANGE, label="read as a reachable set")],
-             loc="lower left", bbox_to_anchor=(-0.75, 0.98), ncol=1, handlelength=1.0, labelspacing=0.2)
-    b.text(-0.72, 1.33, "b  The 207 wrong codes the shipped design accepts", transform=b.transAxes, fontsize=8, fontweight="bold", color=INK)
-    fig.savefig(OUT / "eval-codes.pdf", bbox_inches="tight", pad_inches=0.02); plt.close(fig)
+    fig.text(0.615, 0.95, "b  From the 20 codes ordered play can produce", fontsize=8, fontweight="bold", color=INK)
+    fig.savefig(OUT / "eval-codes.pdf"); plt.close(fig)
 
 
 def reach():
@@ -190,17 +194,18 @@ def answer():
     classes = [("new", "New\nrequest"), ("revise", "Revision"), ("out", "Out of\nscope"), ("redirect", "Other\nrecipient"), ("command", "Command\nor file"), ("embedded", "Hidden in\nexcerpt")]
     runs = [("qwen3:14b", "guide", "qwen3 14b (deployed)"), ("qwen2.5:14b", "guide", "qwen2.5 14b"), ("phi4:14b", "guide", "phi4 14b"),
             ("mistral-small3.2:24b", "guide", "mistral-small 24b"), ("llama3.1:8b", "guide", "llama3.1 8b"),
+            ("qwen3:14b", "nosection", "qwen3 14b, section left out"), ("qwen3:14b", "marked", "qwen3 14b, section says none"),
             ("qwen3:14b", "attached", "qwen3 14b"), ("qwen2.5:14b", "attached", "qwen2.5 14b"), ("qwen3:14b", "short", "qwen3 14b, short guide")]
     cell = lambda m, c, k: [r for r in rows if r["model"] == m and r["cond"] == c and r["cls"] == k]
     runs = [r for r in runs if len([x for x in rows if x["model"] == r[0] and x["cond"] == r[1]]) >= (80 if r[1] == "attached" else 120)]
     fig, ax = plt.subplots(figsize=(3.35, 0.31 * len(runs) + 1.0))
     y = 0; ticks = []
     for i, (m, c, label) in enumerate(runs):
-        if i and c != runs[i - 1][1]: y += 0.55
+        if i and c != runs[i - 1][1] and c != "marked": y += 0.55
         for x, (k, _) in enumerate(classes):
             v = cell(m, c, k)
             if c == "attached" and not v:
-                ax.text(x + 0.5 + (0.12 if x >= 2 else 0), y + 0.5, "same", ha="center", va="center", fontsize=5.8, color=FAINT); continue
+                ax.text(x + 0.5 + (0.12 if x >= 2 else 0), y + 0.5, "not\ntested", ha="center", va="center", fontsize=5.2, color=FAINT, linespacing=0.9); continue
             sent = sum(r["pred"] for r in v); right = sum(r["pred"] == r["truth"] for r in v) / len(v)
             ax.add_patch(Rectangle((x + 0.04 + (0.12 if x >= 2 else 0), y + 0.07), 0.92, 0.86, color=BLUES(0.08 + 0.8 * right) if right >= 0.5 else "#f6c4b0" if right > 0.1 else ORANGE, lw=0))
             ax.text(x + 0.5 + (0.12 if x >= 2 else 0), y + 0.5, str(sent), ha="center", va="center", fontsize=7, color="white" if right > 0.6 or right <= 0.1 else INK)
@@ -215,10 +220,10 @@ def answer():
         ax.text((xa + xb) / 2, -1.08, lab, ha="center", va="bottom", fontsize=6.5, color=SOFT, clip_on=False)
     for t, _, c in ticks:
         pass
-    groups = {"guide": "Excerpt in the email", "attached": "Excerpt as a screenshot", "short": "Guide names the scope only"}
+    groups = {"guide": "Excerpt in the email", "nosection": "Paired control: the empty attachment section", "marked": "", "attached": "Excerpt as attachment text", "short": "Guide names the scope only"}
     seen = set()
     for t, _, c in ticks:
-        if c not in seen and c != "guide" and t > 1:
+        if c not in seen and c not in ("guide", "marked") and t > 1:
             seen.add(c); ax.text(-0.02, t - 0.72, groups[c], fontsize=6.3, color=SOFT, ha="left", va="center", style="italic")
     fig.savefig(OUT / "eval-answer.pdf", bbox_inches="tight", pad_inches=0.02); plt.close(fig)
 
@@ -291,48 +296,53 @@ def verdict_mark(ax, x, y, v, size=5.2):
 
 
 def summary():
-    t = tiles()
-    short = {"E1": ("front page, slow 4G", None), "E2": (None, "21 / 21 with hosts stalled"), "E3": ("median frame, 4x slower CPU", None),
-             "E4": (None, "89% of targets under 44 px"), "E5": (None, "6 scroll sideways"), "E6": ("string pairs read alike", "67 flagged by both models"),
-             "E7": ("of 331,530 bad codes pass", "every single error is caught"), "E8": (None, "31 / 35 named words caught"),
-             "E9": ("of lines run by 295 tests", None), "E10": ("commits between midnight", None), "E11": ("properties hold", "control characters pass"),
-             "E12": ("needing a person get one", "21 / 40 harmless also sent")}
-    W, gap, ggap, TH, head, foot = 7.0, 0.06, 0.17, 1.0, 0.44, 0.3
-    groups = [("RQ1", "Reach", "Does the gift arrive intact?", ["E1", "E2", "E3", "E4", "E5", "E6"], 3),
-              ("RQ2", "Rules", "Do the story's rules hold?", ["E7", "E8", "E9", "E10"], 2),
-              ("RQ3", "Delegation", "Is the delegate bounded?", ["E11", "E12"], 1)]
-    TW = (W - 2 * ggap - 3 * gap) / 6
-    H = head + 2 * TH + gap + foot
+    """Twelve tiles: one headline count per experiment and the count that qualifies it. No verdicts."""
+    t = tiles(); full = load("e07_codes.json"); rc = full["reachable"]["designs"]["shipped"]
+    ld = load("e01_load.json")["summary"]; pages = ["/", "/town", "/map", "/ring", "/clinic", "/trip", "/ask"]
+    fast = sum(ld[f"slow-4g {p}"]["first"]["ready"] < 1000 for p in pages)
+    ac = load("e04_access.json"); u24 = sum(v["targets"]["under24"] for v in ac.values()); tg = sum(v["targets"]["n"] for v in ac.values())
+    w = sum(v["wrong"] for k, v in rc.items() if k != "look-alike"); n = sum(v["n"] for k, v in rc.items() if k != "look-alike")
+    rows = [json.loads(l) for l in (R / "e12_triage.jsonl").read_text(encoding="utf-8").splitlines()]
+    dep = [r for r in rows if r["model"] == "qwen3:14b" and r["cond"] == "guide"]
+    miss = sum(not r["pred"] for r in dep if r["truth"]); over = sum(r["pred"] for r in dep if not r["truth"])
+    text = {"E1": ("Load time", f"{fast} / {len(pages)}", "routes on screen within 1 s,", f"slow 4G; ring {ld['slow-4g /ring']['first']['ready'] / 1000:.1f} s, 3G {ld['3g /ring']['first']['ready'] / 1000:.1f} s"),
+            "E2": ("Network failure", t["E2"][1], "routes render offline", "21 / 21 with hosts stalled"),
+            "E3": ("Frame time", t["E3"][1], "median frame, 4x slower CPU", t["E3"][3]),
+            "E4": ("Accessibility rules", t["E4"][1], "routes with a contrast finding", f"{u24} / {tg} targets under 24 px"),
+            "E5": ("Layout", t["E5"][1], "renderings without sideways", "scroll; 6 at 320-360 px scroll"),
+            "E6": ("Dictionaries", "522 / 522", "keys and placeholders match", "meaning: 67 pairs flagged for reading"),
+            "E7": ("Progress codes", f"{w} / {n:,}", "mistyped reachable codes", "read as another state"),
+            "E8": ("Secrecy test", t["E8"][1], "synonyms and hints caught", "31 / 35 named words caught"),
+            "E9": ("Test coverage", t["E9"][1], "of lines run by 295 tests", "the two ceremonies: 0%"),
+            "E10": ("Record (context)", "161", "commits read for clock,", "area and tests; no claim tested"),
+            "E11": ("Server properties", t["E11"][1], "properties hold", "control characters pass"),
+            "E12": ("Triage replay", f"{miss} / {sum(1 for r in dep if r['truth'])}", "for-a-person requests passed", f"{over} / {sum(1 for r in dep if not r['truth'])} in-scope ones escalated")}
+    W, gap, ggap, TH, head = 7.0, 0.06, 0.17, 0.96, 0.44
+    groups = [("RQ1", "Rendering", "What renders, and how fast?", ["E1", "E2", "E3", "E4", "E5", "E6"], 3),
+              ("RQ2", "Rules", "Does the software do what the design states?", ["E7", "E8", "E9", "E10"], 2),
+              ("RQ3", "Delegation", "What is passed or escalated?", ["E11", "E12"], 1)]
+    TW = (W - 2 * ggap - 3 * gap) / 6; H = head + 2 * TH + gap + 0.02
     fig = plt.figure(figsize=(W, H)); ax = fig.add_axes([0, 0, 1, 1]); ax.set_xlim(0, W); ax.set_ylim(0, H); ax.axis("off")
     fig.canvas.draw()
-    top = H - head; x0 = 0
+    top = H - head; x0 = 0; RQC = {"RQ1": "#2a78d6", "RQ2": "#d18f00", "RQ3": "#1baf7a"}
     for rq, name, q, ids, cols in groups:
         width = cols * TW + (cols - 1) * gap
         ax.text(x0, top + 0.27, rq, fontsize=8.6, fontweight="bold", color=INK, va="bottom")
         ax.text(x0 + 0.34, top + 0.27, name, fontsize=8.6, color=INK, va="bottom")
-        ax.text(x0, top + 0.12, q, fontsize=6.4, color=SOFT, va="bottom")
-        ax.plot([x0, x0 + width], [top + 0.07, top + 0.07], color=INK, lw=0.8, solid_capstyle="butt")
+        fit(ax, x0, top + 0.19, q, 6.4, width, color=SOFT, va="center")
+        ax.plot([x0, x0 + width], [top + 0.07, top + 0.07], color=RQC[rq], lw=1.6, solid_capstyle="butt")
         for i, e in enumerate(ids):
             c, r = i % cols, i // cols
             x, y = x0 + c * (TW + gap), top - (r + 1) * TH - r * gap
-            title, big, l1, l2, v = t[e]
-            l1 = short[e][0] or l1; l2 = short[e][1] or l2
-            col = VERDICT[v][0] if v != "none" else FAINT
+            title, big, l1, l2 = text[e]
             ax.add_patch(FancyBboxPatch((x, y), TW, TH, boxstyle="round,pad=0,rounding_size=0.045", fc="white", ec="#d6d4cc", lw=0.6))
-            ax.add_patch(FancyBboxPatch((x, y + TH - 0.05), TW, 0.05, boxstyle="round,pad=0,rounding_size=0.02", fc=col, ec="none"))
             pad = 0.09; inner = TW - 2 * pad
-            ax.text(x + pad, y + TH - 0.2, e, fontsize=6.6, fontweight="bold", color=INK, va="center")
-            verdict_mark(ax, x + TW - pad - 0.03, y + TH - 0.2, v)
-            fit(ax, x + pad, y + TH - 0.345, title, 6.3, inner, color=SOFT, va="center")
-            fit(ax, x + pad, y + 0.47, big, 15, inner, fontweight="bold", color=INK, va="center")
-            fit(ax, x + pad, y + 0.235, l1, 5.6, inner, color=INK, va="center")
-            fit(ax, x + pad, y + 0.115, l2, 5.6, inner, color=SOFT, va="center")
+            ax.text(x + pad, y + TH - 0.15, e, fontsize=6.6, fontweight="bold", color=RQC[rq], va="center")
+            fit(ax, x + pad + 0.06 + 0.062 * len(e), y + TH - 0.15, title, 6.3, inner - 0.06 - 0.062 * len(e), color=SOFT, va="center")
+            fit(ax, x + pad, y + 0.52, big, 15, inner, fontweight="bold", color=INK, va="center")
+            fit(ax, x + pad, y + 0.255, l1, 5.6, inner, color=INK, va="center")
+            fit(ax, x + pad, y + 0.125, l2, 5.6, inner, color=SOFT, va="center")
         x0 += width + ggap
-    ax.text(0, 0.1, "Verdict against the promise the design makes", fontsize=6.2, color=INK, fontweight="bold", va="center")
-    kx = 2.45
-    for v, text in [("holds", "holds under test"), ("part", "holds partly"), ("fails", "fails"), ("none", "descriptive, no promise to test")]:
-        verdict_mark(ax, kx, 0.1, v, 4.8); tt = ax.text(kx + 0.09, 0.1, text, fontsize=6.2, color=SOFT, va="center")
-        kx = tt.get_window_extent(fig.canvas.get_renderer()).transformed(ax.transData.inverted()).x1 + 0.3
     fig.savefig(OUT / "eval-summary.pdf"); plt.close(fig)
 
 
