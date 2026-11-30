@@ -35,6 +35,38 @@
 \definecolor{dink}{HTML}{2B2A27}
 \definecolor{dpaper}{HTML}{F6F5F1}
 \definecolor{dred}{HTML}{E34948}
+% The system figure's palette and shared styles, used by the appendix diagrams.
+\usetikzlibrary{shadows,backgrounds}
+\definecolor{sInk}{HTML}{1F2A37}
+\definecolor{sSoft}{HTML}{5B6472}
+\definecolor{sLine}{HTML}{8A93A3}
+\definecolor{sNavy}{HTML}{2F5D8A}
+\definecolor{sGreen}{HTML}{1B8F6A}
+\definecolor{sVio}{HTML}{7A5FC0}
+\definecolor{sRed}{HTML}{C2554F}
+\definecolor{sGold}{HTML}{A9781F}
+\definecolor{sOrF}{HTML}{FDEBD3}\definecolor{sOrB}{HTML}{E59A45}
+\definecolor{sYeF}{HTML}{FFF6CC}\definecolor{sYeB}{HTML}{D9B13B}
+\definecolor{sTeF}{HTML}{DDF5F0}\definecolor{sTeB}{HTML}{2BB7A3}
+\definecolor{sPuF}{HTML}{E9E2F8}\definecolor{sPuB}{HTML}{8E6CC9}
+\definecolor{sBlF}{HTML}{EAF2FB}
+\definecolor{sCrF}{HTML}{FBF7EE}\definecolor{sCrB}{HTML}{C9A35A}
+\definecolor{sReF}{HTML}{FBE6E4}
+\definecolor{sPnBlF}{HTML}{F4F8FD}\definecolor{sPnBlB}{HTML}{9DB7D5}
+\definecolor{sPnGrF}{HTML}{F1F9F5}\definecolor{sPnGrB}{HTML}{8CC9B1}
+\definecolor{sPnGoF}{HTML}{FBF8F1}\definecolor{sPnGoB}{HTML}{D2B77A}
+\tikzset{
+  sflat/.style={draw=sLine, line width=0.7pt, fill=white, rounded corners=3pt, align=center, text=sInk},
+  scard/.style={sflat, drop shadow={opacity=0.2, shadow xshift=0.6pt, shadow yshift=-0.9pt}},
+  sorange/.style={fill=sOrF, draw=sOrB}, syellow/.style={fill=sYeF, draw=sYeB},
+  steal/.style={fill=sTeF, draw=sTeB}, spurple/.style={fill=sPuF, draw=sPuB},
+  sblue/.style={fill=sBlF, draw=sNavy}, scream/.style={fill=sCrF, draw=sCrB},
+  sredc/.style={fill=sReF, draw=sRed}, snavyc/.style={fill=white, draw=sNavy},
+  spanel/.style={draw=sPnBlB, fill=sPnBlF, dashed, line width=0.7pt, rounded corners=4pt},
+  spill/.style={fill=sNavy, text=white, font=\tiny\sffamily\bfseries, rounded corners=1.3mm, inner xsep=4pt, inner ysep=1.5pt, minimum height=2.8mm, text height=1.25ex, text depth=0.3ex},
+  sarr/.style={-{Triangle[length=1.5mm, width=1.4mm]}, sNavy, line width=1pt},
+}
+\newcommand{\dsub}[1]{{\tiny\color{sSoft}#1}}
 
 % A heart drawn in TikZ, so it prints in any PDF viewer (no emoji font needed).
 \newsavebox{\heartbox}
@@ -1290,10 +1322,10 @@ question entirely and make every move feel like a find.
 
 \begin{figure}[t]
   \centering
-  \begin{tikzpicture}[x=5.4mm, y=5.4mm, hpt/.style={circle, draw=gold!80!black, fill=gold!35, inner sep=0pt, minimum size=4.2mm, font=\scriptsize}]
-    \fill[dpaper] (-0.6,-0.6) rectangle (14.6,14.6);
-    \draw[gray!60, line width=0.3pt, step=1] (0,0) grid (14,14);
-    \foreach \i in {3,7,11} \foreach \j in {3,7,11} \fill[gray!60] (\i,\j) circle (0.09);
+  \begin{tikzpicture}[x=5.4mm, y=5.4mm, hpt/.style={circle, draw=sCrB, line width=0.6pt, fill=gold!35, text=sInk, inner sep=0pt, minimum size=4.2mm, font=\scriptsize\sffamily}]
+    \fill[sCrF, rounded corners=3pt] (-0.6,-0.6) rectangle (14.6,14.6);
+    \draw[sLine!70, line width=0.3pt, step=1] (0,0) grid (14,14);
+    \foreach \i in {3,7,11} \foreach \j in {3,7,11} \fill[sLine] (\i,\j) circle (0.09);
     \node[hpt] at (7,9) {\tiny 1};
     \node[hpt] at (6,10) {\tiny 2};
     \node[hpt] at (5,9) {\tiny 3};
@@ -1306,9 +1338,9 @@ question entirely and make every move feel like a find.
     \node[hpt] at (8,10) {\tiny 10};
     \fill[ygreen] (12,4) circle (0.36); \fill[ygreen] (5,11) circle (0.36); \fill[ygreen] (6,12) circle (0.36); \fill[ygreen] (10,8) circle (0.36); \fill[ygreen] (5,6) circle (0.36);
     \fill[jpurple] (8,8) circle (0.36); \fill[jpurple] (9,7) circle (0.36); \fill[jpurple] (10,6) circle (0.36); \fill[jpurple] (11,5) circle (0.36); \fill[jpurple] (4,7) circle (0.36); \fill[jpurple] (9,12) circle (0.36);
-    \draw[merred, line width=1.1pt, dashed] (7,9) -- (11,5);
-    \draw[merred, line width=1pt] (7,9) circle (0.5);
-    \node[anchor=north west, font=\scriptsize\sffamily, text=dink] at (-0.6,-0.9) {$15\times15$ board, rows 4--8 of the heart highlighted; purple: mover (Jingyi), green: partner};
+    \draw[sRed, line width=1.1pt, dashed] (7,9) -- (11,5);
+    \draw[sRed, line width=1pt] (7,9) circle (0.5);
+    \node[anchor=north west, font=\scriptsize\sffamily, text=sSoft] at (-0.6,-0.9) {$15\times15$ board, rows 4--8 of the heart highlighted; purple: mover (Jingyi), green: partner};
   \end{tikzpicture}
   \caption{Ten answers draw a heart. The gold discs are the ten cells of $\mathcal{H}$ in the order they
   are found (Eq.~\ref{eq:win}); the stones are position~1 as generated in the source
@@ -1614,26 +1646,29 @@ guaranteed offline; cache eviction and previously unfetched assets also limit av
   \centering
   \begin{tikzpicture}[
       font=\scriptsize\sffamily,
-      box/.style={draw=dink, line width=0.6pt, fill=dpaper, rounded corners=2.5pt, align=center, inner sep=3pt, minimum height=5.2mm},
-      store/.style={box, fill=gold!25},
-      ext/.style={box, dashed, fill=white},
-      arr/.style={-{Stealth[length=1.6mm]}, dink, line width=0.5pt}]
-    \node[box, minimum width=7.6cm, fill=dink, text=dpaper] (shell) {App shell: gate $\cdot$ path router $\cdot$ i18n (zh/en) $\cdot$ meadow $\cdot$ jukebox};
-    \node[box, below=3mm of shell.south west, anchor=north west, minimum width=2.3cm] (town) {Town engine\\\tiny grid $\cdot$ BFS $\cdot$ sprites};
-    \node[box, right=1.5mm of town, minimum width=2.6cm] (levels) {Nine level modules\\\tiny lazy-loaded pages};
-    \node[box, right=1.5mm of levels, minimum width=2.3cm] (theatre) {Theatre\\\tiny prologue $\cdot$ wedding};
-    \node[box, below=3mm of town, minimum width=2.3cm] (quest) {Quest model\\\tiny ordered levels};
-    \node[box, right=1.5mm of quest, minimum width=2.6cm] (sync) {Sync codes\\\tiny G-Set $\cdot$ MOD 37,36};
-    \node[box, right=1.5mm of sync, minimum width=2.3cm] (sense) {Browser sensing\\\tiny speech $\cdot$ mic $\cdot$ hands};
-    \node[store, below=3mm of quest, minimum width=2.3cm] (ls) {localStorage\\\tiny per player};
-    \node[store, right=1.5mm of ls, minimum width=2.6cm] (ss) {sessionStorage\\\tiny in-level state};
-    \node[store, right=1.5mm of ss, minimum width=2.3cm] (sw) {Service worker\\\tiny offline cache};
-    \node[ext, below=4mm of ss, minimum width=7.6cm] (ext) {External services: hosting $\cdot$ map tiles $\cdot$ song embeds $\cdot$ speech};
-    \node[draw=dred, dashed, rounded corners=3pt, line width=0.6pt, fit=(shell)(ls)(sw), inner sep=2.5pt,
-          label={[dred, font=\scriptsize\itshape]above right:one phone, one browser}] {};
+      box/.style={scard, inner sep=2.5pt, minimum height=5.2mm},
+      store/.style={box, syellow},
+      ext/.style={sflat, dashed, inner sep=2.5pt, minimum height=5.2mm},
+      arr/.style={sarr}]
+    \node[box, sblue, minimum width=7.4cm, font=\scriptsize\sffamily\bfseries] (shell) {App shell: gate $\cdot$ path router $\cdot$ i18n (zh/en) $\cdot$ meadow $\cdot$ jukebox};
+    \node[box, snavyc, below=3.5mm of shell.south west, anchor=north west, minimum width=2.15cm] (town) {Town engine\\\dsub{grid $\cdot$ BFS $\cdot$ sprites}};
+    \node[box, snavyc, right=2.5mm of town, minimum width=2.6cm] (levels) {Nine level modules\\\dsub{lazy-loaded pages}};
+    \node[box, snavyc, right=2.5mm of levels, minimum width=2.15cm] (theatre) {Theatre\\\dsub{prologue $\cdot$ wedding}};
+    \node[box, steal, below=3.5mm of town, minimum width=2.15cm] (quest) {Quest model\\\dsub{ordered levels}};
+    \node[box, steal, right=2.5mm of quest, minimum width=2.6cm] (sync) {Sync codes\\\dsub{G-Set $\cdot$ MOD 37,36}};
+    \node[box, steal, right=2.5mm of sync, minimum width=2.15cm] (sense) {Browser sensing\\\dsub{speech $\cdot$ mic $\cdot$ hands}};
+    \node[store, below=3.5mm of quest, minimum width=2.15cm] (ls) {localStorage\\\dsub{per player}};
+    \node[store, right=2.5mm of ls, minimum width=2.6cm] (ss) {sessionStorage\\\dsub{in-level state}};
+    \node[store, right=2.5mm of ss, minimum width=2.15cm] (sw) {Service worker\\\dsub{offline cache}};
+    \node[ext, below=5mm of ss, minimum width=7.4cm] (ext) {External services: hosting $\cdot$ map tiles $\cdot$ song embeds $\cdot$ speech};
+    \coordinate (shtop) at ([yshift=2.4mm]shell.north);
+    \begin{scope}[on background layer]
+      \node[spanel, fit=(shell)(ls)(sw)(shtop), inner sep=3pt] (phone) {};
+    \end{scope}
+    \node[spill, anchor=west] at ([xshift=2.5mm]phone.north west) {one phone, one browser};
     \draw[arr] (town) -- (quest); \draw[arr] (levels) -- (quest); \draw[arr] (levels) -- (sense);
     \draw[arr] (theatre) -- (sense); \draw[arr] (quest) -- (ls); \draw[arr] (sync) -- (quest);
-    \draw[arr, dashed] (ss.south) -- (ext.north);
+    \draw[arr, sLine, dashed] (ss.south) -- (ext.north);
   \end{tikzpicture}
   \caption{Architecture of application modules and local state. The dashed boundary marks browser
   components, not a confidentiality boundary: static assets are hosted remotely, external requests
@@ -1666,11 +1701,11 @@ string at once; a test fails until the new house has a door that the town's path
 
 \begin{figure}[t]
   \centering
-  \begin{tikzpicture}[font=\scriptsize\sffamily, node distance=1.1mm,
-      lv/.style={draw=dink, line width=0.5pt, fill=dpaper, minimum width=6.2mm, minimum height=6.2mm, inner sep=0pt},
-      scene/.style={draw=dink, line width=0.5pt, fill=dink, text=dpaper, rounded corners=2pt, minimum height=6.2mm, inner sep=2pt, align=center},
-      arr/.style={-{Stealth[length=1.3mm]}, dink, line width=0.45pt}]
-    \node[scene] (pro) {Prologue\\\tiny per player};
+  \begin{tikzpicture}[font=\scriptsize\sffamily, node distance=1.5mm,
+      lv/.style={scard, draw=sInk, line width=0.5pt, rounded corners=0pt, minimum width=5.9mm, minimum height=5.9mm, inner sep=0pt},
+      scene/.style={scard, sblue, minimum height=5.9mm, inner sep=2pt},
+      arr/.style={sarr, -{Triangle[length=1.1mm, width=1.1mm]}, line width=0.8pt}]
+    \node[scene] (pro) {Prologue\\\dsub{per player}};
     \definecolor{roof1}{HTML}{C74B5F}
     \node[lv, right=of pro] (l1) {1};
     \fill[roof1] ([yshift=-0.2pt]l1.north west) -- ([yshift=1.6mm]l1.north) -- ([yshift=-0.2pt]l1.north east) -- cycle;
@@ -1707,12 +1742,12 @@ string at once; a test fails until the new house has a door that the town's path
     \node[lv, right=of l8] (l9) {9};
     \fill[roof9] ([yshift=-0.2pt]l9.north west) -- ([yshift=1.6mm]l9.north) -- ([yshift=-0.2pt]l9.north east) -- cycle;
     \draw[arr] (l8) -- (l9);
-    \node[scene, below=4mm of l5] (let) {Letter};
-    \node[scene, right=5mm of let] (wed) {Wedding};
-    \draw[arr] (l9.south) |- node[pos=0.75, above, font=\tiny] {$C_J \ni \ell_9 \land C_Y \ni \ell_9$} (let.east);
-    \draw[arr] (let) -- (wed);
-    \node[below=0.3mm of let.south west, anchor=north west, font=\tiny, text=dink!70] {gated on both players' local progress};
-    \node[above=1.8mm of l1.north, anchor=south west, font=\tiny, text=dink!70, xshift=-2mm] {Eq.~\ref{eq:unlock}: $\ell_i$ opens when $\ell_{i-1} \in C_p$; Eq.~\ref{eq:enter}: only through its door};
+    \node[scene, spurple, below=4.5mm of l5] (let) {Letter};
+    \node[scene, spurple, left=5mm of let] (wed) {Wedding};
+    \draw[arr, sVio] (l9.south) |- node[pos=0.75, above, font=\tiny, text=sVio] {$C_J \ni \ell_9 \land C_Y \ni \ell_9$} (let.east);
+    \draw[arr, sVio] (let) -- (wed);
+    \node[below=0.6mm of wed.south west, anchor=north west, font=\tiny, text=sSoft] {gated on both players' local progress};
+    \node[above=1.8mm of l1.north, anchor=south west, font=\tiny, text=sSoft, xshift=-2mm] {Eq.~\ref{eq:unlock}: $\ell_i$ opens when $\ell_{i-1} \in C_p$; Eq.~\ref{eq:enter}: only through its door};
   \end{tikzpicture}
   \caption{The sequence of play. Nine houses open in order per player; the letter and the wedding
   open only when both players' completion sets on the device contain the last level.}
@@ -1784,27 +1819,27 @@ to browser history or the channel through which it is sent.
 \begin{figure}[t]
   \centering
   \begin{tikzpicture}[font=\scriptsize\sffamily,
-      phone/.style={draw=dink, line width=0.6pt, rounded corners=2mm, fill=dpaper, minimum width=24mm, minimum height=26mm},
-      chip/.style={draw=dink!60, fill=white, rounded corners=0.6pt, inner sep=1.5pt, font=\scriptsize\ttfamily},
-      arr/.style={-{Stealth[length=1.4mm]}, dink, line width=0.5pt}]
+      phone/.style={scard, scream, rounded corners=2mm, minimum width=24mm, minimum height=26mm},
+      chip/.style={fill=sInk, text=sYeF, rounded corners=1pt, inner sep=1.5pt, font=\scriptsize\ttfamily\bfseries},
+      cell/.style={draw=sInk, line width=0.5pt, fill=white, text=sInk, minimum height=5mm, minimum width=7.5mm, inner sep=2pt, font=\scriptsize\ttfamily},
+      arr/.style={sarr}]
     \node[phone] (a) at (0,0) {};
     \node[phone] (b) at (5.4,0) {};
-    \node[anchor=north, text=dink] at ([yshift=-1.2mm]a.north) {Jingyi's phone};
-    \node[anchor=north, text=dink] at ([yshift=-1.2mm]b.north) {Yifan's phone};
-    \node[anchor=north, align=center] at ([yshift=-6mm]a.north) {$C_J = \{\ell_1,\dots,\ell_5\}$\\$C_Y = \{\ell_1, \ell_2\}$};
-    \node[anchor=north, align=center] at ([yshift=-6mm]b.north) {$C_J = \{\ell_1, \ell_2, \ell_3\}$\\$C_Y = \{\ell_1,\dots,\ell_7\}$};
-    \node[anchor=south, align=center, text=merred] at ([yshift=1.2mm]a.south) {after import:\\$C_Y = \{\ell_1,\dots,\ell_7\}$};
-    \node[anchor=south, align=center, text=merred] at ([yshift=1.2mm]b.south) {after import:\\$C_J = \{\ell_1,\dots,\ell_5\}$};
-    \draw[arr] ([yshift=3mm]a.east) -- node[above, chip] {JVA} node[below, font=\tiny] {chat message} ([yshift=3mm]b.west);
-    \draw[arr] ([yshift=-3mm]b.west) -- node[above, chip] {Y3J} node[below, font=\tiny] {or a link \code{/sync?c=Y3J}} ([yshift=-3mm]a.east);
-    \node[below=1.5mm of a.south west, anchor=north west, font=\scriptsize] (lay) {
-      \begin{tikzpicture}[font=\scriptsize\ttfamily, every node/.style={draw=dink, fill=white, minimum height=5mm, inner sep=2pt}]
-        \node (p) {J}; \node[right=0pt of p, fill=gold!30] (m) {V}; \node[right=0pt of m] (c) {A};
-        \node[draw=none, fill=none, below=0.3mm of p, font=\tiny\sffamily] {$\lambda_p$};
-        \node[draw=none, fill=none, below=0.3mm of m, font=\tiny\sffamily] {$\beta_{36}(31)$};
-        \node[draw=none, fill=none, below=0.3mm of c, font=\tiny\sffamily] {$\chi$};
-      \end{tikzpicture}};
-    \node[right=2mm of lay, anchor=west, font=\scriptsize\sffamily, align=left, text=dink] {$m = 31 = 000011111_2$: bit $i$ is set when $\ell_i \in C_J$\\union merge (Eq.~\ref{eq:merge}) never removes a level and\\converges once both codes have travelled};
+    \node[anchor=north, text=sInk, font=\scriptsize\sffamily\bfseries] at ([yshift=-1.2mm]a.north) {Jingyi's phone};
+    \node[anchor=north, text=sInk, font=\scriptsize\sffamily\bfseries] at ([yshift=-1.2mm]b.north) {Yifan's phone};
+    \node[anchor=north, align=center, text=sInk] at ([yshift=-6mm]a.north) {$C_J = \{\ell_1,\dots,\ell_5\}$\\$C_Y = \{\ell_1, \ell_2\}$};
+    \node[anchor=north, align=center, text=sInk] at ([yshift=-6mm]b.north) {$C_J = \{\ell_1, \ell_2, \ell_3\}$\\$C_Y = \{\ell_1,\dots,\ell_7\}$};
+    \node[anchor=south, align=center, text=sGreen] at ([yshift=1.2mm]a.south) {after import:\\$C_Y = \{\ell_1,\dots,\ell_7\}$};
+    \node[anchor=south, align=center, text=sGreen] at ([yshift=1.2mm]b.south) {after import:\\$C_J = \{\ell_1,\dots,\ell_5\}$};
+    \draw[arr] ([yshift=3.5mm]a.east) -- node[above=0.6mm, chip] {JVA} node[below, font=\tiny, text=sNavy] {chat message} ([yshift=3.5mm]b.west);
+    \draw[arr] ([yshift=-4.5mm]b.west) -- node[above=0.6mm, chip] {Y3J} node[below, font=\tiny, text=sNavy] {or a link \code{/sync?c=Y3J}} ([yshift=-4.5mm]a.east);
+    \node[cell, below=2.5mm of a.south west, anchor=north west] (p) {J};
+    \node[cell, fill=sYeF, right=-0.5pt of p] (m) {V};
+    \node[cell, right=-0.5pt of m] (c) {A};
+    \node[below=0.3mm of p, font=\tiny\sffamily, text=sSoft, inner sep=1pt] {$\lambda_p$};
+    \node[below=0.3mm of m, font=\tiny\sffamily, text=sSoft, inner sep=1pt] {$\beta_{36}(31)$};
+    \node[below=0.3mm of c, font=\tiny\sffamily, text=sSoft, inner sep=1pt] {$\chi$};
+    \node[right=1.5mm of c, anchor=west, font=\scriptsize\sffamily, align=left, text=sSoft] {$m = 31 = 000011111_2$: bit $i$ is set when $\ell_i \in C_J$\\union merge (Eq.~\ref{eq:merge}) never removes a level and\\converges once both codes have travelled};
   \end{tikzpicture}
   \caption{Progress without a server. Each phone keeps both players' completion sets; a short code
   (Eq.~\ref{eq:code}) carries one set across in a chat message or a link, and the receiver takes the
@@ -1852,7 +1887,7 @@ differ by the two cities' offset, the same instant falls in different phases for
 
 \begin{figure}[t]
   \centering
-  \begin{tikzpicture}[x=3.3mm, y=1mm, font=\scriptsize\sffamily]
+  \begin{tikzpicture}[x=3.3mm, y=1mm, font=\scriptsize\sffamily, text=sInk]
     \definecolor{cday}{HTML}{BFE3F7}\definecolor{cdawn}{HTML}{F6B18A}\definecolor{cdusk}{HTML}{E8893F}\definecolor{cnight}{HTML}{3E5A78}
     % bars span 24 h of UTC; Shenzhen is UTC+8, College Station UTC-5 (CDT, as during development)
     \foreach \name/\off/\yy in {Shenzhen (UTC+8)/8/11, College Station (UTC-5)/-5/0} {
@@ -1861,15 +1896,15 @@ differ by the two cities' offset, the same instant falls in different phases for
         \pgfmathsetmacro{\col}{(\h>=6 && \h<7) ? "cdawn" : ((\h>=7 && \h<17) ? "cday" : ((\h>=17 && \h<19) ? "cdusk" : "cnight"))}
         \fill[\col] (\u,\yy) rectangle (\u+1,\yy+5);
       }
-      \draw[dink, line width=0.4pt] (0,\yy) rectangle (24,\yy+5);
-      \node[anchor=south west, text=dink, font=\tiny\sffamily, inner sep=0.4mm] at (0,\yy+5) {\name};
+      \draw[sInk, line width=0.5pt] (0,\yy) rectangle (24,\yy+5);
+      \node[anchor=south west, text=sInk, font=\tiny\sffamily\bfseries, inner sep=0.4mm] at (0,\yy+5) {\name};
     }
-    \foreach \u in {0,6,12,18,24} \node[anchor=north, font=\tiny] at (\u,-0.5) {\u:00};
-    \node[anchor=north, font=\tiny, text=dink!70] at (12,-4) {UTC};
+    \foreach \u in {0,6,12,18,24} \node[anchor=north, font=\tiny, text=sSoft] at (\u,-0.5) {\u:00};
+    \node[anchor=north, font=\tiny, text=sSoft] at (12,-4) {UTC};
     % the same instant: 13:49 UTC = 21:49 Shenzhen = 08:49 College Station
-    \draw[merred, line width=0.9pt] (13.82,-1) -- (13.82,19.5);
-    \node[anchor=south east, text=merred, font=\tiny] at (24,19.3) {one instant: 21:49 in Shenzhen, 08:49 in College Station};
-    \node[anchor=north west, font=\tiny, text=dink] at (0,-7) {\tikz\fill[cdawn] (0,0) rectangle (2mm,2mm); dawn\quad \tikz\fill[cday] (0,0) rectangle (2mm,2mm); day\quad \tikz\fill[cdusk] (0,0) rectangle (2mm,2mm); dusk\quad \tikz\fill[cnight] (0,0) rectangle (2mm,2mm); night};
+    \draw[sRed, line width=1pt] (13.82,-1) -- (13.82,19.5);
+    \node[anchor=south east, text=sRed, font=\tiny] at (24,19.3) {one instant: 21:49 in Shenzhen, 08:49 in College Station};
+    \node[anchor=north west, font=\tiny, text=sSoft] at (0,-7) {\tikz\fill[cdawn] (0,0) rectangle (2mm,2mm); dawn\quad \tikz\fill[cday] (0,0) rectangle (2mm,2mm); day\quad \tikz\fill[cdusk] (0,0) rectangle (2mm,2mm); dusk\quad \tikz\fill[cnight] (0,0) rectangle (2mm,2mm); night};
   \end{tikzpicture}
   \caption{The two skies over one UTC day (Eq.~\ref{eq:phase}), with the thirteen-hour offset in force
   during development. Night in one town overlaps day in the other for most of every day; the red line is
@@ -1928,34 +1963,34 @@ and $q_t = \mathrm{slerp}(q_{t-1}, q, \alpha)$ for the rotation quaternion.
 
 \begin{figure}[t]
   \centering
-  \begin{tikzpicture}[x=1.35mm, y=1.35mm, font=\scriptsize\sffamily, lm/.style={circle, fill=dink, inner sep=0pt, minimum size=1.7mm}, vec/.style={-{Stealth[length=1.7mm]}, line width=0.9pt}]
+  \begin{tikzpicture}[x=1.35mm, y=1.35mm, font=\scriptsize\sffamily, text=sInk, lm/.style={circle, fill=sInk, inner sep=0pt, minimum size=1.7mm}, vec/.style={-{Triangle[length=1.6mm, width=1.4mm]}, line width=1pt}]
     % a schematic right hand, back towards the viewer; fingers are rounded strips
-    \fill[dred!22, draw=dred!70!black, line width=0.5pt, rounded corners=3mm] (8,0) -- (34,0) -- (37,20) -- (6,20) -- cycle;
-    \foreach \x/\h in {11/37, 18/44, 25/46, 32/41} { \draw[dred!70!black, fill=dred!22, line width=0.5pt, rounded corners=2mm] (\x-3,20) -- (\x-2.6,\h) -- (\x+2.6,\h) -- (\x+3,20); }
-    \draw[dred!70!black, fill=dred!22, line width=0.5pt, rounded corners=2mm] (34,4) -- (46,12) -- (44,16) -- (35,13);
+    \fill[sOrF, draw=sOrB, line width=0.7pt, rounded corners=3mm] (8,0) -- (34,0) -- (37,20) -- (6,20) -- cycle;
+    \foreach \x/\h in {11/37, 18/44, 25/46, 32/41} { \draw[sOrB, fill=sOrF, line width=0.7pt, rounded corners=2mm] (\x-3,20) -- (\x-2.6,\h) -- (\x+2.6,\h) -- (\x+3,20); }
+    \draw[sOrB, fill=sOrF, line width=0.7pt, rounded corners=2mm] (34,4) -- (46,12) -- (44,16) -- (35,13);
     % the knuckle ruler
-    \draw[gold!80!black, line width=0.7pt] (25,21) -- (18,20) -- (11,19);
-    \node[font=\tiny, text=gold!60!black, anchor=south] at (21.5,22) {ruler};
+    \draw[sGold, line width=0.8pt] (25,21) -- (18,20) -- (11,19);
+    \node[font=\tiny, text=sGold, anchor=north] at (22.6,19.6) {ruler};
     % landmarks
     \node[lm] (k0) at (21,0) {};   \node[font=\tiny, anchor=north] at (21,-1.2) {$\mathbf{k}_0$ (wrist)};
-    \node[lm] (k5) at (32,20) {};  \node[font=\tiny, anchor=west] at (33.5,20) {$\mathbf{k}_5$};
+    \node[lm] (k5) at (32,20) {};  \node[font=\tiny, anchor=north west] at (32.6,19.2) {$\mathbf{k}_5$};
     \node[lm] (k9) at (25,21) {};  \node[font=\tiny, anchor=south west] at (25.8,21.4) {$\mathbf{k}_9$};
     \node[lm] (k13) at (18,20) {}; \node[font=\tiny, anchor=north east] at (16.8,19.2) {$\mathbf{k}_{13}$};
     \node[lm] (k14) at (17.6,30) {}; \node[font=\tiny, anchor=east] at (15.6,30) {$\mathbf{k}_{14}$};
-    \node[lm] (k17) at (11,19) {}; \node[font=\tiny, anchor=east] at (9.6,19) {$\mathbf{k}_{17}$};
+    \node[lm] (k17) at (11,19) {}; \node[font=\tiny, anchor=east] at (5.4,19) {$\mathbf{k}_{17}$};
     % axis along the proximal phalanx
-    \draw[vec, dink] (18,20) -- (17.68,28);
-    \node[font=\tiny, text=dink, anchor=west] at (19,27.5) {$\mathbf{a}$};
+    \draw[vec, sNavy] (18,20) -- (17.68,28);
+    \node[font=\tiny, text=sNavy, anchor=west] at (19,27.5) {$\mathbf{a}$};
     % palm normal, out of the page
-    \fill[meadow!70!black] (21,9) circle (1.1); \draw[white, line width=0.5pt] (21,9) circle (0.5);
-    \node[font=\tiny, text=meadow!50!black, anchor=west] at (22.8,9) {$\mathbf{n}$ (towards the viewer)};
+    \fill[sGreen] (21,9) circle (1.1); \draw[white, line width=0.5pt] (21,9) circle (0.5);
+    \node[font=\tiny, text=sGreen, anchor=west] at (22.8,9) {$\mathbf{n}$ (towards the viewer)};
     % the ring at c, seen edge-on across the finger
     \coordinate (c) at (17.85,23.8);
-    \draw[merred, line width=1.8pt] (c) ellipse (3.7 and 1.15);
+    \draw[sRed, line width=1.8pt] (c) ellipse (3.7 and 1.15);
     \draw[gold, line width=0.5pt] (c) ellipse (3.7 and 1.15);
-    \draw[merred!70, line width=0.4pt] (21.6,23.8) -- (28,34);
-    \node[font=\tiny, text=merred, anchor=west, align=left] at (28.3,34) {$\mathbf{c} = (1-\beta)\,\mathbf{k}_{13} + \beta\,\mathbf{k}_{14}$\\ $\beta = 0.38$};
-    \node[font=\tiny, text=gold!60!black, anchor=west, align=left] at (28.3,41) {$\tfrac12(\lVert\mathbf{k}_9-\mathbf{k}_{13}\rVert + \lVert\mathbf{k}_{13}-\mathbf{k}_{17}\rVert)$\\ $\approx 19.5$\,mm (assumed)};
+    \draw[sRed, line width=0.5pt] (21.6,23.8) -- (36.2,33);
+    \node[font=\tiny, text=sRed, anchor=west, align=left] at (36.6,34) {$\mathbf{c} = (1-\beta)\,\mathbf{k}_{13} + \beta\,\mathbf{k}_{14}$\\ $\beta = 0.38$};
+    \node[font=\tiny, text=sGold, anchor=west, align=left] at (36.6,42) {$\tfrac12(\lVert\mathbf{k}_9-\mathbf{k}_{13}\rVert + \lVert\mathbf{k}_{13}-\mathbf{k}_{17}\rVert)$\\ $\approx 19.5$\,mm (assumed)};
   \end{tikzpicture}
   \caption{Placing the ring from hand landmarks (Eqs.~\ref{eq:hand-axes}--\ref{eq:scale}). The
   band's axis follows $\mathbf{k}_{13} \to \mathbf{k}_{14}$, its centre sits 38\% along that segment,
@@ -2042,35 +2077,35 @@ commit, and file names are given so that each statement can be checked.
   \centering
   \begin{tikzpicture}[
       font=\scriptsize\sffamily,
-      tile/.style={draw=dink, line width=0.7pt, fill=dpaper, rounded corners=2pt, align=center, minimum width=2.62cm, minimum height=9mm, inner sep=2pt},
-      st/.style={draw=dink!55, line width=0.4pt, fill=gold!22, rounded corners=2.5pt, align=center, minimum width=2.62cm, minimum height=10.5mm, inner sep=2pt, font=\tiny\sffamily},
-      leaves/.style={st, fill=dred!14, draw=dred, dashed},
-      none/.style={st, fill=white, draw=dink!30},
-      lab/.style={font=\tiny\sffamily\itshape, text=dink!70, anchor=east},
-      arr/.style={-{Stealth[length=1.5mm]}, dink, line width=0.5pt}]
-    \node[tile, fill=dink, text=dpaper, minimum width=3.2cm] (gate) at (0,0) {Gate\\\tiny one password, hashed};
-    \node[tile, fill=dink, text=dpaper, minimum width=11.2cm, right=5mm of gate] (dash) {Dashboard\\\tiny product registry $\cdot$ one status line per card};
+      tile/.style={scard, snavyc, minimum width=2.62cm, minimum height=9mm, inner sep=2pt},
+      st/.style={scard, syellow, minimum width=2.62cm, minimum height=10.5mm, inner sep=2pt, font=\tiny\sffamily},
+      leaves/.style={sflat, sredc, dashed, minimum width=2.62cm, minimum height=10.5mm, inner sep=2pt, font=\tiny\sffamily},
+      none/.style={sflat, draw=sLine!55, text=sSoft, minimum width=2.62cm, minimum height=10.5mm, inner sep=2pt, font=\tiny\sffamily},
+      lab/.style={spill, anchor=east},
+      arr/.style={sarr}]
+    \node[tile, sblue, minimum width=3.2cm, font=\scriptsize\sffamily\bfseries] (gate) at (0,0) {Gate\\\dsub{\mdseries one password, hashed}};
+    \node[tile, sblue, minimum width=11.2cm, right=5mm of gate, font=\scriptsize\sffamily\bfseries] (dash) {Dashboard\\\dsub{\mdseries product registry $\cdot$ one status line per card}};
     \draw[arr] (gate) -- (dash);
-    \node[tile, below=7mm of gate.south west, anchor=north west] (town) {\yt{}\\\tiny nine levels};
-    \node[tile, right=1.6mm of town] (clinic) {Infirmary\\\tiny letters, notes, chart};
-    \node[tile, right=1.6mm of clinic] (trip) {Trip\\\tiny clock, passes, plan};
-    \node[tile, right=1.6mm of trip] (ask) {Request box\\\tiny composer, history};
-    \node[tile, right=1.6mm of ask] (mm) {MotionMirror\\\tiny off-site};
-    \node[tile, right=1.6mm of mm, dashed, minimum width=1.5cm] (seed) {Seed\\\tiny no behaviour};
+    \node[tile, below=7mm of gate.south west, anchor=north west] (town) {\yt{}\\\dsub{nine levels}};
+    \node[tile, right=1.6mm of town] (clinic) {Infirmary\\\dsub{letters, notes, chart}};
+    \node[tile, right=1.6mm of clinic] (trip) {Trip\\\dsub{clock, passes, plan}};
+    \node[tile, right=1.6mm of trip] (ask) {Request box\\\dsub{composer, history}};
+    \node[tile, right=1.6mm of ask] (mm) {MotionMirror\\\dsub{off-site}};
+    \node[sflat, dashed, right=1.6mm of mm, minimum width=1.5cm, minimum height=9mm, inner sep=2pt] (seed) {Seed\\\dsub{no behaviour}};
     \foreach \n in {town,clinic,trip,ask,mm,seed} \draw[arr] (dash.south -| \n) -- (\n.north);
-    \node[st, below=2.2mm of town] (s1) {progress per player\\codes exchanged by hand};
-    \node[st, below=2.2mm of clinic] (s2) {visit count\\private chart (30 lines)};
-    \node[none, below=2.2mm of trip] (s3) {none\\dates in the source};
-    \node[st, below=2.2mm of ask] (s4) {history (50 entries)\\names and sizes only};
-    \node[none, below=2.2mm of mm] (s5) {a separate program\\run on one's own files};
-    \node[none, below=2.2mm of s1] (o1) {nothing};
-    \node[none, below=2.2mm of s2] (o2) {nothing\\one line, if she shares it};
-    \node[none, below=2.2mm of s3] (o3) {nothing};
-    \node[leaves, below=2.2mm of s4] (o4) {text and files, to a server,\\two mail providers, a laptop\\and a model provider};
-    \node[none, below=2.2mm of s5] (o5) {the link itself};
-    \node[lab] at ($(town.west)+(-2mm,0)$) {page};
-    \node[lab] at ($(s1.west)+(-2mm,0)$) {kept on the device};
-    \node[lab] at ($(o1.west)+(-2mm,0)$) {leaves the device};
+    \node[st, below=2.4mm of town] (s1) {progress per player\\codes exchanged by hand};
+    \node[st, below=2.4mm of clinic] (s2) {visit count\\private chart (30 lines)};
+    \node[none, below=2.4mm of trip] (s3) {none\\dates in the source};
+    \node[st, below=2.4mm of ask] (s4) {history (50 entries)\\names and sizes only};
+    \node[none, below=2.4mm of mm] (s5) {a separate program\\run on one's own files};
+    \node[none, below=2.4mm of s1] (o1) {nothing};
+    \node[none, below=2.4mm of s2] (o2) {nothing\\one line, if she shares it};
+    \node[none, below=2.4mm of s3] (o3) {nothing};
+    \node[leaves, below=2.4mm of s4] (o4) {text and files, to a server,\\two mail providers, a laptop\\and a model provider};
+    \node[none, below=2.4mm of s5] (o5) {the link itself};
+    \node[lab, fill=sNavy] at ($(town.west)+(-2mm,0)$) {page};
+    \node[lab, fill=sGold] at ($(s1.west)+(-2mm,0)$) {kept on the device};
+    \node[lab, fill=sRed] at ($(o1.west)+(-2mm,0)$) {leaves the device};
   \end{tikzpicture}
   \caption{The site at version 1.24. Every page lies behind the gate and is reached from the
   dashboard. The second row shows what each page keeps in the browser's storage, and the third
@@ -2281,23 +2316,23 @@ for both partners wherever they are.
 
 \begin{figure}[t]
   \centering
-  \begin{tikzpicture}[font=\scriptsize\sffamily, x=1cm, y=1cm]
-    \fill[dpaper] (0,0) rectangle (1.5,0.5);
-    \fill[sky!30] (1.5,0) rectangle (2.5,0.5);
-    \fill[gold!38] (2.5,0) rectangle (6.4,0.5);
-    \fill[sky!30] (6.4,0) rectangle (7.4,0.5);
-    \fill[dpaper] (7.4,0) rectangle (8.3,0.5);
-    \draw[dink, line width=0.6pt] (0,0) rectangle (8.3,0.5);
+  \begin{tikzpicture}[font=\scriptsize\sffamily, text=sInk, x=1cm, y=1cm]
+    \fill[sCrF] (0,0) rectangle (1.5,0.5);
+    \fill[sBlF] (1.5,0) rectangle (2.5,0.5);
+    \fill[sYeF] (2.5,0) rectangle (6.4,0.5);
+    \fill[sBlF] (6.4,0) rectangle (7.4,0.5);
+    \fill[sCrF] (7.4,0) rectangle (8.3,0.5);
+    \draw[sInk, line width=0.7pt, rounded corners=1.5pt] (0,0) rectangle (8.3,0.5);
     \foreach \x/\l in {1.5/t_0, 2.5/t_1, 6.4/t_2, 7.4/t_3}
-      { \draw[dink, line width=0.6pt] (\x,-0.12) -- (\x,0.62); \node[above] at (\x,0.6) {$\l$}; }
-    \node at (0.75,0.25) {before}; \node at (2.0,0.25) {out}; \node at (4.45,0.25) {together};
+      { \draw[sNavy, line width=0.9pt] (\x,-0.12) -- (\x,0.62); \node[above, text=sNavy] at (\x,0.6) {$\l$}; }
+    \node at (0.75,0.25) {before}; \node at (2.0,0.25) {out}; \node[font=\scriptsize\sffamily\bfseries] at (4.45,0.25) {together};
     \node at (6.9,0.25) {back}; \node at (7.85,0.25) {after};
-    \foreach \i in {1,...,11} { \draw[dink!60, line width=0.4pt] ({2.5+(\i-0.5)*3.9/11},-0.12) -- ({2.5+(\i-0.5)*3.9/11},-0.3); }
+    \foreach \i in {1,...,11} { \draw[sYeB, line width=0.6pt] ({2.5+(\i-0.5)*3.9/11},-0.12) -- ({2.5+(\i-0.5)*3.9/11},-0.3); }
     \node[below, font=\tiny\sffamily] at (2.68,-0.3) {1};
     \node[below, font=\tiny\sffamily] at (6.22,-0.3) {11};
-    \node[below, font=\tiny\sffamily, text=dink!75] at (4.45,-0.32) {day $n$, on New York's calendar};
-    \node[below, font=\tiny\sffamily, text=dink!75] at (0.75,-0.05) {counts to $t_0$};
-    \node[below, font=\tiny\sffamily, text=dink!75] at (7.85,-0.05) {rests};
+    \node[below, font=\tiny\sffamily, text=sSoft] at (4.45,-0.32) {day $n$, on New York's calendar};
+    \node[below, font=\tiny\sffamily, text=sSoft] at (0.75,-0.05) {counts to $t_0$};
+    \node[below, font=\tiny\sffamily, text=sSoft] at (7.85,-0.05) {rests};
   \end{tikzpicture}\\[6pt]
   \includegraphics[width=0.94\columnwidth]{figures/fig-trip.jpg}
   \caption{The trip clock. Top: the five phases are intervals between four instants, so they
@@ -2428,17 +2463,17 @@ switching language rebuilds the markup, and the new markup finds the same \emph{
   \centering
   \begin{tikzpicture}[
       font=\scriptsize\sffamily,
-      st/.style={draw=dink, line width=0.6pt, fill=dpaper, rounded corners=6pt, align=center, inner sep=3pt, minimum height=6.5mm, minimum width=1.5cm},
-      arr/.style={-{Stealth[length=1.6mm]}, dink, line width=0.5pt}]
+      st/.style={scard, snavyc, rounded corners=6pt, inner sep=3pt, minimum height=6.5mm, minimum width=1.5cm},
+      arr/.style={sarr}]
     \node[st] (idle) {composing};
-    \node[st, right=14mm of idle] (pend) {pending};
-    \node[st, above right=3mm and 14mm of pend, fill=gold!25] (sent) {sent};
-    \node[st, below right=3mm and 14mm of pend, fill=dred!20] (fail) {failed};
-    \draw[arr] (idle) -- node[above]{send} (pend);
-    \draw[arr] (pend) -- node[above, sloped]{ok} (sent);
-    \draw[arr] (pend) -- node[below, sloped]{error, 3 min} (fail);
-    \draw[arr] (fail.south) to[bend left=28] node[below]{send again} (pend.south);
-    \draw[arr] (idle.north) to[out=110,in=70,looseness=5] node[above]{invalid draft} (idle.north east);
+    \node[st, syellow, right=14mm of idle] (pend) {pending};
+    \node[st, steal, above right=3mm and 14mm of pend] (sent) {sent};
+    \node[st, sredc, below right=3mm and 14mm of pend] (fail) {failed};
+    \draw[arr, sGreen] (idle) -- node[above, text=sGreen]{send} (pend);
+    \draw[arr, sGreen] (pend) -- node[above, sloped, text=sGreen]{ok} (sent);
+    \draw[arr, sRed] (pend) -- node[below, sloped, text=sRed]{error, 3 min} (fail);
+    \draw[arr, sGreen] (fail.south) to[bend left=28] node[below, text=sGreen]{send again} (pend.south);
+    \draw[arr, sRed] (idle.north) to[out=110,in=70,looseness=5] node[above, text=sRed]{invalid draft} (idle.north east);
   \end{tikzpicture}
   \\[6pt]
   \includegraphics[width=0.52\columnwidth]{figures/fig-ask.jpg}
@@ -2548,13 +2583,13 @@ power. An exclusive file lock makes a run exit at once if the previous run has n
   \centering
   \begin{tikzpicture}[
       font=\scriptsize\sffamily,
-      box/.style={draw=dink, line width=0.7pt, rounded corners=2pt, align=center, inner sep=2pt, minimum height=9.5mm, minimum width=1.86cm},
-      hers/.style={box, fill=dpaper},
-      ext/.style={box, fill=white, dashed},
-      loc/.style={box, fill=gold!28},
-      note/.style={font=\tiny\sffamily, align=center, text=dink!80, text width=1.95cm},
-      zone/.style={font=\tiny\sffamily\itshape, text=dink!65},
-      arr/.style={-{Stealth[length=1.6mm]}, dink, line width=0.6pt}]
+      box/.style={scard, inner sep=2pt, minimum height=9.5mm, minimum width=1.86cm, font=\scriptsize\sffamily\bfseries},
+      hers/.style={box, sblue},
+      ext/.style={sflat, dashed, inner sep=2pt, minimum height=9.5mm, minimum width=1.86cm, font=\scriptsize\sffamily\bfseries},
+      loc/.style={box, fill=gold!30, draw=sCrB},
+      note/.style={font=\tiny\sffamily, align=center, text=sSoft, text width=1.95cm},
+      zone/.style={font=\tiny\sffamily, text=sSoft},
+      arr/.style={sarr}]
     \node[hers] (page) at (0,0) {Request page};
     \node[ext, right=3.1mm of page] (worker) {Server};
     \node[ext, right=3.1mm of worker] (inbox) {His mailbox};
@@ -2563,15 +2598,20 @@ power. An exclusive file lock makes a run exit at once if the previous run has n
     \node[ext, right=3.1mm of sort] (work) {Work};
     \node[loc, right=3.1mm of work] (send) {Send};
     \node[ext, right=3.1mm of send] (her) {Her mailbox};
-    \foreach \a/\b in {page/worker, worker/inbox, inbox/fetch, fetch/sort, sort/work, work/send, send/her} \draw[arr] (\a) -- (\b);
-    \node[zone, above=1.2mm of page] {her phone};
-    \node[zone, above=1.2mm of worker] {edge platform};
-    \node[zone, above=1.2mm of inbox] {mail provider};
-    \node[zone, above=1.2mm of fetch] {his laptop};
-    \node[zone, above=1.2mm of sort] {his laptop};
-    \node[zone, above=1.2mm of work] {model provider};
-    \node[zone, above=1.2mm of send] {his laptop};
-    \node[zone, above=1.2mm of her] {mail provider};
+    \begin{scope}[on background layer]
+      \draw[spanel, draw=sPnGoB, fill=sPnGoF] ($(fetch.north west)+(-1.2mm,6.3mm)$) rectangle ($(send.south east)+(1.2mm,-14.5mm)$);
+    \end{scope}
+    \node[spill, fill=sGold, anchor=west] at ($(fetch.north west)+(1.2mm,6.3mm)$) {scheduled every ten minutes};
+    \foreach \a/\b in {page/worker, worker/inbox, inbox/fetch, fetch/sort, sort/work} \draw[arr, sGreen] (\a) -- (\b);
+    \foreach \a/\b in {work/send, send/her} \draw[arr, sVio] (\a) -- (\b);
+    \node[zone, above=0.8mm of page] {her phone};
+    \node[zone, above=0.8mm of worker] {edge platform};
+    \node[zone, above=0.8mm of inbox] {mail provider};
+    \node[zone, above=0.8mm of fetch] {his laptop};
+    \node[zone, above=0.8mm of sort] {his laptop};
+    \node[zone, above=0.8mm of work] {model provider};
+    \node[zone, above=0.8mm of send] {his laptop};
+    \node[zone, above=0.8mm of her] {mail provider};
     \node[note, below=1.5mm of page] {up to 10 files, 18\,MiB;\\large photos scaled;\\history kept locally};
     \node[note, below=1.5mm of worker] {origin and limits\\checked; one email;\\stores nothing;\\no authentication};
     \node[note, below=1.5mm of inbox] {records the DKIM\\result on receipt};
@@ -2580,8 +2620,6 @@ power. An exclusive file lock makes a run exit at once if the previous run has n
     \node[note, below=1.5mm of work] {hosted model in a\\sandbox: one folder,\\one locked script,\\no network tools};
     \node[note, below=1.5mm of send] {one fixed recipient;\\copy to him;\\at most six a day};
     \node[note, below=1.5mm of her] {the answer, as\\documents};
-    \draw[dred, line width=0.7pt, dashed, rounded corners=3pt] ($(fetch.north west)+(-1.2mm,5mm)$) rectangle ($(send.south east)+(1.2mm,-14.5mm)$);
-    \node[font=\tiny\sffamily\itshape, text=dred, anchor=south east] at ($(send.south east)+(1.2mm,-18mm)$) {scheduled every ten minutes};
   \end{tikzpicture}
   \caption{The path of one request, left to right, with the check applied at each step. Gold
   boxes run on the designer's laptop; dashed boxes are services operated by others; the dashed
@@ -2737,19 +2775,19 @@ drawing and video encoding are an optional set.
   \centering
   \begin{tikzpicture}[
       font=\scriptsize\sffamily,
-      box/.style={draw=dink, line width=0.6pt, fill=dpaper, rounded corners=2.5pt, align=center, inner sep=2pt, minimum height=8.5mm, minimum width=1.95cm},
-      opt/.style={box, dashed, fill=white},
-      outp/.style={box, fill=gold!28},
-      arr/.style={-{Stealth[length=1.5mm]}, dink, line width=0.5pt}]
-    \node[box] (v) {One video\\\tiny one camera};
-    \node[box, right=3.5mm of v] (pose) {Pose\\\tiny 33 landmarks, every frame};
-    \node[box, right=3.5mm of pose] (who) {Athlete\\\tiny one of up to three};
-    \node[opt, below=5mm of who] (zoom) {Second pass\\\tiny if the figure is small};
-    \node[box, left=3.5mm of zoom] (geo) {Geometry\\\tiny aspect, torso lengths};
-    \node[box, left=3.5mm of geo] (sig) {Signals\\\tiny fill, smooth, speed};
-    \node[box, below=5mm of sig] (anchor) {Anchor\\\tiny extrema of one signal};
-    \node[box, right=3.5mm of anchor] (ph) {Phases\\\tiny windows, rejections};
-    \node[outp, right=3.5mm of ph] (out) {Measures, checks\\\tiny report, overlay, sheet};
+      box/.style={scard, inner sep=2pt, minimum height=8.5mm, minimum width=1.95cm},
+      opt/.style={sflat, dashed, inner sep=2pt, minimum height=8.5mm, minimum width=1.95cm},
+      outp/.style={box, sorange},
+      arr/.style={sarr}]
+    \node[box, sblue] (v) {One video\\\dsub{one camera}};
+    \node[box, sblue, right=4.5mm of v] (pose) {Pose\\\dsub{33 landmarks, every frame}};
+    \node[box, sblue, right=4.5mm of pose] (who) {Athlete\\\dsub{one of up to three}};
+    \node[opt, below=5mm of who] (zoom) {Second pass\\\dsub{if the figure is small}};
+    \node[box, steal, left=4.5mm of zoom] (geo) {Geometry\\\dsub{aspect, torso lengths}};
+    \node[box, steal, left=4.5mm of geo] (sig) {Signals\\\dsub{fill, smooth, speed}};
+    \node[box, spurple, below=5mm of sig] (anchor) {Anchor\\\dsub{extrema of one signal}};
+    \node[box, spurple, right=4.5mm of anchor] (ph) {Phases\\\dsub{windows, rejections}};
+    \node[outp, right=4.5mm of ph] (out) {Measures, checks\\\dsub{report, overlay, sheet}};
     \draw[arr] (v) -- (pose); \draw[arr] (pose) -- (who); \draw[arr] (who) -- (zoom);
     \draw[arr] (zoom) -- (geo); \draw[arr] (geo) -- (sig); \draw[arr] (sig) -- (anchor);
     \draw[arr] (anchor) -- (ph); \draw[arr] (ph) -- (out);
