@@ -9,7 +9,7 @@ import { escapeAttr } from '../../core/html';
 import { arrivesNextDay, legHours, tripState } from './plan';
 import { ITINERARY, type TripDay } from './itinerary';
 
-const { out, back } = config.trip;
+const { out, back, hotel } = config.trip;
 
 const hhmm = (iso: string, zone: string): string => clockIn(zone, new Date(iso), 'en').time;
 const ymdAt = (iso: string, zone: string): string => ymdInZone(new Date(iso), zone);
@@ -41,6 +41,21 @@ const passHtml = (leg: Leg, kind: 'out' | 'back'): string => `
     <p class="pass-fine">${t('trip.local')}</p>
   </article>`;
 
+/** The hotel: name, room, the nights, and a way to find it and to call it. */
+const nights = (a: string, b: string): number => Math.round((Date.parse(b) - Date.parse(a)) / 86_400_000);
+const hotelHtml = (): string => `
+  <section class="card trip-hotel">
+    <p class="eyebrow">${t('trip.hotel.eyebrow')}</p>
+    <h2>${pick(hotel.name)}</h2>
+    <p class="hotel-room">${pick(hotel.room)}</p>
+    <p class="hotel-dates">${t('trip.hotel.dates', { in: shortDate(hotel.checkIn), out: shortDate(hotel.checkOut), n: nights(hotel.checkIn, hotel.checkOut) })}</p>
+    <p class="hotel-addr">${hotel.address}</p>
+    <p class="hotel-links">
+      <a href="${escapeAttr(hotel.map)}" target="_blank" rel="noopener">${t('trip.hotel.map')}</a>
+      <a href="tel:${hotel.phone.replace(/[^+\d]/g, '')}">${t('trip.hotel.call')} ${hotel.phone}</a>
+    </p>
+  </section>`;
+
 /** One day of the trip: the date, what we did (or "still growing"), and its photos if any. */
 const dayHtml = (d: TripDay, n: number, today: string): string => {
   const state = d.ymd < today ? 'past' : d.ymd === today ? 'today' : '';
@@ -69,6 +84,7 @@ export function renderTrip(root: HTMLElement): () => void {
       <section class="card trip-now" id="trip-now" aria-live="polite"></section>
       ${passHtml(out, 'out')}
       ${passHtml(back, 'back')}
+      ${hotelHtml()}
       <section class="card trip-plan">
         <p class="eyebrow">${t('trip.plan.eyebrow')}</p>
         <h2>${t('trip.plan.title')}</h2>

@@ -47,6 +47,12 @@ html[lang='en'] .trip-now .together { font-family: var(--serif-en); font-style: 
 
 /* The plan: one row a day, the date in a column; days gone by are dimmed, today wears a heart,
    a day not yet written is a dashed seed like the dashboard's "next" card. */
+.trip-hotel { display: grid; gap: 6px; }
+.trip-hotel h2 { margin: 0; }
+.trip-hotel p { margin: 0; }
+.hotel-room, .hotel-addr { color: var(--muted); }
+.hotel-dates { font-weight: 600; }
+.hotel-links { display: flex; flex-wrap: wrap; gap: 8px 16px; margin-top: 4px !important; }
 .trip-plan { display: grid; gap: 10px; }
 .plan { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
 .plan li { display: grid; grid-template-columns: 6.5em 1fr; gap: 12px; align-items: start; padding: 10px 12px; border-radius: 12px; background: #fffaf3; border: 2px solid #102e49; }

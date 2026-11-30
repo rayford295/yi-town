@@ -4,6 +4,8 @@ export interface Person { name: L10n; zone: string; birthday: string }
 export interface Airport { code: string; city: L10n; terminal: string; zone: string; lat: number; lng: number }
 /** One flight: when it leaves and lands, each in that airport's local time (ISO with offset). */
 export interface Leg { flight: string; from: Airport; to: Airport; departs: string; arrives: string }
+/** Where we stay: check-in and check-out are New York calendar dates. */
+export interface Hotel { name: L10n; address: string; phone: string; room: L10n; checkIn: string; checkOut: string; map: string }
 
 const AIRPORTS = {
   hkg: { code: 'HKG', city: { zh: '香港', en: 'Hong Kong' }, terminal: 'T1', zone: 'Asia/Hong_Kong', lat: 22.3080, lng: 113.9185 },
@@ -21,6 +23,17 @@ export const config = {
     back: { flight: 'CX831', from: AIRPORTS.jfk, to: AIRPORTS.hkg, departs: '2027-02-14T13:40:00-05:00', arrives: '2027-02-15T18:55:00+08:00' } satisfies Leg,
     /** The AAG 2027 Annual Meeting, New York: the days Yifan is in sessions. */
     aag: { from: '2027-02-08', to: '2027-02-12' },
+    // Booked 2026-11-30 through the AAG housing block. The confirmation number and the rate stay
+    // in Yifan's email, not on this public page.
+    hotel: {
+      name: { zh: '纽约希尔顿中城酒店', en: 'New York Hilton Midtown' },
+      address: '1335 Avenue of the Americas, New York, NY 10019',
+      phone: '+1 212-586-7000',
+      room: { zh: '城景房 · 一张床', en: 'City Room, One Bed' },
+      checkIn: '2027-02-07',
+      checkOut: '2027-02-12',
+      map: 'https://maps.apple.com/?q=New+York+Hilton+Midtown&address=1335+Avenue+of+the+Americas,+New+York,+NY+10019',
+    } satisfies Hotel,
   },
   // Ask Yifan (/ask): the Worker in worker/ that turns a request into an email. VITE_ASK_URL
   // points a dev server at a local stub.

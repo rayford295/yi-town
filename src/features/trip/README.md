@@ -9,6 +9,11 @@ Jingyi's ticket, booked 2026-11-08: Cathay Pacific CX830, Hong Kong T1 → New Y
 with the AAG Annual Meeting dates; `config.nextMeeting` is the outbound leg as the home page's
 countdown and the Love Map's gold line read it.
 
+The hotel, booked 2026-11-30 through the AAG housing block: New York Hilton Midtown, 1335 Avenue of
+the Americas, City Room One Bed, check in 2027-02-07, check out 2027-02-12 (five nights). It is
+`config.trip.hotel` and shows as a card under the boarding passes. The confirmation number and the
+rate stay out of the repo: this site is public.
+
 | File | Role |
 |---|---|
 | `plan.ts` | `tripState(now)`: which phase we are in (`before`, `out`, `together`, `back`, `after`), what to count down to, and which day of the stay it is by New York's calendar; `legHours`, `arrivesNextDay`; `tripStatus` for the dashboard card |
