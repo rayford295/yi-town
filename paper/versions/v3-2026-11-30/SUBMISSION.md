@@ -1,8 +1,8 @@
 # Version 3: What Was Given to arXiv
 
 Status: submitted on 30 November 2026 as a replacement of 2610.41776 (submit/8451462), in
-processing when this was written. The paper's version 2 was never submitted, so arXiv numbers
-this replacement v2.
+processing when this was written. Versions 1 and 2 are announced there, so this replacement
+will be 2610.41776v3.
 
 ## Files
 
@@ -21,7 +21,7 @@ We report a research-through-design case of Yi Town, a bilingual browser game th
 
 ## Comments (suggested)
 
-41 pages, 32 figures, 21 tables. Version 3 of the paper (the second on arXiv; the paper's version 2 of 24 November 2026 was not submitted): adds twelve machine-run checks of the shipped software and a main body of about ten pages; the second version's sections follow as appendices. See the appendix "Changes in Version 3". Design case; no recipient study reported.
+41 pages, 32 figures, 21 tables. v3 adds twelve machine-run checks of the shipped software and a main body of about ten pages; the sections of v2 follow as appendices. See the appendix "Changes in Version 3". Design case; no recipient study reported.
 
 ## What Changed since Version 2
 

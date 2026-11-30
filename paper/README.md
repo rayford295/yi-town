@@ -3,12 +3,12 @@
 **MERIDIAN: Memory-Encoded Rituals for Intimacy across Distance in an Interactive, Asynchronous Neighbourhood**, by Jingyi Chen and Yifan Yang (corresponding author: yifan@jingyifan.love).
 
 > **Current version: 3** (30 November 2026), tag [`paper-v3`](https://github.com/rayford295/yi-town/tree/paper-v3/paper). Read it here: [**meridian.pdf**](meridian.pdf), 41 pages, about ten of main text.
-> Submitted to arXiv on 30 November 2026 as a replacement of [arXiv:2610.41776](https://arxiv.org/abs/2610.41776); in processing. arXiv will number it v2, because the paper's version 2 was never submitted.
+> Submitted to arXiv on 30 November 2026 as a replacement of [arXiv:2610.41776](https://arxiv.org/abs/2610.41776); in processing. It will be arXiv:2610.41776v3.
 
 | Version | Date | What it is | Where |
 |---|---|---|---|
 | **3 (current)** | 30 November 2026 | Design case with twelve machine-run checks of the shipped software | [`meridian.pdf`](meridian.pdf), [`versions/v3-2026-11-30/`](versions/v3-2026-11-30/) |
-| 2 | 24 November 2026 | Four more weeks of record and a technical account of every system; never submitted | [`versions/v2-2026-11-24/`](versions/v2-2026-11-24/) |
+| 2 | 24 November 2026 | Four more weeks of record and a technical account of every system, 27 pages | [arXiv:2610.41776v2](https://arxiv.org/abs/2610.41776v2), [`versions/v2-2026-11-24/`](versions/v2-2026-11-24/) |
 | 1 | 30 October 2026 | The first design case, 13 pages | [arXiv:2610.41776v1](https://arxiv.org/abs/2610.41776v1), [`versions/v1-2026-10-30/`](versions/v1-2026-10-30/) |
 
 ![The system and what each check tests](figures/fig-system.png)

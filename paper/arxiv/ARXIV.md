@@ -1,6 +1,6 @@
 # arXiv Metadata
 
-Status: version 1 announced as [arXiv:2610.41776](https://arxiv.org/abs/2610.41776) (submitted 30 October 2026 as submit/8305865; categories cs.HC, cs.CY; license CC BY 4.0). **Version 3 of the paper (30 November 2026) was submitted on 30 November 2026 as a replacement, submit/8451462, and is in processing.** The paper's version 2 (24 November 2026) was never submitted, so arXiv will number this replacement v2. This folder holds exactly what was uploaded: `meridian-arxiv.zip` (and the same files as `meridian-arxiv.tar.gz`). The abstract below is the paper's; the comments line is a suggestion, to be compared with what was entered on arXiv.
+Status: versions 1 and 2 are announced as [arXiv:2610.41776](https://arxiv.org/abs/2610.41776) (v1 on 30 October 2026, submit/8305865; v2 on 25 November 2026; categories cs.HC, cs.CY; license CC BY 4.0). **Version 3 (30 November 2026) was submitted on 30 November 2026 as a replacement, submit/8451462, and is in processing; it will be 2610.41776v3.** This folder holds exactly what was uploaded: `meridian-arxiv.zip` (and the same files as `meridian-arxiv.tar.gz`). The abstract below is the paper's; the comments line is a suggestion, to be compared with what was entered on arXiv.
 
 ## Title
 
@@ -16,7 +16,7 @@ We report a research-through-design case of Yi Town, a bilingual browser game th
 
 ## Comments
 
-41 pages, 32 figures, 21 tables. Version 3 of the paper (the second on arXiv; the paper's version 2 of 24 November 2026 was not submitted): adds twelve machine-run checks of the shipped software and a main body of about ten pages; the second version's sections follow as appendices. See the appendix "Changes in Version 3". Design case; no recipient study reported.
+41 pages, 32 figures, 21 tables. v3 adds twelve machine-run checks of the shipped software and a main body of about ten pages; the sections of v2 follow as appendices. See the appendix "Changes in Version 3". Design case; no recipient study reported.
 
 ## Category
 
