@@ -1,4 +1,4 @@
-// See You in New York: her ticket, both legs as boarding passes, the eleven days, and a clock
+// See You in New York: her ticket and his, each leg as a boarding pass, the eleven days, and a clock
 // that knows where in the trip we are. Not a level and no player needed: it opens from the
 // dashboard for whoever is looking.
 import './trip.css';
@@ -9,7 +9,7 @@ import { escapeAttr } from '../../core/html';
 import { arrivesNextDay, legHours, tripState } from './plan';
 import { ITINERARY, type TripDay } from './itinerary';
 
-const { out, back, hotel } = config.trip;
+const { out, back, hotel, his } = config.trip;
 
 const hhmm = (iso: string, zone: string): string => clockIn(zone, new Date(iso), 'en').time;
 const ymdAt = (iso: string, zone: string): string => ymdInZone(new Date(iso), zone);
@@ -18,10 +18,11 @@ const duration = (leg: Leg): string => { const h = legHours(leg); return t('trip
 const shortDate = (ymd: string): string => getLang() === 'zh' ? `${Number(ymd.slice(5, 7))} 月 ${Number(ymd.slice(8))} 日` : formatDate(ymd, 'en').replace(/, \d{4}$/, '');
 
 /** One leg as a boarding pass: the two ends with their local times, the flight between. */
-const passHtml = (leg: Leg, kind: 'out' | 'back'): string => `
-  <article class="card pass pass-${kind}">
+const end = (a: Leg['from']): string => `${pick(a.city)}${a.terminal ? ` · ${a.terminal}` : ''}`;
+const passHtml = (leg: Leg, kind: 'out' | 'back', who: 'her' | 'his' = 'her'): string => `
+  <article class="card pass pass-${kind} pass-${who}">
     <header class="pass-head">
-      <span class="eyebrow">${t(`trip.leg.${kind}` as Key)}</span>
+      <span class="eyebrow">${t((who === 'his' ? `trip.leg.his.${kind}` : `trip.leg.${kind}`) as Key)}</span>
       <span class="pass-flight">${leg.flight}</span>
       <span class="pass-date">${dateOf(leg.departs, leg.from.zone)}</span>
     </header>
@@ -29,13 +30,13 @@ const passHtml = (leg: Leg, kind: 'out' | 'back'): string => `
       <div class="pass-end">
         <strong>${hhmm(leg.departs, leg.from.zone)}</strong>
         <b>${leg.from.code}</b>
-        <span>${pick(leg.from.city)} · ${leg.from.terminal}</span>
+        <span>${end(leg.from)}</span>
       </div>
       <div class="pass-mid"><i class="pass-plane" aria-hidden="true">✈</i><span>${duration(leg)}</span></div>
       <div class="pass-end">
         <strong>${hhmm(leg.arrives, leg.to.zone)}${arrivesNextDay(leg) ? `<sup>${t('trip.nextday')}</sup>` : ''}</strong>
         <b>${leg.to.code}</b>
-        <span>${pick(leg.to.city)} · ${leg.to.terminal}</span>
+        <span>${end(leg.to)}</span>
       </div>
     </div>
     <p class="pass-fine">${t('trip.local')}</p>
@@ -84,6 +85,8 @@ export function renderTrip(root: HTMLElement): () => void {
       <section class="card trip-now" id="trip-now" aria-live="polite"></section>
       ${passHtml(out, 'out')}
       ${passHtml(back, 'back')}
+      ${passHtml(his.out, 'out', 'his')}
+      ${passHtml(his.back, 'back', 'his')}
       ${hotelHtml()}
       <section class="card trip-plan">
         <p class="eyebrow">${t('trip.plan.eyebrow')}</p>

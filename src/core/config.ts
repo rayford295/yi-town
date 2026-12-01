@@ -1,7 +1,7 @@
 import type { L10n } from './i18n';
 
 export interface Person { name: L10n; zone: string; birthday: string }
-export interface Airport { code: string; city: L10n; terminal: string; zone: string; lat: number; lng: number }
+export interface Airport { code: string; city: L10n; terminal?: string; zone: string; lat: number; lng: number }
 /** One flight: when it leaves and lands, each in that airport's local time (ISO with offset). */
 export interface Leg { flight: string; from: Airport; to: Airport; departs: string; arrives: string }
 /** Where we stay: check-in and check-out are New York calendar dates. */
@@ -10,6 +10,9 @@ export interface Hotel { name: L10n; address: string; phone: string; room: L10n;
 const AIRPORTS = {
   hkg: { code: 'HKG', city: { zh: '香港', en: 'Hong Kong' }, terminal: 'T1', zone: 'Asia/Hong_Kong', lat: 22.3080, lng: 113.9185 },
   jfk: { code: 'JFK', city: { zh: '纽约', en: 'New York' }, terminal: 'T8', zone: 'America/New_York', lat: 40.6413, lng: -73.7781 },
+  // Yifan's ends. No terminal: the booking does not name one, and JetBlue's JFK terminal is moving.
+  iah: { code: 'IAH', city: { zh: '休斯顿', en: 'Houston' }, zone: 'America/Chicago', lat: 29.9902, lng: -95.3368 },
+  jfkB6: { code: 'JFK', city: { zh: '纽约', en: 'New York' }, zone: 'America/New_York', lat: 40.6413, lng: -73.7781 },
 } satisfies Record<string, Airport>;
 
 export const config = {
@@ -21,6 +24,12 @@ export const config = {
   trip: {
     out: { flight: 'CX830', from: AIRPORTS.hkg, to: AIRPORTS.jfk, departs: '2027-02-04T09:30:00+08:00', arrives: '2027-02-04T12:00:00-05:00' } satisfies Leg,
     back: { flight: 'CX831', from: AIRPORTS.jfk, to: AIRPORTS.hkg, departs: '2027-02-14T13:40:00-05:00', arrives: '2027-02-15T18:55:00+08:00' } satisfies Leg,
+    // His ticket, booked 2026-12-01: JetBlue, Houston IAH ⇄ New York JFK, Main Base, the same
+    // days as hers. He lands four hours after her and leaves twenty minutes before her.
+    his: {
+      out: { flight: 'B6 1382', from: AIRPORTS.iah, to: AIRPORTS.jfkB6, departs: '2027-02-04T11:32:00-06:00', arrives: '2027-02-04T15:59:00-05:00' } satisfies Leg,
+      back: { flight: 'B6 281', from: AIRPORTS.jfkB6, to: AIRPORTS.iah, departs: '2027-02-14T13:20:00-05:00', arrives: '2027-02-14T16:38:00-06:00' } satisfies Leg,
+    },
     /** The AAG 2027 Annual Meeting, New York: the days Yifan is in sessions. */
     aag: { from: '2027-02-08', to: '2027-02-12' },
     // Booked 2026-11-30 through the AAG housing block. The confirmation number and the rate stay

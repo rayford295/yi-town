@@ -9,6 +9,12 @@ Jingyi's ticket, booked 2026-11-08: Cathay Pacific CX830, Hong Kong T1 → New Y
 with the AAG Annual Meeting dates; `config.nextMeeting` is the outbound leg as the home page's
 countdown and the Love Map's gold line read it.
 
+Yifan's ticket, booked 2026-12-01: JetBlue B6 1382, Houston IAH → New York JFK on 2027-02-04
+(11:32 → 15:59 local, 3 h 27, four hours after her), and B6 281 back on 2027-02-14 (13:20 → 16:38,
+4 h 18, twenty minutes before her CX831). It is `config.trip.his` and shows as two more passes
+under hers. No terminal is listed for his ends; the booking does not name one. The clock still
+follows her legs only.
+
 The hotel, booked 2026-11-30 through the AAG housing block: New York Hilton Midtown, 1335 Avenue of
 the Americas, City Room One Bed, check in 2027-02-07, check out 2027-02-12 (five nights). It is
 `config.trip.hotel` and shows as a card under the boarding passes. The confirmation number and the
