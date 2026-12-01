@@ -17,14 +17,15 @@ const dateOf = (iso: string, zone: string): string => formatDate(ymdAt(iso, zone
 const duration = (leg: Leg): string => { const h = legHours(leg); return t('trip.duration', { h: Math.floor(h), m: Math.round((h % 1) * 60) }); };
 const shortDate = (ymd: string): string => getLang() === 'zh' ? `${Number(ymd.slice(5, 7))} 月 ${Number(ymd.slice(8))} 日` : formatDate(ymd, 'en').replace(/, \d{4}$/, '');
 
-/** One leg as a boarding pass: the two ends with their local times, the flight between. */
 const end = (a: Leg['from']): string => `${pick(a.city)}${a.terminal ? ` · ${a.terminal}` : ''}`;
-const passHtml = (leg: Leg, kind: 'out' | 'back', who: 'her' | 'his' = 'her'): string => `
-  <article class="card pass pass-${kind} pass-${who}">
+
+/** One leg as a boarding pass: whose ticket, the two ends with their local times, the flight between. */
+const passHtml = (leg: Leg, kind: 'out' | 'back', who: 'her' | 'him'): string => `
+  <article class="pass pass-${kind} pass-${who}">
     <header class="pass-head">
-      <span class="eyebrow">${t((who === 'his' ? `trip.leg.his.${kind}` : `trip.leg.${kind}`) as Key)}</span>
+      <span class="pass-who">${pick(config[who].name)}</span>
       <span class="pass-flight">${leg.flight}</span>
-      <span class="pass-date">${dateOf(leg.departs, leg.from.zone)}</span>
+      ${leg.airline ? `<span class="pass-airline">${pick(leg.airline)}</span>` : ''}
     </header>
     <div class="pass-route">
       <div class="pass-end">
@@ -39,8 +40,34 @@ const passHtml = (leg: Leg, kind: 'out' | 'back', who: 'her' | 'his' = 'her'): s
         <span>${end(leg.to)}</span>
       </div>
     </div>
-    <p class="pass-fine">${t('trip.local')}</p>
   </article>`;
+
+/** "3 h 59 min" or "20 min": the gap between our two flights. */
+const gap = (ms: number): string => {
+  const min = Math.round(Math.abs(ms) / 60_000);
+  return min >= 60 ? t('trip.duration', { h: Math.floor(min / 60), m: min % 60 }) : t('trip.minutes', { m: min });
+};
+/** Both of us on one day: her pass and his, then who lands (or leaves) first and by how much. */
+const legsHtml = (kind: 'out' | 'back'): string => {
+  const hers = kind === 'out' ? out : back;
+  const his_ = kind === 'out' ? his.out : his.back;
+  // Outbound we compare landings at JFK; homebound, take-offs from JFK.
+  const at = (l: Leg) => Date.parse(kind === 'out' ? l.arrives : l.departs);
+  const herFirst = at(hers) <= at(his_);
+  const [first, second] = herFirst ? [config.her, config.him] : [config.him, config.her];
+  const day = kind === 'out' ? dateOf(hers.arrives, hers.to.zone) : dateOf(hers.departs, hers.from.zone);
+  return `
+  <section class="card legs legs-${kind}">
+    <header class="legs-head">
+      <span class="eyebrow">${t(`trip.leg.${kind}` as Key)}</span>
+      <span class="legs-date">${day}</span>
+    </header>
+    ${passHtml(hers, kind, 'her')}
+    ${passHtml(his_, kind, 'him')}
+    <p class="legs-gap">${t(`trip.gap.${kind}` as Key, { first: pick(first.name), second: pick(second.name), gap: gap(at(hers) - at(his_)) })}</p>
+    <p class="pass-fine">${t('trip.local')}</p>
+  </section>`;
+};
 
 /** The hotel: name, room, the nights, and a way to find it and to call it. */
 const nights = (a: string, b: string): number => Math.round((Date.parse(b) - Date.parse(a)) / 86_400_000);
@@ -83,10 +110,8 @@ export function renderTrip(root: HTMLElement): () => void {
         <p class="trip-sub">${t('trip.subtitle')}</p>
       </header>
       <section class="card trip-now" id="trip-now" aria-live="polite"></section>
-      ${passHtml(out, 'out')}
-      ${passHtml(back, 'back')}
-      ${passHtml(his.out, 'out', 'his')}
-      ${passHtml(his.back, 'back', 'his')}
+      ${legsHtml('out')}
+      ${legsHtml('back')}
       ${hotelHtml()}
       <section class="card trip-plan">
         <p class="eyebrow">${t('trip.plan.eyebrow')}</p>

@@ -1,4 +1,4 @@
-/* See You in New York: the live clock, two boarding passes, the plan. */
+/* See You in New York: the live clock, the boarding passes by direction, the hotel, the plan. */
 .trip { max-width: 640px; margin: 0 auto; padding: 28px 16px 72px; display: grid; gap: 18px; }
 .trip-head { text-align: center; display: grid; justify-items: center; gap: 6px; animation: rise 0.7s ease both; }
 .trip-head h1 { margin: 0; font-family: var(--hand); font-weight: 400; font-size: 46px; color: var(--rose-deep); line-height: 1.2; }
@@ -20,10 +20,23 @@ html[lang='en'] .trip-now .trip-day { font-family: var(--serif-en); font-style: 
 html[lang='en'] .trip-now .together { font-family: var(--serif-en); font-style: italic; }
 
 /* A boarding pass: a perforated edge below the header, the two ends and the plane between. */
-.pass { display: grid; gap: 12px; padding: 18px 22px 14px; background: linear-gradient(180deg, #fffaf3, #fdf1e8); }
-.pass-head { display: flex; align-items: baseline; gap: 12px; padding-bottom: 10px; border-bottom: 2px dashed #d3a557; }
-.pass-flight { font-family: var(--serif-en); font-weight: 700; font-size: 22px; color: #102e49; letter-spacing: 0.04em; }
-.pass-date { margin-left: auto; color: var(--muted); font-size: 14px; font-variant-numeric: tabular-nums; }
+.pass { display: grid; gap: 12px; padding: 14px 18px 14px 24px; border-radius: 14px; border: 2px solid #102e49; background: linear-gradient(180deg, #fffaf3, #fdf1e8); }
+.pass-head { display: flex; align-items: center; gap: 10px; padding-bottom: 10px; border-bottom: 2px dashed #d3a557; }
+/* Whose ticket: a name tag in that person's colour, and a matching stripe down the left edge. */
+.pass { position: relative; overflow: hidden; }
+.pass::before { content: ''; position: absolute; inset: 0 auto 0 0; width: 6px; background: var(--who); }
+.pass-her { --who: var(--rose); --who-soft: #fbe3e6; }
+.pass-him { --who: #102e49; --who-soft: #dfe8f1; }
+.pass-who { padding: 3px 12px; border-radius: 999px; background: var(--who-soft); color: var(--who); font-weight: 700; font-size: 14px; letter-spacing: 0.04em; white-space: nowrap; }
+.pass-airline { margin-left: auto; color: var(--muted); font-size: 13px; white-space: nowrap; }
+/* One direction: a dated heading, her pass and his, and the gap between our flights. */
+.legs { display: grid; gap: 12px; }
+.legs-head { display: flex; align-items: baseline; justify-content: space-between; }
+.legs-head .eyebrow { margin: 0; font-size: 15px; }
+.legs-date { color: #102e49; font-weight: 600; font-size: 15px; font-variant-numeric: tabular-nums; }
+.legs-gap { margin: 4px 0 0; text-align: center; font-family: var(--hand); font-size: 20px; color: var(--rose); }
+html[lang='en'] .legs-gap { font-family: var(--serif-en); font-style: italic; font-size: 18px; }
+.pass-flight { font-family: var(--serif-en); font-weight: 700; font-size: 20px; white-space: nowrap; color: #102e49; letter-spacing: 0.04em; }
 .pass-route { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 8px; }
 .pass-end { display: grid; gap: 2px; }
 .pass-end:last-child { text-align: right; }

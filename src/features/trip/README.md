@@ -11,8 +11,9 @@ countdown and the Love Map's gold line read it.
 
 Yifan's ticket, booked 2026-12-01: JetBlue B6 1382, Houston IAH → New York JFK on 2027-02-04
 (11:32 → 15:59 local, 3 h 27, four hours after her), and B6 281 back on 2027-02-14 (13:20 → 16:38,
-4 h 18, twenty minutes before her CX831). It is `config.trip.his` and shows as two more passes
-under hers. No terminal is listed for his ends; the booking does not name one. The clock still
+4 h 18, twenty minutes before her CX831). It is `config.trip.his`. The passes are grouped by direction:
+one card for the 4th and one for the 14th, each with her ticket and his (a name tag and a stripe in
+her rose or his navy) and a line saying who lands, or leaves, first and by how much. No terminal is listed for his ends; the booking does not name one. The clock still
 follows her legs only.
 
 The hotel, booked 2026-11-30 through the AAG housing block: New York Hilton Midtown, 1335 Avenue of
@@ -23,7 +24,7 @@ rate stay out of the repo: this site is public.
 | File | Role |
 |---|---|
 | `plan.ts` | `tripState(now)`: which phase we are in (`before`, `out`, `together`, `back`, `after`), what to count down to, and which day of the stay it is by New York's calendar; `legHours`, `arrivesNextDay`; `tripStatus` for the dashboard card |
-| `trip.ts` | `renderTrip(root) => cleanup`; the live clock, two boarding passes, the plan; ticks once a second |
+| `trip.ts` | `renderTrip(root) => cleanup`; the live clock, the passes by direction (hers and his), the hotel, the plan; ticks once a second |
 | `itinerary.ts` | `ITINERARY`: one entry a day from her landing to her landing back home, each with an optional title and note (zh + en) and its photos from `public/media/trip/` |
 | `trip.css` | styles for this page only |
 

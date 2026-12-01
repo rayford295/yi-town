@@ -3,7 +3,7 @@ import type { L10n } from './i18n';
 export interface Person { name: L10n; zone: string; birthday: string }
 export interface Airport { code: string; city: L10n; terminal?: string; zone: string; lat: number; lng: number }
 /** One flight: when it leaves and lands, each in that airport's local time (ISO with offset). */
-export interface Leg { flight: string; from: Airport; to: Airport; departs: string; arrives: string }
+export interface Leg { flight: string; airline?: L10n; from: Airport; to: Airport; departs: string; arrives: string }
 /** Where we stay: check-in and check-out are New York calendar dates. */
 export interface Hotel { name: L10n; address: string; phone: string; room: L10n; checkIn: string; checkOut: string; map: string }
 
@@ -22,13 +22,13 @@ export const config = {
   // Her ticket, booked 2026-11-08: Cathay Pacific, Hong Kong ⇄ New York. Times are local to each
   // airport. The hand-drawn CYF925 from our first Zoom stays in the Moments and the quiz as a memory.
   trip: {
-    out: { flight: 'CX830', from: AIRPORTS.hkg, to: AIRPORTS.jfk, departs: '2027-02-04T09:30:00+08:00', arrives: '2027-02-04T12:00:00-05:00' } satisfies Leg,
-    back: { flight: 'CX831', from: AIRPORTS.jfk, to: AIRPORTS.hkg, departs: '2027-02-14T13:40:00-05:00', arrives: '2027-02-15T18:55:00+08:00' } satisfies Leg,
+    out: { flight: 'CX830', airline: { zh: '国泰航空', en: 'Cathay Pacific' }, from: AIRPORTS.hkg, to: AIRPORTS.jfk, departs: '2027-02-04T09:30:00+08:00', arrives: '2027-02-04T12:00:00-05:00' } satisfies Leg,
+    back: { flight: 'CX831', airline: { zh: '国泰航空', en: 'Cathay Pacific' }, from: AIRPORTS.jfk, to: AIRPORTS.hkg, departs: '2027-02-14T13:40:00-05:00', arrives: '2027-02-15T18:55:00+08:00' } satisfies Leg,
     // His ticket, booked 2026-12-01: JetBlue, Houston IAH ⇄ New York JFK, Main Base, the same
     // days as hers. He lands four hours after her and leaves twenty minutes before her.
     his: {
-      out: { flight: 'B6 1382', from: AIRPORTS.iah, to: AIRPORTS.jfkB6, departs: '2027-02-04T11:32:00-06:00', arrives: '2027-02-04T15:59:00-05:00' } satisfies Leg,
-      back: { flight: 'B6 281', from: AIRPORTS.jfkB6, to: AIRPORTS.iah, departs: '2027-02-14T13:20:00-05:00', arrives: '2027-02-14T16:38:00-06:00' } satisfies Leg,
+      out: { flight: 'B6 1382', airline: { zh: '捷蓝航空', en: 'JetBlue' }, from: AIRPORTS.iah, to: AIRPORTS.jfkB6, departs: '2027-02-04T11:32:00-06:00', arrives: '2027-02-04T15:59:00-05:00' } satisfies Leg,
+      back: { flight: 'B6 281', airline: { zh: '捷蓝航空', en: 'JetBlue' }, from: AIRPORTS.jfkB6, to: AIRPORTS.iah, departs: '2027-02-14T13:20:00-05:00', arrives: '2027-02-14T16:38:00-06:00' } satisfies Leg,
     },
     /** The AAG 2027 Annual Meeting, New York: the days Yifan is in sessions. */
     aag: { from: '2027-02-08', to: '2027-02-12' },
