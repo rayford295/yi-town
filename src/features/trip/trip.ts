@@ -8,6 +8,7 @@ import { clockIn, countdownTo, formatDate, ymdInZone } from '../../core/dates';
 import { escapeAttr } from '../../core/html';
 import { arrivesNextDay, legHours, tripState } from './plan';
 import { ITINERARY, type TripDay } from './itinerary';
+import { BANDS, SCHEDULE, bandOf, type Slot } from './schedule';
 
 const { out, back, hotel, his } = config.trip;
 
@@ -100,6 +101,38 @@ const dayHtml = (d: TripDay, n: number, today: string): string => {
   </li>`;
 };
 
+const WEEKDAY = { zh: ['周日', '周一', '周二', '周三', '周四', '周五', '周六'], en: ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'] };
+const weekday = (ymd: string): string => WEEKDAY[getLang()][new Date(ymd + 'T12:00:00Z').getUTCDay()];
+
+/** The whole trip as a grid: dates across, time slots down, each event in its cell. */
+const sheetHtml = (today: string): string => {
+  const days = [...new Set(SCHEDULE.map((s) => s.ymd))];
+  const when = (ymd: string): string => ymd < today ? ' past' : ymd === today ? ' today' : '';
+  const cell = (s: Slot): string => `<div class="ev ev-${s.kind}">
+    ${s.start ? `<b>${s.start}${s.end ? `–${s.end}` : ''}${s.zone ? ` <i>${pick(s.zone)}</i>` : ''}</b>` : ''}
+    <span>${pick(s.what)}</span>
+    ${s.where ? `<small>${pick(s.where)}</small>` : ''}
+    ${s.role ? `<em class="sheet-role">${pick(s.role)}</em>` : ''}
+  </div>`;
+  const head = days.map((ymd) => `<th scope="col" class="${when(ymd).trim()}">${shortDate(ymd)}<small>${weekday(ymd)}</small></th>`).join('');
+  const rows = BANDS.map((b, bi) => `<tr><th scope="row">${pick(b.label).replace('–', '<br>')}</th>${days.map((ymd) => {
+    const evs = SCHEDULE.filter((s) => s.ymd === ymd && bandOf(s) === bi);
+    return `<td class="${when(ymd).trim()}">${evs.map(cell).join('')}</td>`;
+  }).join('')}</tr>`).join('');
+  return `
+  <section class="card trip-sheet">
+    <p class="eyebrow">${t('trip.sheet.eyebrow')}</p>
+    <h2>${t('trip.sheet.title')}</h2>
+    <p class="sheet-note">${t('trip.sheet.note')}</p>
+    <div class="sheet-scroll">
+      <table class="sheet">
+        <thead><tr><th scope="col" class="corner">${t('trip.sheet.time')}</th>${head}</tr></thead>
+        <tbody>${rows}</tbody>
+      </table>
+    </div>
+  </section>`;
+};
+
 export function renderTrip(root: HTMLElement): () => void {
   const today = ymdInZone(new Date(), out.to.zone);
   root.innerHTML = `
@@ -113,10 +146,10 @@ export function renderTrip(root: HTMLElement): () => void {
       ${legsHtml('out')}
       ${legsHtml('back')}
       ${hotelHtml()}
+      ${sheetHtml(today)}
       <section class="card trip-plan">
         <p class="eyebrow">${t('trip.plan.eyebrow')}</p>
         <h2>${t('trip.plan.title')}</h2>
-        <a class="plan-sheet" href="${import.meta.env.BASE_URL}media/trip/aag-2027-schedule.xlsx" download>${t('trip.plan.sheet')}</a>
         <ol class="plan">${ITINERARY.map((d, i) => dayHtml(d, i + 1, today)).join('')}</ol>
       </section>
       <a class="cta" href="/">${t('trip.back')}</a>

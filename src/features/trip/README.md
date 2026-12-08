@@ -25,6 +25,7 @@ rate stay out of the repo: this site is public.
 |---|---|
 | `plan.ts` | `tripState(now)`: which phase we are in (`before`, `out`, `together`, `back`, `after`), what to count down to, and which day of the stay it is by New York's calendar; `legHours`, `arrivesNextDay`; `tripStatus` for the dashboard card |
 | `trip.ts` | `renderTrip(root) => cleanup`; the live clock, the passes by direction (hers and his), the hotel, the plan; ticks once a second |
+| `schedule.ts` | `SCHEDULE`: every fixed time slot of the trip (flights, hotel, the six AAG sessions with rooms and Yifan's part) and `BANDS`, the rows of the timetable; the page shows it as a grid, dates across and time slots down, the time column frozen while the days scroll sideways |
 | `itinerary.ts` | `ITINERARY`: one entry a day from her landing to her landing back home, each with an optional title and note (zh + en) and its photos from `public/media/trip/` |
 | `trip.css` | styles for this page only |
 

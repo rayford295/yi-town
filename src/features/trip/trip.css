@@ -67,8 +67,6 @@ html[lang='en'] .legs-gap { font-family: var(--serif-en); font-style: italic; fo
 .hotel-dates { font-weight: 600; }
 .hotel-links { display: flex; flex-wrap: wrap; gap: 8px 16px; margin-top: 4px !important; }
 .trip-plan { display: grid; gap: 10px; }
-.plan-sheet { justify-self: start; padding: 6px 14px; border-radius: 999px; border: 2px solid #102e49; background: #fffaf3; color: #102e49; font-weight: 700; font-size: 14px; text-decoration: none; }
-.plan-sheet:hover { background: #102e49; color: #fffaf3; }
 .plan { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
 .plan li { display: grid; grid-template-columns: 6.5em 1fr; gap: 12px; align-items: start; padding: 10px 12px; border-radius: 12px; background: #fffaf3; border: 2px solid #102e49; }
 .plan li.empty { border-style: dashed; background: transparent; }
@@ -87,3 +85,31 @@ html[lang='en'] .legs-gap { font-family: var(--serif-en); font-style: italic; fo
 @media (max-width: 420px) { .plan li { grid-template-columns: 1fr; gap: 4px; } .plan time { grid-auto-flow: column; justify-content: start; gap: 8px; align-items: baseline; } }
 
 @media (prefers-reduced-motion: reduce) { .trip .card, .trip-head { animation: none; } }
+
+/* The timetable: dates across, time slots down, like a spreadsheet. */
+.trip-sheet { display: grid; gap: 10px; }
+.sheet-note { margin: 0; color: var(--muted); font-size: 13px; }
+.sheet-scroll { overflow-x: auto; border: 2px solid #102e49; border-radius: 12px; background: #fffaf3; -webkit-overflow-scrolling: touch; }
+.sheet { border-collapse: separate; border-spacing: 0; font-size: 13px; line-height: 1.4; table-layout: fixed; }
+.sheet th, .sheet td { padding: 6px; text-align: left; vertical-align: top; border-bottom: 1px solid #e3dccd; border-right: 1px solid #e3dccd; }
+.sheet td { width: 132px; min-width: 132px; height: 44px; }
+.sheet thead th { background: #102e49; color: #fffaf3; font-weight: 700; white-space: nowrap; text-align: center; }
+.sheet thead th small { display: block; font-weight: 400; font-size: 12px; opacity: 0.8; }
+.sheet tbody th, .sheet .corner { position: sticky; left: 0; z-index: 1; width: 52px; min-width: 52px; background: #f3efe2; color: #102e49; font-weight: 700; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.sheet .corner { z-index: 2; background: #102e49; color: #fffaf3; }
+.sheet tbody tr:last-child > * { border-bottom: 0; }
+.sheet thead th.today { background: var(--rose-deep); }
+.sheet thead th.today small::after { content: ' ♥'; }
+.sheet td.today { background: #fff1f4; }
+.sheet .past { opacity: 0.5; }
+.ev { display: grid; gap: 2px; padding: 5px 6px; border-radius: 8px; border-left: 3px solid #102e49; }
+.ev + .ev { margin-top: 6px; }
+.ev b { font-variant-numeric: tabular-nums; color: #102e49; }
+.ev b i { font-style: normal; font-weight: 400; font-size: 11px; color: var(--muted); }
+.ev small { color: var(--muted); font-size: 11.5px; }
+.ev-aag { background: #fde7ec; border-left-color: var(--rose-deep); }
+.ev-flight { background: #e3edf7; }
+.ev-hotel { background: #f3efe2; border-left-color: #b9a46f; }
+.ev-free { background: transparent; border-left-color: #d8d0bf; color: var(--muted); font-style: italic; }
+.sheet-role { justify-self: start; padding: 0 7px; border-radius: 999px; background: #102e49; color: #fffaf3; font-size: 10.5px; font-style: normal; font-weight: 700; white-space: nowrap; }
+@media (max-width: 480px) { .sheet { font-size: 12px; } .sheet td { width: 112px; min-width: 112px; } .sheet th, .sheet td { padding: 5px; } .ev { padding: 4px 5px; } }
