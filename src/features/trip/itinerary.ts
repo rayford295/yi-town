@@ -20,7 +20,7 @@ export const ITINERARY: TripDay[] = [
   day('2027-02-05'),
   day('2027-02-06'),
   day('2027-02-07', { zh: '入住希尔顿', en: 'Checking in at the Hilton' }, { zh: '纽约希尔顿中城酒店，第六大道 1335 号，住到 12 日。', en: 'New York Hilton Midtown, 1335 Avenue of the Americas, through the 12th.' }),
-  day('2027-02-08', { zh: 'AAG 年会，第一天', en: 'AAG Annual Meeting, day one' }, { zh: '白天开会，晚上是我们的。', en: 'Days for the conference, evenings for us.' }),
+  day('2027-02-08', { zh: 'AAG 年会第一天 · 一帆的报告', en: 'AAG day one · Yifan’s talk' }, { zh: '下午 3:20–4:40，GeoAI for Disaster Resilience II 分会场，就在我们住的希尔顿：Americas Hall 的 America’s Hall I – Room 2。一帆是第五位、也是最后一位讲者，题目是「Seeing Hurricane Damage Before It Happens」。白天开会，晚上是我们的。', en: '3:20–4:40 pm, the GeoAI for Disaster Resilience II session, right in our Hilton: America’s Hall I – Room 2, Americas Hall. Yifan speaks fifth and last: “Seeing Hurricane Damage Before It Happens.” Days for the conference, evenings for us.' }),
   day('2027-02-09'),
   day('2027-02-10'),
   day('2027-02-11'),
