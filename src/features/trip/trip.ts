@@ -116,6 +116,7 @@ export function renderTrip(root: HTMLElement): () => void {
       <section class="card trip-plan">
         <p class="eyebrow">${t('trip.plan.eyebrow')}</p>
         <h2>${t('trip.plan.title')}</h2>
+        <a class="plan-sheet" href="${import.meta.env.BASE_URL}media/trip/aag-2027-schedule.xlsx" download>${t('trip.plan.sheet')}</a>
         <ol class="plan">${ITINERARY.map((d, i) => dayHtml(d, i + 1, today)).join('')}</ol>
       </section>
       <a class="cta" href="/">${t('trip.back')}</a>
