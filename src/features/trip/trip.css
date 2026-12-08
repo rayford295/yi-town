@@ -1,5 +1,5 @@
 /* See You in New York: the live clock, the boarding passes by direction, the hotel, the plan. */
-.trip { max-width: 640px; margin: 0 auto; padding: 28px 16px 72px; display: grid; gap: 18px; }
+.trip { max-width: 640px; margin: 0 auto; padding: 28px 16px 72px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 18px; }
 .trip-head { text-align: center; display: grid; justify-items: center; gap: 6px; animation: rise 0.7s ease both; }
 .trip-head h1 { margin: 0; font-family: var(--hand); font-weight: 400; font-size: 46px; color: var(--rose-deep); line-height: 1.2; }
 html[lang='en'] .trip-head h1 { font-family: var(--serif-en); font-style: italic; font-weight: 600; }
@@ -87,12 +87,12 @@ html[lang='en'] .legs-gap { font-family: var(--serif-en); font-style: italic; fo
 @media (prefers-reduced-motion: reduce) { .trip .card, .trip-head { animation: none; } }
 
 /* The timetable: dates across, time slots down, like a spreadsheet. */
-.trip-sheet { display: grid; gap: 10px; }
+.trip-sheet { display: grid; gap: 10px; --sheet-w: min(calc(100vw - 32px), 1720px); width: var(--sheet-w); margin-left: calc((100% - var(--sheet-w)) / 2); box-sizing: border-box; }
 .sheet-note { margin: 0; color: var(--muted); font-size: 13px; }
 .sheet-scroll { overflow-x: auto; border: 2px solid #102e49; border-radius: 12px; background: #fffaf3; -webkit-overflow-scrolling: touch; }
-.sheet { border-collapse: separate; border-spacing: 0; font-size: 13px; line-height: 1.4; table-layout: fixed; }
+.sheet { width: 100%; border-collapse: separate; border-spacing: 0; font-size: 13px; line-height: 1.4; table-layout: fixed; }
 .sheet th, .sheet td { padding: 6px; text-align: left; vertical-align: top; border-bottom: 1px solid #e3dccd; border-right: 1px solid #e3dccd; }
-.sheet td { width: 132px; min-width: 132px; height: 44px; }
+.sheet td { min-width: 116px; height: 44px; }
 .sheet thead th { background: #102e49; color: #fffaf3; font-weight: 700; white-space: nowrap; text-align: center; }
 .sheet thead th small { display: block; font-weight: 400; font-size: 12px; opacity: 0.8; }
 .sheet tbody th, .sheet .corner { position: sticky; left: 0; z-index: 1; width: 52px; min-width: 52px; background: #f3efe2; color: #102e49; font-weight: 700; white-space: nowrap; font-variant-numeric: tabular-nums; }
@@ -112,4 +112,4 @@ html[lang='en'] .legs-gap { font-family: var(--serif-en); font-style: italic; fo
 .ev-hotel { background: #f3efe2; border-left-color: #b9a46f; }
 .ev-free { background: transparent; border-left-color: #d8d0bf; color: var(--muted); font-style: italic; }
 .sheet-role { justify-self: start; padding: 0 7px; border-radius: 999px; background: #102e49; color: #fffaf3; font-size: 10.5px; font-style: normal; font-weight: 700; white-space: nowrap; }
-@media (max-width: 480px) { .sheet { font-size: 12px; } .sheet td { width: 112px; min-width: 112px; } .sheet th, .sheet td { padding: 5px; } .ev { padding: 4px 5px; } }
+@media (max-width: 480px) { .sheet { font-size: 12px; } .sheet td { min-width: 112px; } .sheet th, .sheet td { padding: 5px; } .ev { padding: 4px 5px; } }
