@@ -15,7 +15,7 @@ describe('the timetable', () => {
     for (const s of SCHEDULE) if (s.start && s.end) expect(s.end > s.start, `${s.ymd} ${s.start}`).toBe(true);
   });
   it('says everything in both languages', () => {
-    for (const s of SCHEDULE) for (const v of [s.what, s.where, s.role, s.zone]) if (v) {
+    for (const s of SCHEDULE) for (const v of [s.what, s.where, s.role, s.note, s.zone]) if (v) {
       expect(v.zh.trim()).not.toBe('');
       expect(v.en.trim()).not.toBe('');
     }

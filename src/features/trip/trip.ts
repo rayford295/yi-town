@@ -113,6 +113,7 @@ const sheetHtml = (today: string): string => {
     <span>${pick(s.what)}</span>
     ${s.where ? `<small>${pick(s.where)}</small>` : ''}
     ${s.role ? `<em class="sheet-role">${pick(s.role)}</em>` : ''}
+    ${s.note ? `<small class="ev-note">${pick(s.note)}</small>` : ''}
   </div>`;
   const head = days.map((ymd) => `<th scope="col" class="${when(ymd).trim()}">${shortDate(ymd)}<small>${weekday(ymd)}</small></th>`).join('');
   const rows = BANDS.map((b, bi) => `<tr><th scope="row">${pick(b.label).replace('–', '<br>')}</th>${days.map((ymd) => {
