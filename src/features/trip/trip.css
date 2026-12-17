@@ -27,6 +27,8 @@ html[lang='en'] .trip-now .together { font-family: var(--serif-en); font-style: 
 .pass::before { content: ''; position: absolute; inset: 0 auto 0 0; width: 6px; background: var(--who); }
 .pass-her { --who: var(--rose); --who-soft: #fbe3e6; }
 .pass-him { --who: #102e49; --who-soft: #dfe8f1; }
+.pass-together { --who: var(--rose-deep); --who-soft: #fbe3e6; }
+.pass-together .pass-head { flex-wrap: wrap; }
 .pass-who { padding: 3px 12px; border-radius: 999px; background: var(--who-soft); color: var(--who); font-weight: 700; font-size: 14px; letter-spacing: 0.04em; white-space: nowrap; }
 .pass-airline { margin-left: auto; color: var(--muted); font-size: 13px; white-space: nowrap; }
 /* One direction: a dated heading, her pass and his, and the gap between our flights. */
@@ -90,9 +92,9 @@ html[lang='en'] .legs-gap { font-family: var(--serif-en); font-style: italic; fo
 .trip-sheet { display: grid; gap: 10px; --sheet-w: min(calc(100vw - 32px), 1720px); width: var(--sheet-w); margin-left: calc((100% - var(--sheet-w)) / 2); box-sizing: border-box; }
 .sheet-note { margin: 0; color: var(--muted); font-size: 13px; }
 .sheet-scroll { overflow-x: auto; border: 2px solid #102e49; border-radius: 12px; background: #fffaf3; -webkit-overflow-scrolling: touch; }
-.sheet { width: 100%; border-collapse: separate; border-spacing: 0; font-size: 13px; line-height: 1.4; table-layout: fixed; }
+.sheet { width: 100%; min-width: 1400px; border-collapse: separate; border-spacing: 0; font-size: 13px; line-height: 1.4; table-layout: fixed; }
 .sheet th, .sheet td { padding: 6px; text-align: left; vertical-align: top; border-bottom: 1px solid #e3dccd; border-right: 1px solid #e3dccd; }
-.sheet td { min-width: 116px; height: 44px; }
+.sheet td { height: 44px; }
 .sheet thead th { background: #102e49; color: #fffaf3; font-weight: 700; white-space: nowrap; text-align: center; }
 .sheet thead th small { display: block; font-weight: 400; font-size: 12px; opacity: 0.8; }
 .sheet tbody th, .sheet .corner { position: sticky; left: 0; z-index: 1; width: 52px; min-width: 52px; background: #f3efe2; color: #102e49; font-weight: 700; white-space: nowrap; font-variant-numeric: tabular-nums; }
@@ -102,7 +104,7 @@ html[lang='en'] .legs-gap { font-family: var(--serif-en); font-style: italic; fo
 .sheet thead th.today small::after { content: ' ♥'; }
 .sheet td.today { background: #fff1f4; }
 .sheet .past { opacity: 0.5; }
-.ev { display: grid; gap: 2px; padding: 5px 6px; border-radius: 8px; border-left: 3px solid #102e49; }
+.ev { display: grid; gap: 2px; padding: 5px 6px; border-radius: 8px; border-left: 3px solid #102e49; overflow-wrap: break-word; }
 .ev + .ev { margin-top: 6px; }
 .ev b { font-variant-numeric: tabular-nums; color: #102e49; }
 .ev b i { font-style: normal; font-weight: 400; font-size: 11px; color: var(--muted); }
@@ -113,4 +115,4 @@ html[lang='en'] .legs-gap { font-family: var(--serif-en); font-style: italic; fo
 .ev-hotel { background: #f3efe2; border-left-color: #b9a46f; }
 .ev-free { background: transparent; border-left-color: #d8d0bf; color: var(--muted); font-style: italic; }
 .sheet-role { justify-self: start; padding: 0 7px; border-radius: 999px; background: #102e49; color: #fffaf3; font-size: 10.5px; font-style: normal; font-weight: 700; white-space: nowrap; }
-@media (max-width: 480px) { .sheet { font-size: 12px; } .sheet td { min-width: 112px; } .sheet th, .sheet td { padding: 5px; } .ev { padding: 4px 5px; } }
+@media (max-width: 480px) { .sheet { font-size: 12px; } .sheet th, .sheet td { padding: 5px; } .ev { padding: 4px 5px; } }

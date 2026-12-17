@@ -1,6 +1,7 @@
 // The whole trip as a timetable: every fixed time slot from her landing to her landing back home,
-// shown on the page as a spreadsheet-style table (no download). Times are New York local unless
+// shown on the page as a spreadsheet-style table (no download). Times are Eastern unless
 // `zone` says otherwise. A day with nothing fixed shows as free time.
+import { config } from '../../core/config';
 import type { L10n } from '../../core/i18n';
 
 export type SlotKind = 'flight' | 'hotel' | 'aag' | 'free';
@@ -15,20 +16,25 @@ export interface Slot {
   /** Yifan's part, when he has one. */
   role?: L10n;
   note?: L10n;
-  /** Set when the time is not New York's. */
+  /** Set when the time is outside the Eastern time zone. */
   zone?: L10n;
 }
 
 const hilton = (room: string): L10n => ({ zh: `${room}，希尔顿`, en: `${room}, Hilton` });
 const free: Omit<Slot, 'ymd'> = { kind: 'free', what: { zh: '自由安排', en: 'Free' } };
 const organizer: L10n = { zh: '组织、主持', en: 'Organizer, co-chair' };
+const { flight: bostonFlight, hotel: bostonHotel } = config.trip.boston;
+const bostonFree: Omit<Slot, 'ymd'> = { kind: 'free', what: { zh: '波士顿自由活动', en: 'Explore Boston' } };
 
 export const SCHEDULE: Slot[] = [
   { ymd: '2027-02-04', start: '12:00', kind: 'flight', what: { zh: 'CX830 香港 → 纽约，静仪落地', en: 'CX830 Hong Kong → New York, Jingyi lands' }, where: { zh: '肯尼迪机场 8 号航站楼', en: 'JFK Terminal 8' } },
+  { ymd: bostonHotel.checkIn, start: bostonHotel.checkInTime, kind: 'hotel', what: { zh: '波士顿洲际酒店开放入住', en: 'InterContinental Boston check-in opens' }, where: { zh: bostonHotel.address, en: bostonHotel.address } },
   { ymd: '2027-02-04', start: '15:59', kind: 'flight', what: { zh: 'B6 1382 休斯顿 → 纽约，一帆落地', en: 'B6 1382 Houston → New York, Yifan lands' }, where: { zh: '肯尼迪机场', en: 'JFK' } },
-  { ymd: '2027-02-05', ...free },
-  { ymd: '2027-02-06', ...free },
-  { ymd: '2027-02-07', kind: 'hotel', what: { zh: '入住纽约希尔顿中城酒店', en: 'Check in, New York Hilton Midtown' }, where: { zh: '第六大道 1335 号', en: '1335 Avenue of the Americas' } },
+  { ymd: bostonFlight.departs.slice(0, 10), start: bostonFlight.departs.slice(11, 16), end: bostonFlight.arrives.slice(11, 16), kind: 'flight', what: { zh: `${bostonFlight.flight} 纽约 → 波士顿，一起飞`, en: `${bostonFlight.flight} New York → Boston, flying together` }, where: { zh: 'JFK 4 号航站楼 → BOS A 航站楼', en: 'JFK Terminal 4 → BOS Terminal A' } },
+  { ymd: '2027-02-05', ...bostonFree },
+  { ymd: '2027-02-06', ...bostonFree },
+  { ymd: '2027-02-07', kind: 'hotel', what: { zh: '入住纽约希尔顿中城酒店', en: 'Check in, New York Hilton Midtown' }, where: { zh: '第六大道 1335 号', en: '1335 Avenue of the Americas' }, note: { zh: '波士顿 → 纽约交通待定', en: 'Boston → New York travel TBD' } },
+  { ymd: bostonHotel.checkOut, start: bostonHotel.checkOutTime, kind: 'hotel', what: { zh: '波士顿洲际酒店退房截止', en: 'InterContinental Boston checkout deadline' } },
   { ymd: '2027-02-08', start: '15:20', end: '16:40', kind: 'aag', what: { zh: 'GeoAI for Disaster Resilience II（一帆第五位讲）', en: 'GeoAI for Disaster Resilience II (Yifan speaks fifth)' }, where: hilton('America’s Hall I – Room 2'), role: { zh: '报告、组织', en: 'Speaker, organizer' } },
   { ymd: '2027-02-09', start: '08:00', end: '09:20', kind: 'aag', what: { zh: 'GISS 学生论文竞赛 I', en: 'GISS Student Paper Competition I' }, where: hilton('Mercury Ballroom, 3F'), role: { zh: '参加', en: 'Attending' } },
   { ymd: '2027-02-09', start: '09:40', end: '11:00', kind: 'aag', what: { zh: 'GISS 学生论文竞赛 II', en: 'GISS Student Paper Competition II' }, where: hilton('Mercury Ballroom, 3F'), role: { zh: '参加', en: 'Attending' } },

@@ -4,8 +4,18 @@ export interface Person { name: L10n; zone: string; birthday: string }
 export interface Airport { code: string; city: L10n; terminal?: string; zone: string; lat: number; lng: number }
 /** One flight: when it leaves and lands, each in that airport's local time (ISO with offset). */
 export interface Leg { flight: string; airline?: L10n; from: Airport; to: Airport; departs: string; arrives: string }
-/** Where we stay: check-in and check-out are New York calendar dates. */
-export interface Hotel { name: L10n; address: string; phone: string; room: L10n; checkIn: string; checkOut: string; map: string }
+/** Where we stay: dates and any check-in or check-out times are local to the hotel. */
+export interface Hotel {
+  name: L10n;
+  address: string;
+  phone: string;
+  room: L10n;
+  checkIn: string;
+  checkOut: string;
+  checkInTime?: string;
+  checkOutTime?: string;
+  map: string;
+}
 
 const AIRPORTS = {
   hkg: { code: 'HKG', city: { zh: '香港', en: 'Hong Kong' }, terminal: 'T1', zone: 'Asia/Hong_Kong', lat: 22.3080, lng: 113.9185 },
@@ -13,6 +23,7 @@ const AIRPORTS = {
   // Yifan's ends. No terminal: the booking does not name one, and JetBlue's JFK terminal is moving.
   iah: { code: 'IAH', city: { zh: '休斯顿', en: 'Houston' }, zone: 'America/Chicago', lat: 29.9902, lng: -95.3368 },
   jfkB6: { code: 'JFK', city: { zh: '纽约', en: 'New York' }, zone: 'America/New_York', lat: 40.6413, lng: -73.7781 },
+  bos: { code: 'BOS', city: { zh: '波士顿', en: 'Boston' }, terminal: 'A', zone: 'America/New_York', lat: 42.3656, lng: -71.0096 },
 } satisfies Record<string, Airport>;
 
 export const config = {
@@ -29,6 +40,27 @@ export const config = {
     his: {
       out: { flight: 'B6 1382', airline: { zh: '捷蓝航空', en: 'JetBlue' }, from: AIRPORTS.iah, to: AIRPORTS.jfkB6, departs: '2027-02-04T11:32:00-06:00', arrives: '2027-02-04T15:59:00-05:00' } satisfies Leg,
       back: { flight: 'B6 281', airline: { zh: '捷蓝航空', en: 'JetBlue' }, from: AIRPORTS.jfkB6, to: AIRPORTS.iah, departs: '2027-02-14T13:20:00-05:00', arrives: '2027-02-14T16:38:00-06:00' } satisfies Leg,
+    },
+    boston: {
+      flight: {
+        flight: 'DL2639',
+        airline: { zh: '达美航空', en: 'Delta Air Lines' },
+        from: { ...AIRPORTS.jfk, terminal: 'T4' },
+        to: AIRPORTS.bos,
+        departs: '2027-02-04T20:59:00-05:00',
+        arrives: '2027-02-04T22:20:00-05:00',
+      } satisfies Leg,
+      hotel: {
+        name: { zh: '波士顿洲际酒店', en: 'InterContinental Boston' },
+        address: '510 Atlantic Avenue, Boston, MA 02210',
+        phone: '+1 617-747-1000',
+        room: { zh: '经典特大床房 · 无障碍浴缸 · 2 位住客', en: 'Classic King, mobility-accessible tub · 2 guests' },
+        checkIn: '2027-02-04',
+        checkOut: '2027-02-07',
+        checkInTime: '15:00',
+        checkOutTime: '12:00',
+        map: 'https://maps.apple.com/?q=InterContinental+Boston&address=510+Atlantic+Avenue,+Boston,+MA+02210',
+      } satisfies Hotel,
     },
     /** The AAG 2027 Annual Meeting, New York: the days Yifan is in sessions. */
     aag: { from: '2027-02-08', to: '2027-02-12' },
